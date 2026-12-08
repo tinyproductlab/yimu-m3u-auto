@@ -5,11 +5,11 @@
       "degraded_cache": false
     },
     "iptv-org-cn": {
-      "fetched": 162,
+      "fetched": 164,
       "degraded_cache": false
     },
     "yang-1989": {
-      "fetched": 138,
+      "fetched": 156,
       "degraded_cache": false
     },
     "kimentanm": {
@@ -21,11 +21,11 @@
       "degraded_cache": false
     }
   },
-  "generated_at": "2026-12-07 08:21:40 UTC",
-  "deduped": 1282,
-  "final": 1282,
+  "generated_at": "2026-12-08 02:07:41 UTC",
+  "deduped": 1302,
+  "final": 1302,
   "epg": {
-    "channels": 132,
-    "programmes": 20826
+    "channels": 120,
+    "programmes": 17830
   }
 }
