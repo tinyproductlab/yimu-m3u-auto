@@ -5240,7 +5240,7 @@
     <title lang="zh">无节目</title>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207070000 +0800" channel="fm-376">
-    <title lang="zh">一路飛揚morning call</title>
+    <title lang="zh">一路飛揚早安喚醒</title>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207090000 +0800" channel="fm-376">
     <title lang="zh">938上班路上</title>
@@ -15976,8 +15976,8 @@
     <title lang="zh">从音乐出发</title>
   </programme>
   <programme start="20261207080000 +0800" stop="20261207100000 +0800" channel="fm-489">
-    <title lang="zh">雙宇morning show</title>
-    <desc lang="zh">雙宇morning show</desc>
+    <title lang="zh">雙宇早安秀</title>
+    <desc lang="zh">雙宇早安秀</desc>
   </programme>
   <programme start="20261207100000 +0800" stop="20261207123000 +0800" channel="fm-489">
     <title lang="zh">音乐先锋榜</title>
@@ -35539,7 +35539,7 @@
     <desc lang="zh">午后休憩+温暖向上的晚高峰</desc>
   </programme>
   <programme start="20261208190000 +0800" stop="20261208210000 +0800" channel="fm-641">
-    <title lang="zh">中国Top排行榜</title>
+    <title lang="zh">中国TOP排行榜</title>
     <desc lang="zh">榜上有名，等你来听！</desc>
   </programme>
   <programme start="20261208210000 +0800" stop="20261208235900 +0800" channel="fm-641">
@@ -39707,7 +39707,7 @@
     <desc lang="zh">弹起冬布拉(重播)</desc>
   </programme>
   <programme start="20261207000000 +0800" stop="20261207060000 +0800" channel="fm-662">
-    <title lang="zh">Music Flow 音樂流</title>
+    <title lang="zh">音樂流</title>
     <desc lang="zh">潮流音乐随身听</desc>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207070000 +0800" channel="fm-662">
@@ -39715,26 +39715,26 @@
     <desc lang="zh">用音乐唤醒活力满满的一天</desc>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207100000 +0800" channel="fm-662">
-    <title lang="zh">Hit Morning Show 早間音樂</title>
+    <title lang="zh">熱門早安秀</title>
   </programme>
   <programme start="20261207100000 +0800" stop="20261207130000 +0800" channel="fm-662">
-    <title lang="zh">At Work Network 工作隨身聽</title>
+    <title lang="zh">工作隨身聽</title>
     <desc lang="zh">让工作专注而高效</desc>
   </programme>
   <programme start="20261207130000 +0800" stop="20261207160000 +0800" channel="fm-662">
-    <title lang="zh">Lazy Afternoon 慵懶下午茶</title>
+    <title lang="zh">慵懶下午茶</title>
     <desc lang="zh">放松时刻到！来个音乐下午茶吧</desc>
   </programme>
   <programme start="20261207160000 +0800" stop="20261207190000 +0800" channel="fm-662">
-    <title lang="zh">Big Drive Home 開車現場秀</title>
+    <title lang="zh">下班開車秀</title>
     <desc lang="zh">百听不厌的开车歌单</desc>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207220000 +0800" channel="fm-662">
-    <title lang="zh">New Music Express 新音樂速遞</title>
+    <title lang="zh">新音樂速遞</title>
     <desc lang="zh">新歌盘点，快来听听有哪些好听的歌吧</desc>
   </programme>
   <programme start="20261207220000 +0800" stop="20261207235900 +0800" channel="fm-662">
-    <title lang="zh">Hit FM Dance 電音</title>
+    <title lang="zh">熱門電台電音</title>
     <desc lang="zh">超燃电音现场</desc>
   </programme>
   <programme start="20261208000000 +0800" stop="20261208060000 +0800" channel="fm-662">
@@ -40175,196 +40175,196 @@
     <desc lang="zh">每人都是一座岛屿，再孤单也有大海相连。没有星星的夜里，为你点亮灿烂星河。</desc>
   </programme>
   <programme start="20261207000000 +0800" stop="20261207000500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207000500 +0800" stop="20261207010000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207010000 +0800" stop="20261207010500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207010500 +0800" stop="20261207020000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207020000 +0800" stop="20261207020500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207020500 +0800" stop="20261207030000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207030000 +0800" stop="20261207030500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207030500 +0800" stop="20261207040000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207040000 +0800" stop="20261207040500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207040500 +0800" stop="20261207050000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207050000 +0800" stop="20261207050500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207050500 +0800" stop="20261207060000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207060500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207060500 +0800" stop="20261207063200 +0800" channel="fm-689">
-    <title lang="zh">Special English 慢速英語</title>
-    <desc lang="zh">Special English 慢速英語</desc>
+    <title lang="zh">特別英語</title>
+    <desc lang="zh">特別英語</desc>
   </programme>
   <programme start="20261207063200 +0800" stop="20261207070000 +0800" channel="fm-689">
-    <title lang="zh">More to Read 美文閱讀</title>
-    <desc lang="zh">More to Read 美文閱讀</desc>
+    <title lang="zh">美文閱讀</title>
+    <desc lang="zh">美文閱讀</desc>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207070500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207070500 +0800" stop="20261207073300 +0800" channel="fm-689">
-    <title lang="zh">The Agenda 議程</title>
-    <desc lang="zh">The Agenda 議程</desc>
+    <title lang="zh">議程</title>
+    <desc lang="zh">議程</desc>
   </programme>
   <programme start="20261207073300 +0800" stop="20261207080000 +0800" channel="fm-689">
     <title lang="zh">Biz Talk 财经高峰会</title>
     <desc lang="zh">Biz Talk 财经高峰会</desc>
   </programme>
   <programme start="20261207080000 +0800" stop="20261207080500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207080500 +0800" stop="20261207090000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207090500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207090500 +0800" stop="20261207100000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207100000 +0800" stop="20261207100500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207100500 +0800" stop="20261207110000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207110000 +0800" stop="20261207110500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207110500 +0800" stop="20261207120000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207120000 +0800" stop="20261207120500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207120500 +0800" stop="20261207130000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207130000 +0800" stop="20261207130500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207130500 +0800" stop="20261207140000 +0800" channel="fm-689">
-    <title lang="zh">Round Table 圓桌議事</title>
-    <desc lang="zh">Round Table 圓桌議事</desc>
+    <title lang="zh">圓桌</title>
+    <desc lang="zh">圓桌</desc>
   </programme>
   <programme start="20261207140000 +0800" stop="20261207140500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207140500 +0800" stop="20261207150000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207150000 +0800" stop="20261207150500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207150500 +0800" stop="20261207160000 +0800" channel="fm-689">
-    <title lang="zh">Music Matters 音樂至上</title>
-    <desc lang="zh">Music Matters 音樂至上</desc>
+    <title lang="zh">音樂至上</title>
+    <desc lang="zh">音樂至上</desc>
   </programme>
   <programme start="20261207160000 +0800" stop="20261207160500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207160500 +0800" stop="20261207170000 +0800" channel="fm-689">
     <title lang="zh">On the Road 一路有聊</title>
     <desc lang="zh">On the Road 一路有聊</desc>
   </programme>
   <programme start="20261207170000 +0800" stop="20261207170500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207170500 +0800" stop="20261207180000 +0800" channel="fm-689">
     <title lang="zh">On the Road 一路有聊</title>
     <desc lang="zh">On the Road 一路有聊</desc>
   </programme>
   <programme start="20261207180000 +0800" stop="20261207190000 +0800" channel="fm-689">
-    <title lang="zh">The Beijing Hour 新聞縱貫線</title>
-    <desc lang="zh">The Beijing Hour 新聞縱貫線</desc>
+    <title lang="zh">北京時間</title>
+    <desc lang="zh">北京時間</desc>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207190500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207190500 +0800" stop="20261207200000 +0800" channel="fm-689">
     <title lang="zh">World Today 今日</title>
     <desc lang="zh">World Today 今日</desc>
   </programme>
   <programme start="20261207200000 +0800" stop="20261207200500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207200500 +0800" stop="20261207210000 +0800" channel="fm-689">
-    <title lang="zh">The Groove Sessions 酷樂空間</title>
-    <desc lang="zh">The Groove Sessions 酷樂空間</desc>
+    <title lang="zh">律動時段</title>
+    <desc lang="zh">律動時段</desc>
   </programme>
   <programme start="20261207210000 +0800" stop="20261207210500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207210500 +0800" stop="20261207220000 +0800" channel="fm-689">
-    <title lang="zh">The Groove Sessions 酷樂空間</title>
-    <desc lang="zh">The Groove Sessions 酷樂空間</desc>
+    <title lang="zh">律動時段</title>
+    <desc lang="zh">律動時段</desc>
   </programme>
   <programme start="20261207220000 +0800" stop="20261207220500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207220500 +0800" stop="20261207230000 +0800" channel="fm-689">
     <title lang="zh">All That Jazz 爵士春秋</title>
     <desc lang="zh">All That Jazz 爵士春秋</desc>
   </programme>
   <programme start="20261207230000 +0800" stop="20261207230500 +0800" channel="fm-689">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207230500 +0800" stop="20261207235900 +0800" channel="fm-689">
     <title lang="zh">Jazz Show 爵士漫步</title>
@@ -41990,8 +41990,8 @@
     <title lang="zh">整晚的音乐</title>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207070000 +0800" channel="fm-697">
-    <title lang="zh">音樂Morning Call</title>
-    <desc lang="zh">音樂Morning Call</desc>
+    <title lang="zh">音樂早安喚醒</title>
+    <desc lang="zh">音樂早安喚醒</desc>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207080000 +0800" channel="fm-697">
     <title lang="zh">早呀早呀早朋友</title>
@@ -45578,36 +45578,36 @@
     <desc lang="zh">有谁共鸣</desc>
   </programme>
   <programme start="20261207000000 +0800" stop="20261207000500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207000500 +0800" stop="20261207010000 +0800" channel="fm-734">
     <title lang="zh">橋</title>
     <desc lang="zh">橋</desc>
   </programme>
   <programme start="20261207010000 +0800" stop="20261207010500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207010500 +0800" stop="20261207020000 +0800" channel="fm-734">
     <title lang="zh">Chat Lounge 时事聊天室</title>
     <desc lang="zh">Chat Lounge 时事聊天室</desc>
   </programme>
   <programme start="20261207020000 +0800" stop="20261207020500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207020500 +0800" stop="20261207023100 +0800" channel="fm-734">
-    <title lang="zh">The Agenda 議程</title>
-    <desc lang="zh">The Agenda 議程</desc>
+    <title lang="zh">議程</title>
+    <desc lang="zh">議程</desc>
   </programme>
   <programme start="20261207023100 +0800" stop="20261207030000 +0800" channel="fm-734">
     <title lang="zh">Biz Talk 财经高峰会</title>
     <desc lang="zh">Biz Talk 财经高峰会</desc>
   </programme>
   <programme start="20261207030000 +0800" stop="20261207030500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207030500 +0800" stop="20261207033100 +0800" channel="fm-734">
     <title lang="zh">愛播客</title>
@@ -45618,8 +45618,8 @@
     <desc lang="zh">中國劇場</desc>
   </programme>
   <programme start="20261207040000 +0800" stop="20261207040500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207040500 +0800" stop="20261207043000 +0800" channel="fm-734">
     <title lang="zh">文學之光</title>
@@ -45630,43 +45630,43 @@
     <desc lang="zh">隨行漢語</desc>
   </programme>
   <programme start="20261207050000 +0800" stop="20261207050500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207050500 +0800" stop="20261207060000 +0800" channel="fm-734">
-    <title lang="zh">Round Table 圓桌議事</title>
-    <desc lang="zh">Round Table 圓桌議事</desc>
+    <title lang="zh">圓桌</title>
+    <desc lang="zh">圓桌</desc>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207060500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207060500 +0800" stop="20261207070000 +0800" channel="fm-734">
     <title lang="zh">橋</title>
     <desc lang="zh">橋</desc>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207070500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207070500 +0800" stop="20261207073100 +0800" channel="fm-734">
-    <title lang="zh">The Agenda 議程</title>
-    <desc lang="zh">The Agenda 議程</desc>
+    <title lang="zh">議程</title>
+    <desc lang="zh">議程</desc>
   </programme>
   <programme start="20261207073100 +0800" stop="20261207080000 +0800" channel="fm-734">
     <title lang="zh">愛播客</title>
     <desc lang="zh">愛播客</desc>
   </programme>
   <programme start="20261207080000 +0800" stop="20261207080500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207080500 +0800" stop="20261207090000 +0800" channel="fm-734">
     <title lang="zh">今日世界</title>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207090500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207090500 +0800" stop="20261207093100 +0800" channel="fm-734">
     <title lang="zh">愛播客</title>
@@ -45676,8 +45676,8 @@
     <title lang="zh">今日世界</title>
   </programme>
   <programme start="20261207100000 +0800" stop="20261207100500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207100500 +0800" stop="20261207103000 +0800" channel="fm-734">
     <title lang="zh">文學之光</title>
@@ -45688,20 +45688,20 @@
     <desc lang="zh">隨行漢語</desc>
   </programme>
   <programme start="20261207110000 +0800" stop="20261207110500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207110500 +0800" stop="20261207113100 +0800" channel="fm-734">
     <title lang="zh">愛播客</title>
     <desc lang="zh">愛播客</desc>
   </programme>
   <programme start="20261207113100 +0800" stop="20261207120000 +0800" channel="fm-734">
-    <title lang="zh">The Agenda 議程</title>
-    <desc lang="zh">The Agenda 議程</desc>
+    <title lang="zh">議程</title>
+    <desc lang="zh">議程</desc>
   </programme>
   <programme start="20261207120000 +0800" stop="20261207120500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207120500 +0800" stop="20261207123100 +0800" channel="fm-734">
     <title lang="zh">Biz Talk 财经高峰会</title>
@@ -45712,24 +45712,24 @@
     <desc lang="zh">愛播客</desc>
   </programme>
   <programme start="20261207130000 +0800" stop="20261207130500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207130500 +0800" stop="20261207140000 +0800" channel="fm-734">
-    <title lang="zh">Round Table 圓桌議事</title>
-    <desc lang="zh">Round Table 圓桌議事</desc>
+    <title lang="zh">圓桌</title>
+    <desc lang="zh">圓桌</desc>
   </programme>
   <programme start="20261207140000 +0800" stop="20261207140500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207140500 +0800" stop="20261207150000 +0800" channel="fm-734">
     <title lang="zh">橋</title>
     <desc lang="zh">橋</desc>
   </programme>
   <programme start="20261207150000 +0800" stop="20261207150500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207150500 +0800" stop="20261207153000 +0800" channel="fm-734">
     <title lang="zh">文學之光</title>
@@ -45740,47 +45740,47 @@
     <desc lang="zh">隨行漢語</desc>
   </programme>
   <programme start="20261207160000 +0800" stop="20261207160500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207160500 +0800" stop="20261207170000 +0800" channel="fm-734">
-    <title lang="zh">Round Table 圓桌議事</title>
-    <desc lang="zh">Round Table 圓桌議事</desc>
+    <title lang="zh">圓桌</title>
+    <desc lang="zh">圓桌</desc>
   </programme>
   <programme start="20261207170000 +0800" stop="20261207170500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207170500 +0800" stop="20261207180000 +0800" channel="fm-734">
     <title lang="zh">橋</title>
     <desc lang="zh">橋</desc>
   </programme>
   <programme start="20261207180000 +0800" stop="20261207190000 +0800" channel="fm-734">
-    <title lang="zh">The Beijing Hour 新聞縱貫線</title>
-    <desc lang="zh">The Beijing Hour 新聞縱貫線</desc>
+    <title lang="zh">北京時間</title>
+    <desc lang="zh">北京時間</desc>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207190500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207190500 +0800" stop="20261207200000 +0800" channel="fm-734">
     <title lang="zh">今日世界</title>
   </programme>
   <programme start="20261207200000 +0800" stop="20261207200500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207200500 +0800" stop="20261207210000 +0800" channel="fm-734">
-    <title lang="zh">Round Table 圓桌議事</title>
-    <desc lang="zh">Round Table 圓桌議事</desc>
+    <title lang="zh">圓桌</title>
+    <desc lang="zh">圓桌</desc>
   </programme>
   <programme start="20261207210000 +0800" stop="20261207220000 +0800" channel="fm-734">
-    <title lang="zh">The Beijing Hour 新聞縱貫線</title>
-    <desc lang="zh">The Beijing Hour 新聞縱貫線</desc>
+    <title lang="zh">北京時間</title>
+    <desc lang="zh">北京時間</desc>
   </programme>
   <programme start="20261207220000 +0800" stop="20261207220500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207220500 +0800" stop="20261207223100 +0800" channel="fm-734">
     <title lang="zh">The Point 视点/The Hub 舆论纵贯线</title>
@@ -45790,8 +45790,8 @@
     <desc lang="zh">全球財經</desc>
   </programme>
   <programme start="20261207230000 +0800" stop="20261207230500 +0800" channel="fm-734">
-    <title lang="zh">Hourly News 整點新聞</title>
-    <desc lang="zh">Hourly News 整點新聞</desc>
+    <title lang="zh">整點新聞</title>
+    <desc lang="zh">整點新聞</desc>
   </programme>
   <programme start="20261207230500 +0800" stop="20261207235900 +0800" channel="fm-734">
     <title lang="zh">今日世界</title>
@@ -47864,7 +47864,7 @@
     <desc lang="zh">早安太原</desc>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207090000 +0800" channel="fm-787">
-    <title lang="zh">李昂Morning Call</title>
+    <title lang="zh">李昂早安喚醒</title>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207110000 +0800" channel="fm-787">
     <title lang="zh">经典也流行</title>
@@ -48654,8 +48654,8 @@
     <title lang="zh">城市嗨起来</title>
   </programme>
   <programme start="20261207073000 +0800" stop="20261207093000 +0800" channel="fm-804">
-    <title lang="zh">你好Driver</title>
-    <desc lang="zh">你好Driver</desc>
+    <title lang="zh">你好駕駛</title>
+    <desc lang="zh">你好駕駛</desc>
   </programme>
   <programme start="20261207093000 +0800" stop="20261207100000 +0800" channel="fm-804">
     <title lang="zh">节奏开道</title>
@@ -51675,8 +51675,8 @@
     <desc lang="zh">音乐向前冲</desc>
   </programme>
   <programme start="20261207110000 +0800" stop="20261207120000 +0800" channel="fm-835">
-    <title lang="zh">音樂Subway</title>
-    <desc lang="zh">音樂Subway</desc>
+    <title lang="zh">音樂地鐵</title>
+    <desc lang="zh">音樂地鐵</desc>
   </programme>
   <programme start="20261207120000 +0800" stop="20261207130000 +0800" channel="fm-835">
     <title lang="zh">音乐子午线</title>
@@ -53531,8 +53531,8 @@
     <desc lang="zh">体育旅行家</desc>
   </programme>
   <programme start="20261207113000 +0800" stop="20261207120000 +0800" channel="fm-845">
-    <title lang="zh">辣椒Sports</title>
-    <desc lang="zh">辣椒Sports</desc>
+    <title lang="zh">辣椒體育</title>
+    <desc lang="zh">辣椒體育</desc>
   </programme>
   <programme start="20261207120000 +0800" stop="20261207130000 +0800" channel="fm-845">
     <title lang="zh">强强三人组</title>
@@ -53555,8 +53555,8 @@
     <desc lang="zh">体坛怡佳壹</desc>
   </programme>
   <programme start="20261207180000 +0800" stop="20261207183000 +0800" channel="fm-845">
-    <title lang="zh">辣椒Sports</title>
-    <desc lang="zh">辣椒Sports</desc>
+    <title lang="zh">辣椒體育</title>
+    <desc lang="zh">辣椒體育</desc>
   </programme>
   <programme start="20261207183000 +0800" stop="20261207190000 +0800" channel="fm-845">
     <title lang="zh">体育旅行家</title>
@@ -53816,8 +53816,8 @@
     <desc lang="zh">青未来fm</desc>
   </programme>
   <programme start="20261207040000 +0800" stop="20261207050000 +0800" channel="fm-849">
-    <title lang="zh">Geek秀</title>
-    <desc lang="zh">Geek秀</desc>
+    <title lang="zh">極客秀</title>
+    <desc lang="zh">極客秀</desc>
   </programme>
   <programme start="20261207050000 +0800" stop="20261207053000 +0800" channel="fm-849">
     <title lang="zh">警坛纵横</title>
@@ -55211,7 +55211,7 @@
     <title lang="zh">《星花乐放》</title>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207100000 +0800" channel="fm-875">
-    <title lang="zh">Music Young</title>
+    <title lang="zh">年輕音樂</title>
   </programme>
   <programme start="20261207100000 +0800" stop="20261207110000 +0800" channel="fm-875">
     <title lang="zh">《乐影留声》</title>
@@ -55256,7 +55256,7 @@
     <title lang="zh">《乐影留声》（重播）</title>
   </programme>
   <programme start="20261207230000 +0800" stop="20261207235900 +0800" channel="fm-875">
-    <title lang="zh">Music Young（重播）</title>
+    <title lang="zh">年輕音樂（重播）</title>
   </programme>
   <programme start="20261208000000 +0800" stop="20261208053000 +0800" channel="fm-875">
     <title lang="zh">无</title>
@@ -56570,8 +56570,8 @@
     <title lang="zh">986下班高手</title>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207200000 +0800" channel="fm-923">
-    <title lang="zh">Beats Club</title>
-    <desc lang="zh">Beats Club</desc>
+    <title lang="zh">節拍俱樂部</title>
+    <desc lang="zh">節拍俱樂部</desc>
   </programme>
   <programme start="20261207200000 +0800" stop="20261207220000 +0800" channel="fm-923">
     <title lang="zh">城市晚八点</title>
@@ -59072,8 +59072,8 @@
     <desc lang="zh">wake up 全宇宙</desc>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207120000 +0800" channel="fm-1023">
-    <title lang="zh">Oh My Music 真美味</title>
-    <desc lang="zh">Oh My Music 真美味</desc>
+    <title lang="zh">我的音樂真美味</title>
+    <desc lang="zh">我的音樂真美味</desc>
   </programme>
   <programme start="20261207120000 +0800" stop="20261207150000 +0800" channel="fm-1023">
     <title lang="zh">90号公路</title>
@@ -65322,8 +65322,8 @@
     <desc lang="zh">汽车音乐派</desc>
   </programme>
   <programme start="20261207180000 +0800" stop="20261207190000 +0800" channel="fm-1156">
-    <title lang="zh">音樂LIVE SHOW</title>
-    <desc lang="zh">音樂LIVE SHOW</desc>
+    <title lang="zh">音樂現場秀</title>
+    <desc lang="zh">音樂現場秀</desc>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207200000 +0800" channel="fm-1156">
     <title lang="zh">音乐加速度</title>
@@ -65539,7 +65539,7 @@
     <desc lang="zh">汽车音乐派</desc>
   </programme>
   <programme start="20261207180000 +0800" stop="20261207190000 +0800" channel="fm-1158">
-    <title lang="zh">音樂LIVE SHOW</title>
+    <title lang="zh">音樂現場秀</title>
   </programme>
   <programme start="20261207190000 +0800" stop="20261207200000 +0800" channel="fm-1158">
     <title lang="zh">音乐加速度</title>
@@ -67800,7 +67800,7 @@
     <title lang="zh">学堂进行时</title>
   </programme>
   <programme start="20261207070000 +0800" stop="20261207090000 +0800" channel="fm-1273">
-    <title lang="zh">Morning長春</title>
+    <title lang="zh">早安長春</title>
   </programme>
   <programme start="20261207090000 +0800" stop="20261207100000 +0800" channel="fm-1273">
     <title lang="zh">我爱我家</title>
@@ -70181,8 +70181,8 @@
     <desc lang="zh">只听好歌不说话</desc>
   </programme>
   <programme start="20261207000000 +0800" stop="20261207010000 +0800" channel="fm-1310">
-    <title lang="zh">Baka Boyz Allstar Hit Mix</title>
-    <desc lang="zh">Baka Boyz Allstar Hit Mix</desc>
+    <title lang="zh">笨蛋男孩全明星金曲串燒</title>
+    <desc lang="zh">笨蛋男孩全明星金曲串燒</desc>
   </programme>
   <programme start="20261207010000 +0800" stop="20261207080000 +0800" channel="fm-1310">
     <title lang="zh">KFM Hits</title>
@@ -70201,16 +70201,16 @@
     <desc lang="zh">KFM Hits</desc>
   </programme>
   <programme start="20261207200000 +0800" stop="20261207220000 +0800" channel="fm-1310">
-    <title lang="zh">Baka Boyz Allstar Hit Mix</title>
-    <desc lang="zh">Baka Boyz Allstar Hit Mix</desc>
+    <title lang="zh">笨蛋男孩全明星金曲串燒</title>
+    <desc lang="zh">笨蛋男孩全明星金曲串燒</desc>
   </programme>
   <programme start="20261207220000 +0800" stop="20261207230000 +0800" channel="fm-1310">
     <title lang="zh">Spinnin' Session</title>
     <desc lang="zh">Spinnin' Session</desc>
   </programme>
   <programme start="20261207230000 +0800" stop="20261207235900 +0800" channel="fm-1310">
-    <title lang="zh">Baka Boyz Allstar Hit Mix</title>
-    <desc lang="zh">Baka Boyz Allstar Hit Mix</desc>
+    <title lang="zh">笨蛋男孩全明星金曲串燒</title>
+    <desc lang="zh">笨蛋男孩全明星金曲串燒</desc>
   </programme>
   <programme start="20261208000000 +0800" stop="20261208010000 +0800" channel="fm-1310">
     <title lang="zh">Baka Boyz Allstar Hit Mix</title>
@@ -91754,6 +91754,659 @@
   <programme start="20261210230000 +0800" stop="20261210235900 +0800" channel="fm-2036">
     <title lang="zh">经典传奇</title>
   </programme>
+  <programme start="20261208000000 +0800" stop="20261208060000 +0800" channel="fm-2054">
+    <title lang="zh">节目精选</title>
+    <desc lang="zh">节目精选</desc>
+  </programme>
+  <programme start="20261208060000 +0800" stop="20261208061000 +0800" channel="fm-2054">
+    <title lang="zh">壮语新闻</title>
+    <desc lang="zh">壮语新闻</desc>
+  </programme>
+  <programme start="20261208061000 +0800" stop="20261208063000 +0800" channel="fm-2054">
+    <title lang="zh">健康广西</title>
+    <desc lang="zh">健康广西</desc>
+  </programme>
+  <programme start="20261208063000 +0800" stop="20261208070000 +0800" channel="fm-2054">
+    <title lang="zh">中央人民广播电台新闻和报纸摘要</title>
+    <desc lang="zh">中央人民广播电台新闻和报纸摘要</desc>
+  </programme>
+  <programme start="20261208070000 +0800" stop="20261208073000 +0800" channel="fm-2054">
+    <title lang="zh">广西新闻</title>
+    <desc lang="zh">广西新闻</desc>
+  </programme>
+  <programme start="20261208073000 +0800" stop="20261208080000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（早高峰）</title>
+    <desc lang="zh">新闻时刻（早高峰）</desc>
+  </programme>
+  <programme start="20261208080000 +0800" stop="20261208081500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261208081500 +0800" stop="20261208083000 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度</title>
+    <desc lang="zh">新闻深一度</desc>
+  </programme>
+  <programme start="20261208083000 +0800" stop="20261208090000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（早高峰）</title>
+    <desc lang="zh">新闻时刻（早高峰）</desc>
+  </programme>
+  <programme start="20261208090000 +0800" stop="20261208091500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208091500 +0800" stop="20261208093000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208093000 +0800" stop="20261208094500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208094500 +0800" stop="20261208100000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208100000 +0800" stop="20261208101500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261208101500 +0800" stop="20261208103000 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261208103000 +0800" stop="20261208104500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208104500 +0800" stop="20261208110000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208110000 +0800" stop="20261208111500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208111500 +0800" stop="20261208113000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208113000 +0800" stop="20261208114500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208114500 +0800" stop="20261208120000 +0800" channel="fm-2054">
+    <title lang="zh">讲政策（重播）</title>
+    <desc lang="zh">讲政策（重播）</desc>
+  </programme>
+  <programme start="20261208120000 +0800" stop="20261208121500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（午高峰）</title>
+    <desc lang="zh">新闻时刻（午高峰）</desc>
+  </programme>
+  <programme start="20261208121500 +0800" stop="20261208123000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（午高峰）</title>
+    <desc lang="zh">新闻时刻（午高峰）</desc>
+  </programme>
+  <programme start="20261208123000 +0800" stop="20261208124500 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261208124500 +0800" stop="20261208130000 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261208130000 +0800" stop="20261208133000 +0800" channel="fm-2054">
+    <title lang="zh">体坛快讯</title>
+    <desc lang="zh">体坛快讯</desc>
+  </programme>
+  <programme start="20261208133000 +0800" stop="20261208140000 +0800" channel="fm-2054">
+    <title lang="zh">档案揭秘</title>
+  </programme>
+  <programme start="20261208140000 +0800" stop="20261208143000 +0800" channel="fm-2054">
+    <title lang="zh">今日亚洲</title>
+    <desc lang="zh">今日亚洲</desc>
+  </programme>
+  <programme start="20261208143000 +0800" stop="20261208144500 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261208144500 +0800" stop="20261208150000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（首播）</title>
+    <desc lang="zh">新闻故事（首播）</desc>
+  </programme>
+  <programme start="20261208150000 +0800" stop="20261208151500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208151500 +0800" stop="20261208153000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208153000 +0800" stop="20261208154500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208154500 +0800" stop="20261208160000 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261208160000 +0800" stop="20261208161500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261208161500 +0800" stop="20261208163000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208163000 +0800" stop="20261208164500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261208164500 +0800" stop="20261208170000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261208170000 +0800" stop="20261208173000 +0800" channel="fm-2054">
+    <title lang="zh">家装有话说</title>
+  </programme>
+  <programme start="20261208173000 +0800" stop="20261208174500 +0800" channel="fm-2054">
+    <title lang="zh">体育新闻</title>
+    <desc lang="zh">体育新闻</desc>
+  </programme>
+  <programme start="20261208174500 +0800" stop="20261208180000 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261208180000 +0800" stop="20261208183000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻晚高峰</title>
+    <desc lang="zh">新闻时刻晚高峰</desc>
+  </programme>
+  <programme start="20261208183000 +0800" stop="20261208190000 +0800" channel="fm-2054">
+    <title lang="zh">中央人民广播电台全国新闻联播</title>
+    <desc lang="zh">中央人民广播电台全国新闻联播</desc>
+  </programme>
+  <programme start="20261208190000 +0800" stop="20261208191500 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261208191500 +0800" stop="20261208193000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261208193000 +0800" stop="20261208200000 +0800" channel="fm-2054">
+    <title lang="zh">广西新闻联播</title>
+    <desc lang="zh">广西新闻联播</desc>
+  </programme>
+  <programme start="20261208200000 +0800" stop="20261208203000 +0800" channel="fm-2054">
+    <title lang="zh">直播广西+壮语新闻联播</title>
+    <desc lang="zh">直播广西+壮语新闻联播</desc>
+  </programme>
+  <programme start="20261208203000 +0800" stop="20261208210000 +0800" channel="fm-2054">
+    <title lang="zh">壮语文广播学校</title>
+    <desc lang="zh">壮语文广播学校</desc>
+  </programme>
+  <programme start="20261208210000 +0800" stop="20261208213000 +0800" channel="fm-2054">
+    <title lang="zh">晚高峰（重播）</title>
+    <desc lang="zh">晚高峰（重播）</desc>
+  </programme>
+  <programme start="20261208213000 +0800" stop="20261208214500 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261208214500 +0800" stop="20261208220000 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261208220000 +0800" stop="20261208221500 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261208221500 +0800" stop="20261208223000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261208223000 +0800" stop="20261208230000 +0800" channel="fm-2054">
+    <title lang="zh">档案揭秘</title>
+  </programme>
+  <programme start="20261208230000 +0800" stop="20261208235900 +0800" channel="fm-2054">
+    <title lang="zh">最后一小时</title>
+    <desc lang="zh">最后一小时</desc>
+  </programme>
+  <programme start="20261209000000 +0800" stop="20261209060000 +0800" channel="fm-2054">
+    <title lang="zh">节目精选</title>
+    <desc lang="zh">节目精选</desc>
+  </programme>
+  <programme start="20261209060000 +0800" stop="20261209061000 +0800" channel="fm-2054">
+    <title lang="zh">壮语新闻</title>
+    <desc lang="zh">壮语新闻</desc>
+  </programme>
+  <programme start="20261209061000 +0800" stop="20261209063000 +0800" channel="fm-2054">
+    <title lang="zh">健康广西</title>
+    <desc lang="zh">健康广西</desc>
+  </programme>
+  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="fm-2054">
+    <title lang="zh">中央人民广播电台新闻和报纸摘要</title>
+    <desc lang="zh">中央人民广播电台新闻和报纸摘要</desc>
+  </programme>
+  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="fm-2054">
+    <title lang="zh">广西新闻</title>
+    <desc lang="zh">广西新闻</desc>
+  </programme>
+  <programme start="20261209073000 +0800" stop="20261209080000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（早高峰）</title>
+    <desc lang="zh">新闻时刻（早高峰）</desc>
+  </programme>
+  <programme start="20261209080000 +0800" stop="20261209081500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261209081500 +0800" stop="20261209083000 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度</title>
+    <desc lang="zh">新闻深一度</desc>
+  </programme>
+  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（早高峰）</title>
+    <desc lang="zh">新闻时刻（早高峰）</desc>
+  </programme>
+  <programme start="20261209090000 +0800" stop="20261209091500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209091500 +0800" stop="20261209093000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209093000 +0800" stop="20261209094500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209094500 +0800" stop="20261209100000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209100000 +0800" stop="20261209101500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261209101500 +0800" stop="20261209103000 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261209103000 +0800" stop="20261209104500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209104500 +0800" stop="20261209110000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209110000 +0800" stop="20261209111500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209111500 +0800" stop="20261209113000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209113000 +0800" stop="20261209114500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209114500 +0800" stop="20261209120000 +0800" channel="fm-2054">
+    <title lang="zh">讲政策（重播）</title>
+    <desc lang="zh">讲政策（重播）</desc>
+  </programme>
+  <programme start="20261209120000 +0800" stop="20261209121500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（午高峰）</title>
+    <desc lang="zh">新闻时刻（午高峰）</desc>
+  </programme>
+  <programme start="20261209121500 +0800" stop="20261209123000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（午高峰）</title>
+    <desc lang="zh">新闻时刻（午高峰）</desc>
+  </programme>
+  <programme start="20261209123000 +0800" stop="20261209124500 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261209124500 +0800" stop="20261209130000 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261209130000 +0800" stop="20261209133000 +0800" channel="fm-2054">
+    <title lang="zh">体坛快讯</title>
+    <desc lang="zh">体坛快讯</desc>
+  </programme>
+  <programme start="20261209133000 +0800" stop="20261209140000 +0800" channel="fm-2054">
+    <title lang="zh">档案揭秘</title>
+  </programme>
+  <programme start="20261209140000 +0800" stop="20261209143000 +0800" channel="fm-2054">
+    <title lang="zh">今日亚洲</title>
+    <desc lang="zh">今日亚洲</desc>
+  </programme>
+  <programme start="20261209143000 +0800" stop="20261209144500 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261209144500 +0800" stop="20261209150000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（首播）</title>
+    <desc lang="zh">新闻故事（首播）</desc>
+  </programme>
+  <programme start="20261209150000 +0800" stop="20261209151500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209151500 +0800" stop="20261209153000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209153000 +0800" stop="20261209154500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209154500 +0800" stop="20261209160000 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261209160000 +0800" stop="20261209161500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261209161500 +0800" stop="20261209163000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209163000 +0800" stop="20261209164500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209164500 +0800" stop="20261209170000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261209170000 +0800" stop="20261209173000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261209173000 +0800" stop="20261209174500 +0800" channel="fm-2054">
+    <title lang="zh">体育新闻</title>
+    <desc lang="zh">体育新闻</desc>
+  </programme>
+  <programme start="20261209174500 +0800" stop="20261209180000 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261209180000 +0800" stop="20261209183000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻晚高峰</title>
+    <desc lang="zh">新闻时刻晚高峰</desc>
+  </programme>
+  <programme start="20261209183000 +0800" stop="20261209190000 +0800" channel="fm-2054">
+    <title lang="zh">中央人民广播电台全国新闻联播</title>
+    <desc lang="zh">中央人民广播电台全国新闻联播</desc>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209191500 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261209191500 +0800" stop="20261209193000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261209193000 +0800" stop="20261209200000 +0800" channel="fm-2054">
+    <title lang="zh">广西新闻联播</title>
+    <desc lang="zh">广西新闻联播</desc>
+  </programme>
+  <programme start="20261209200000 +0800" stop="20261209203000 +0800" channel="fm-2054">
+    <title lang="zh">直播广西+壮语新闻联播</title>
+    <desc lang="zh">直播广西+壮语新闻联播</desc>
+  </programme>
+  <programme start="20261209203000 +0800" stop="20261209210000 +0800" channel="fm-2054">
+    <title lang="zh">壮语文广播学校</title>
+    <desc lang="zh">壮语文广播学校</desc>
+  </programme>
+  <programme start="20261209210000 +0800" stop="20261209213000 +0800" channel="fm-2054">
+    <title lang="zh">晚高峰（重播）</title>
+    <desc lang="zh">晚高峰（重播）</desc>
+  </programme>
+  <programme start="20261209213000 +0800" stop="20261209214500 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261209214500 +0800" stop="20261209220000 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261209220000 +0800" stop="20261209221500 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261209221500 +0800" stop="20261209223000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261209223000 +0800" stop="20261209230000 +0800" channel="fm-2054">
+    <title lang="zh">档案揭秘</title>
+  </programme>
+  <programme start="20261209230000 +0800" stop="20261209235900 +0800" channel="fm-2054">
+    <title lang="zh">最后一小时</title>
+    <desc lang="zh">最后一小时</desc>
+  </programme>
+  <programme start="20261210000000 +0800" stop="20261210060000 +0800" channel="fm-2054">
+    <title lang="zh">节目精选</title>
+    <desc lang="zh">节目精选</desc>
+  </programme>
+  <programme start="20261210060000 +0800" stop="20261210061000 +0800" channel="fm-2054">
+    <title lang="zh">壮语新闻</title>
+    <desc lang="zh">壮语新闻</desc>
+  </programme>
+  <programme start="20261210061000 +0800" stop="20261210063000 +0800" channel="fm-2054">
+    <title lang="zh">健康广西</title>
+    <desc lang="zh">健康广西</desc>
+  </programme>
+  <programme start="20261210063000 +0800" stop="20261210070000 +0800" channel="fm-2054">
+    <title lang="zh">中央人民广播电台新闻和报纸摘要</title>
+    <desc lang="zh">中央人民广播电台新闻和报纸摘要</desc>
+  </programme>
+  <programme start="20261210070000 +0800" stop="20261210073000 +0800" channel="fm-2054">
+    <title lang="zh">广西新闻</title>
+    <desc lang="zh">广西新闻</desc>
+  </programme>
+  <programme start="20261210073000 +0800" stop="20261210080000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（早高峰）</title>
+    <desc lang="zh">新闻时刻（早高峰）</desc>
+  </programme>
+  <programme start="20261210080000 +0800" stop="20261210081500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261210081500 +0800" stop="20261210083000 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度</title>
+    <desc lang="zh">新闻深一度</desc>
+  </programme>
+  <programme start="20261210083000 +0800" stop="20261210090000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（早高峰）</title>
+    <desc lang="zh">新闻时刻（早高峰）</desc>
+  </programme>
+  <programme start="20261210090000 +0800" stop="20261210091500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210091500 +0800" stop="20261210093000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210093000 +0800" stop="20261210094500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210094500 +0800" stop="20261210100000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210100000 +0800" stop="20261210101500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261210101500 +0800" stop="20261210103000 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261210103000 +0800" stop="20261210104500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210104500 +0800" stop="20261210110000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210110000 +0800" stop="20261210111500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210111500 +0800" stop="20261210113000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210113000 +0800" stop="20261210114500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210114500 +0800" stop="20261210120000 +0800" channel="fm-2054">
+    <title lang="zh">讲政策（重播）</title>
+    <desc lang="zh">讲政策（重播）</desc>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210121500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（午高峰）</title>
+    <desc lang="zh">新闻时刻（午高峰）</desc>
+  </programme>
+  <programme start="20261210121500 +0800" stop="20261210123000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻（午高峰）</title>
+    <desc lang="zh">新闻时刻（午高峰）</desc>
+  </programme>
+  <programme start="20261210123000 +0800" stop="20261210124500 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261210124500 +0800" stop="20261210130000 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261210130000 +0800" stop="20261210133000 +0800" channel="fm-2054">
+    <title lang="zh">体坛快讯</title>
+    <desc lang="zh">体坛快讯</desc>
+  </programme>
+  <programme start="20261210133000 +0800" stop="20261210140000 +0800" channel="fm-2054">
+    <title lang="zh">档案揭秘</title>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210143000 +0800" channel="fm-2054">
+    <title lang="zh">今日亚洲</title>
+    <desc lang="zh">今日亚洲</desc>
+  </programme>
+  <programme start="20261210143000 +0800" stop="20261210144500 +0800" channel="fm-2054">
+    <title lang="zh">新闻深一度（重播）</title>
+    <desc lang="zh">新闻深一度（重播）</desc>
+  </programme>
+  <programme start="20261210144500 +0800" stop="20261210150000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（首播）</title>
+    <desc lang="zh">新闻故事（首播）</desc>
+  </programme>
+  <programme start="20261210150000 +0800" stop="20261210151500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210151500 +0800" stop="20261210153000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210153000 +0800" stop="20261210154500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210154500 +0800" stop="20261210160000 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261210160000 +0800" stop="20261210161500 +0800" channel="fm-2054">
+    <title lang="zh">910体育新闻</title>
+    <desc lang="zh">910体育新闻</desc>
+  </programme>
+  <programme start="20261210161500 +0800" stop="20261210163000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210163000 +0800" stop="20261210164500 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210164500 +0800" stop="20261210170000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261210170000 +0800" stop="20261210173000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻</title>
+    <desc lang="zh">新闻时刻</desc>
+  </programme>
+  <programme start="20261210173000 +0800" stop="20261210174500 +0800" channel="fm-2054">
+    <title lang="zh">体育新闻</title>
+    <desc lang="zh">体育新闻</desc>
+  </programme>
+  <programme start="20261210174500 +0800" stop="20261210180000 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261210180000 +0800" stop="20261210183000 +0800" channel="fm-2054">
+    <title lang="zh">新闻时刻晚高峰</title>
+    <desc lang="zh">新闻时刻晚高峰</desc>
+  </programme>
+  <programme start="20261210183000 +0800" stop="20261210190000 +0800" channel="fm-2054">
+    <title lang="zh">中央人民广播电台全国新闻联播</title>
+    <desc lang="zh">中央人民广播电台全国新闻联播</desc>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210191500 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261210191500 +0800" stop="20261210193000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261210193000 +0800" stop="20261210200000 +0800" channel="fm-2054">
+    <title lang="zh">广西新闻联播</title>
+    <desc lang="zh">广西新闻联播</desc>
+  </programme>
+  <programme start="20261210200000 +0800" stop="20261210203000 +0800" channel="fm-2054">
+    <title lang="zh">直播广西+壮语新闻联播</title>
+    <desc lang="zh">直播广西+壮语新闻联播</desc>
+  </programme>
+  <programme start="20261210203000 +0800" stop="20261210210000 +0800" channel="fm-2054">
+    <title lang="zh">壮语文广播学校</title>
+    <desc lang="zh">壮语文广播学校</desc>
+  </programme>
+  <programme start="20261210210000 +0800" stop="20261210213000 +0800" channel="fm-2054">
+    <title lang="zh">晚高峰（重播）</title>
+    <desc lang="zh">晚高峰（重播）</desc>
+  </programme>
+  <programme start="20261210213000 +0800" stop="20261210214500 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261210214500 +0800" stop="20261210220000 +0800" channel="fm-2054">
+    <title lang="zh">波波新闻眼</title>
+    <desc lang="zh">波波新闻眼</desc>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210221500 +0800" channel="fm-2054">
+    <title lang="zh">910历史回声</title>
+    <desc lang="zh">910历史回声</desc>
+  </programme>
+  <programme start="20261210221500 +0800" stop="20261210223000 +0800" channel="fm-2054">
+    <title lang="zh">新闻故事（重播）</title>
+    <desc lang="zh">新闻故事（重播）</desc>
+  </programme>
+  <programme start="20261210223000 +0800" stop="20261210230000 +0800" channel="fm-2054">
+    <title lang="zh">档案揭秘</title>
+  </programme>
+  <programme start="20261210230000 +0800" stop="20261210235900 +0800" channel="fm-2054">
+    <title lang="zh">最后一小时</title>
+    <desc lang="zh">最后一小时</desc>
+  </programme>
   <programme start="20261207060000 +0800" stop="20261207062000 +0800" channel="fm-2147">
     <title lang="zh">赤峰新闻</title>
     <desc lang="zh">赤峰新闻</desc>
@@ -93754,6 +94407,159 @@
     <title lang="zh">商城之声长篇联播</title>
     <desc lang="zh">商城之声长篇联播</desc>
   </programme>
+  <programme start="20261208060000 +0800" stop="20261208063000 +0800" channel="fm-2247">
+    <title lang="zh">义乌话义乌事</title>
+    <desc lang="zh">义乌话义乌事</desc>
+  </programme>
+  <programme start="20261208063000 +0800" stop="20261208064500 +0800" channel="fm-2247">
+    <title lang="zh">义广新闻</title>
+    <desc lang="zh">义广新闻</desc>
+  </programme>
+  <programme start="20261208064500 +0800" stop="20261208070000 +0800" channel="fm-2247">
+    <title lang="zh">小故事大道理</title>
+    <desc lang="zh">小故事大道理</desc>
+  </programme>
+  <programme start="20261208070000 +0800" stop="20261208093000 +0800" channel="fm-2247">
+    <title lang="zh">955上车走吧</title>
+    <desc lang="zh">955上车走吧</desc>
+  </programme>
+  <programme start="20261208093000 +0800" stop="20261208120000 +0800" channel="fm-2247">
+    <title lang="zh">955小主意</title>
+    <desc lang="zh">955小主意</desc>
+  </programme>
+  <programme start="20261208120000 +0800" stop="20261208143000 +0800" channel="fm-2247">
+    <title lang="zh">955耳朵想旅行</title>
+    <desc lang="zh">955耳朵想旅行</desc>
+  </programme>
+  <programme start="20261208143000 +0800" stop="20261208150000 +0800" channel="fm-2247">
+    <title lang="zh">955开心加油站</title>
+    <desc lang="zh">955开心加油站</desc>
+  </programme>
+  <programme start="20261208150000 +0800" stop="20261208163000 +0800" channel="fm-2247">
+    <title lang="zh">955车友俱乐部</title>
+    <desc lang="zh">955车友俱乐部</desc>
+  </programme>
+  <programme start="20261208163000 +0800" stop="20261208183000 +0800" channel="fm-2247">
+    <title lang="zh">955龙门客栈</title>
+    <desc lang="zh">955龙门客栈</desc>
+  </programme>
+  <programme start="20261208183000 +0800" stop="20261208210000 +0800" channel="fm-2247">
+    <title lang="zh">955汽车老CD</title>
+    <desc lang="zh">955汽车老CD</desc>
+  </programme>
+  <programme start="20261208210000 +0800" stop="20261208220000 +0800" channel="fm-2247">
+    <title lang="zh">微节目重播</title>
+    <desc lang="zh">微节目重播</desc>
+  </programme>
+  <programme start="20261208220000 +0800" stop="20261208230000 +0800" channel="fm-2247">
+    <title lang="zh">955听故事吧</title>
+    <desc lang="zh">955听故事吧</desc>
+  </programme>
+  <programme start="20261208230000 +0800" stop="20261208235900 +0800" channel="fm-2247">
+    <title lang="zh">955安宁小夜曲</title>
+  </programme>
+  <programme start="20261209060000 +0800" stop="20261209063000 +0800" channel="fm-2247">
+    <title lang="zh">义乌话义乌事</title>
+    <desc lang="zh">义乌话义乌事</desc>
+  </programme>
+  <programme start="20261209063000 +0800" stop="20261209064500 +0800" channel="fm-2247">
+    <title lang="zh">义广新闻</title>
+    <desc lang="zh">义广新闻</desc>
+  </programme>
+  <programme start="20261209064500 +0800" stop="20261209070000 +0800" channel="fm-2247">
+    <title lang="zh">小故事大道理</title>
+    <desc lang="zh">小故事大道理</desc>
+  </programme>
+  <programme start="20261209070000 +0800" stop="20261209093000 +0800" channel="fm-2247">
+    <title lang="zh">955上车走吧</title>
+    <desc lang="zh">955上车走吧</desc>
+  </programme>
+  <programme start="20261209093000 +0800" stop="20261209120000 +0800" channel="fm-2247">
+    <title lang="zh">955小主意</title>
+    <desc lang="zh">955小主意</desc>
+  </programme>
+  <programme start="20261209120000 +0800" stop="20261209143000 +0800" channel="fm-2247">
+    <title lang="zh">955耳朵想旅行</title>
+    <desc lang="zh">955耳朵想旅行</desc>
+  </programme>
+  <programme start="20261209143000 +0800" stop="20261209150000 +0800" channel="fm-2247">
+    <title lang="zh">955开心加油站</title>
+    <desc lang="zh">955开心加油站</desc>
+  </programme>
+  <programme start="20261209150000 +0800" stop="20261209163000 +0800" channel="fm-2247">
+    <title lang="zh">955车友俱乐部</title>
+    <desc lang="zh">955车友俱乐部</desc>
+  </programme>
+  <programme start="20261209163000 +0800" stop="20261209183000 +0800" channel="fm-2247">
+    <title lang="zh">955龙门客栈</title>
+    <desc lang="zh">955龙门客栈</desc>
+  </programme>
+  <programme start="20261209183000 +0800" stop="20261209210000 +0800" channel="fm-2247">
+    <title lang="zh">955汽车老CD</title>
+    <desc lang="zh">955汽车老CD</desc>
+  </programme>
+  <programme start="20261209210000 +0800" stop="20261209220000 +0800" channel="fm-2247">
+    <title lang="zh">微节目重播</title>
+    <desc lang="zh">微节目重播</desc>
+  </programme>
+  <programme start="20261209220000 +0800" stop="20261209230000 +0800" channel="fm-2247">
+    <title lang="zh">955听故事吧</title>
+    <desc lang="zh">955听故事吧</desc>
+  </programme>
+  <programme start="20261209230000 +0800" stop="20261209235900 +0800" channel="fm-2247">
+    <title lang="zh">955安宁小夜曲</title>
+  </programme>
+  <programme start="20261210060000 +0800" stop="20261210063000 +0800" channel="fm-2247">
+    <title lang="zh">义乌话义乌事</title>
+    <desc lang="zh">义乌话义乌事</desc>
+  </programme>
+  <programme start="20261210063000 +0800" stop="20261210064500 +0800" channel="fm-2247">
+    <title lang="zh">义广新闻</title>
+    <desc lang="zh">义广新闻</desc>
+  </programme>
+  <programme start="20261210064500 +0800" stop="20261210070000 +0800" channel="fm-2247">
+    <title lang="zh">小故事大道理</title>
+    <desc lang="zh">小故事大道理</desc>
+  </programme>
+  <programme start="20261210070000 +0800" stop="20261210093000 +0800" channel="fm-2247">
+    <title lang="zh">955上车走吧</title>
+    <desc lang="zh">955上车走吧</desc>
+  </programme>
+  <programme start="20261210093000 +0800" stop="20261210120000 +0800" channel="fm-2247">
+    <title lang="zh">955小主意</title>
+    <desc lang="zh">955小主意</desc>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210143000 +0800" channel="fm-2247">
+    <title lang="zh">955耳朵想旅行</title>
+    <desc lang="zh">955耳朵想旅行</desc>
+  </programme>
+  <programme start="20261210143000 +0800" stop="20261210150000 +0800" channel="fm-2247">
+    <title lang="zh">955开心加油站</title>
+    <desc lang="zh">955开心加油站</desc>
+  </programme>
+  <programme start="20261210150000 +0800" stop="20261210163000 +0800" channel="fm-2247">
+    <title lang="zh">955车友俱乐部</title>
+    <desc lang="zh">955车友俱乐部</desc>
+  </programme>
+  <programme start="20261210163000 +0800" stop="20261210183000 +0800" channel="fm-2247">
+    <title lang="zh">955龙门客栈</title>
+    <desc lang="zh">955龙门客栈</desc>
+  </programme>
+  <programme start="20261210183000 +0800" stop="20261210210000 +0800" channel="fm-2247">
+    <title lang="zh">955汽车老CD</title>
+    <desc lang="zh">955汽车老CD</desc>
+  </programme>
+  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="fm-2247">
+    <title lang="zh">微节目重播</title>
+    <desc lang="zh">微节目重播</desc>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210230000 +0800" channel="fm-2247">
+    <title lang="zh">955听故事吧</title>
+    <desc lang="zh">955听故事吧</desc>
+  </programme>
+  <programme start="20261210230000 +0800" stop="20261210235900 +0800" channel="fm-2247">
+    <title lang="zh">955安宁小夜曲</title>
+  </programme>
   <programme start="20261207052500 +0800" stop="20261207053000 +0800" channel="fm-2257">
     <title lang="zh">开始曲</title>
     <desc lang="zh">开始曲</desc>
@@ -94157,6 +94963,231 @@
     <title lang="zh">全天播音结束</title>
     <desc lang="zh">全天播音结束</desc>
   </programme>
+  <programme start="20261208000000 +0800" stop="20261208055000 +0800" channel="fm-2315">
+    <title lang="zh">《无节目》</title>
+  </programme>
+  <programme start="20261208055000 +0800" stop="20261208060000 +0800" channel="fm-2315">
+    <title lang="zh">《开机音乐》</title>
+  </programme>
+  <programme start="20261208060000 +0800" stop="20261208063000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261208063000 +0800" stop="20261208070000 +0800" channel="fm-2315">
+    <title lang="zh">《德州新闻》重播</title>
+  </programme>
+  <programme start="20261208070000 +0800" stop="20261208073000 +0800" channel="fm-2315">
+    <title lang="zh">《刷刷朋友圈》</title>
+  </programme>
+  <programme start="20261208073000 +0800" stop="20261208083000 +0800" channel="fm-2315">
+    <title lang="zh">《元气满满上班路》</title>
+  </programme>
+  <programme start="20261208083000 +0800" stop="20261208090000 +0800" channel="fm-2315">
+    <title lang="zh">《与爱同行》</title>
+  </programme>
+  <programme start="20261208090000 +0800" stop="20261208100000 +0800" channel="fm-2315">
+    <title lang="zh">《承诺热线》转播</title>
+  </programme>
+  <programme start="20261208100000 +0800" stop="20261208110000 +0800" channel="fm-2315">
+    <title lang="zh">《土拨鼠音乐榜》</title>
+  </programme>
+  <programme start="20261208110000 +0800" stop="20261208120000 +0800" channel="fm-2315">
+    <title lang="zh">《OK音乐》</title>
+  </programme>
+  <programme start="20261208120000 +0800" stop="20261208130000 +0800" channel="fm-2315">
+    <title lang="zh">《城市嗨起来》</title>
+  </programme>
+  <programme start="20261208130000 +0800" stop="20261208133000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261208133000 +0800" stop="20261208140000 +0800" channel="fm-2315">
+    <title lang="zh">《逗您一乐》</title>
+  </programme>
+  <programme start="20261208140000 +0800" stop="20261208150000 +0800" channel="fm-2315">
+    <title lang="zh">《大牌主打歌》</title>
+  </programme>
+  <programme start="20261208150000 +0800" stop="20261208153000 +0800" channel="fm-2315">
+    <title lang="zh">《健康德州》</title>
+  </programme>
+  <programme start="20261208153000 +0800" stop="20261208160000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261208160000 +0800" stop="20261208163000 +0800" channel="fm-2315">
+    <title lang="zh">《德广嗨购》</title>
+  </programme>
+  <programme start="20261208163000 +0800" stop="20261208170000 +0800" channel="fm-2315">
+    <title lang="zh">《刷刷朋友圈》重播</title>
+  </programme>
+  <programme start="20261208170000 +0800" stop="20261208173000 +0800" channel="fm-2315">
+    <title lang="zh">《我的新闻会唱歌》</title>
+  </programme>
+  <programme start="20261208173000 +0800" stop="20261208190000 +0800" channel="fm-2315">
+    <title lang="zh">《下班车生活》</title>
+  </programme>
+  <programme start="20261208190000 +0800" stop="20261208200000 +0800" channel="fm-2315">
+    <title lang="zh">《OK音乐》重播</title>
+  </programme>
+  <programme start="20261208200000 +0800" stop="20261208203000 +0800" channel="fm-2315">
+    <title lang="zh">《德州新闻》</title>
+  </programme>
+  <programme start="20261208203000 +0800" stop="20261208210000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261208210000 +0800" stop="20261208220000 +0800" channel="fm-2315">
+    <title lang="zh">《城市嗨起来》重播</title>
+  </programme>
+  <programme start="20261208220000 +0800" stop="20261208235900 +0800" channel="fm-2315">
+    <title lang="zh">《音乐无人驾驶》</title>
+  </programme>
+  <programme start="20261209000000 +0800" stop="20261209055000 +0800" channel="fm-2315">
+    <title lang="zh">《无节目》</title>
+  </programme>
+  <programme start="20261209055000 +0800" stop="20261209060000 +0800" channel="fm-2315">
+    <title lang="zh">《开机音乐》</title>
+  </programme>
+  <programme start="20261209060000 +0800" stop="20261209063000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="fm-2315">
+    <title lang="zh">《德州新闻》重播</title>
+  </programme>
+  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="fm-2315">
+    <title lang="zh">《刷刷朋友圈》</title>
+  </programme>
+  <programme start="20261209073000 +0800" stop="20261209083000 +0800" channel="fm-2315">
+    <title lang="zh">《元气满满上班路》</title>
+  </programme>
+  <programme start="20261209083000 +0800" stop="20261209090000 +0800" channel="fm-2315">
+    <title lang="zh">《与爱同行》</title>
+  </programme>
+  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="fm-2315">
+    <title lang="zh">《承诺热线》转播</title>
+  </programme>
+  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="fm-2315">
+    <title lang="zh">《土拨鼠音乐榜》</title>
+  </programme>
+  <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="fm-2315">
+    <title lang="zh">《OK音乐》</title>
+  </programme>
+  <programme start="20261209120000 +0800" stop="20261209130000 +0800" channel="fm-2315">
+    <title lang="zh">《城市嗨起来》</title>
+  </programme>
+  <programme start="20261209130000 +0800" stop="20261209133000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261209133000 +0800" stop="20261209140000 +0800" channel="fm-2315">
+    <title lang="zh">《逗您一乐》</title>
+  </programme>
+  <programme start="20261209140000 +0800" stop="20261209150000 +0800" channel="fm-2315">
+    <title lang="zh">《大牌主打歌》</title>
+  </programme>
+  <programme start="20261209150000 +0800" stop="20261209153000 +0800" channel="fm-2315">
+    <title lang="zh">《健康德州》</title>
+  </programme>
+  <programme start="20261209153000 +0800" stop="20261209160000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261209160000 +0800" stop="20261209163000 +0800" channel="fm-2315">
+    <title lang="zh">《德广嗨购》</title>
+  </programme>
+  <programme start="20261209163000 +0800" stop="20261209170000 +0800" channel="fm-2315">
+    <title lang="zh">《刷刷朋友圈》重播</title>
+  </programme>
+  <programme start="20261209170000 +0800" stop="20261209173000 +0800" channel="fm-2315">
+    <title lang="zh">《我的新闻会唱歌》</title>
+  </programme>
+  <programme start="20261209173000 +0800" stop="20261209190000 +0800" channel="fm-2315">
+    <title lang="zh">《下班车生活》</title>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209200000 +0800" channel="fm-2315">
+    <title lang="zh">《OK音乐》重播</title>
+  </programme>
+  <programme start="20261209200000 +0800" stop="20261209203000 +0800" channel="fm-2315">
+    <title lang="zh">《德州新闻》</title>
+  </programme>
+  <programme start="20261209203000 +0800" stop="20261209210000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261209210000 +0800" stop="20261209220000 +0800" channel="fm-2315">
+    <title lang="zh">《城市嗨起来》重播</title>
+  </programme>
+  <programme start="20261209220000 +0800" stop="20261209235900 +0800" channel="fm-2315">
+    <title lang="zh">《音乐无人驾驶》</title>
+  </programme>
+  <programme start="20261210000000 +0800" stop="20261210055000 +0800" channel="fm-2315">
+    <title lang="zh">《无节目》</title>
+  </programme>
+  <programme start="20261210055000 +0800" stop="20261210060000 +0800" channel="fm-2315">
+    <title lang="zh">《开机音乐》</title>
+  </programme>
+  <programme start="20261210060000 +0800" stop="20261210063000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261210063000 +0800" stop="20261210070000 +0800" channel="fm-2315">
+    <title lang="zh">《德州新闻》重播</title>
+  </programme>
+  <programme start="20261210070000 +0800" stop="20261210073000 +0800" channel="fm-2315">
+    <title lang="zh">《刷刷朋友圈》</title>
+  </programme>
+  <programme start="20261210073000 +0800" stop="20261210083000 +0800" channel="fm-2315">
+    <title lang="zh">《元气满满上班路》</title>
+  </programme>
+  <programme start="20261210083000 +0800" stop="20261210090000 +0800" channel="fm-2315">
+    <title lang="zh">《与爱同行》</title>
+  </programme>
+  <programme start="20261210090000 +0800" stop="20261210100000 +0800" channel="fm-2315">
+    <title lang="zh">《承诺热线》转播</title>
+  </programme>
+  <programme start="20261210100000 +0800" stop="20261210110000 +0800" channel="fm-2315">
+    <title lang="zh">《土拨鼠音乐榜》</title>
+  </programme>
+  <programme start="20261210110000 +0800" stop="20261210120000 +0800" channel="fm-2315">
+    <title lang="zh">《OK音乐》</title>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210130000 +0800" channel="fm-2315">
+    <title lang="zh">《城市嗨起来》</title>
+  </programme>
+  <programme start="20261210130000 +0800" stop="20261210133000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261210133000 +0800" stop="20261210140000 +0800" channel="fm-2315">
+    <title lang="zh">《逗您一乐》</title>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="fm-2315">
+    <title lang="zh">《大牌主打歌》</title>
+  </programme>
+  <programme start="20261210150000 +0800" stop="20261210153000 +0800" channel="fm-2315">
+    <title lang="zh">《健康德州》</title>
+  </programme>
+  <programme start="20261210153000 +0800" stop="20261210160000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261210160000 +0800" stop="20261210163000 +0800" channel="fm-2315">
+    <title lang="zh">《德广嗨购》</title>
+  </programme>
+  <programme start="20261210163000 +0800" stop="20261210170000 +0800" channel="fm-2315">
+    <title lang="zh">《刷刷朋友圈》重播</title>
+  </programme>
+  <programme start="20261210170000 +0800" stop="20261210173000 +0800" channel="fm-2315">
+    <title lang="zh">《我的新闻会唱歌》</title>
+  </programme>
+  <programme start="20261210173000 +0800" stop="20261210190000 +0800" channel="fm-2315">
+    <title lang="zh">《下班车生活》</title>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210200000 +0800" channel="fm-2315">
+    <title lang="zh">《OK音乐》重播</title>
+  </programme>
+  <programme start="20261210200000 +0800" stop="20261210203000 +0800" channel="fm-2315">
+    <title lang="zh">《德州新闻》</title>
+  </programme>
+  <programme start="20261210203000 +0800" stop="20261210210000 +0800" channel="fm-2315">
+    <title lang="zh">《音乐进行时》</title>
+  </programme>
+  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="fm-2315">
+    <title lang="zh">《城市嗨起来》重播</title>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210235900 +0800" channel="fm-2315">
+    <title lang="zh">《音乐无人驾驶》</title>
+  </programme>
   <programme start="20261207000000 +0800" stop="20261207010000 +0800" channel="fm-2408">
     <title lang="zh">声音的情书（重播）</title>
   </programme>
@@ -94408,6 +95439,237 @@
   </programme>
   <programme start="20261210230000 +0800" stop="20261210235900 +0800" channel="fm-2408">
     <title lang="zh">食尚潮玩家（重播）</title>
+  </programme>
+  <programme start="20261208000000 +0800" stop="20261208010000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261208010000 +0800" stop="20261208020000 +0800" channel="fm-2422">
+    <title lang="zh">阳光书房</title>
+  </programme>
+  <programme start="20261208020000 +0800" stop="20261208030000 +0800" channel="fm-2422">
+    <title lang="zh">天下故事会</title>
+  </programme>
+  <programme start="20261208030000 +0800" stop="20261208040000 +0800" channel="fm-2422">
+    <title lang="zh">FM剧场</title>
+    <desc lang="zh">FM剧场</desc>
+  </programme>
+  <programme start="20261208040000 +0800" stop="20261208050000 +0800" channel="fm-2422">
+    <title lang="zh">天天大头条</title>
+  </programme>
+  <programme start="20261208050000 +0800" stop="20261208063000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261208063000 +0800" stop="20261208070000 +0800" channel="fm-2422">
+    <title lang="zh">转播央广</title>
+  </programme>
+  <programme start="20261208070000 +0800" stop="20261208073000 +0800" channel="fm-2422">
+    <title lang="zh">华语金曲星光荟</title>
+  </programme>
+  <programme start="20261208073000 +0800" stop="20261208090000 +0800" channel="fm-2422">
+    <title lang="zh">一路同行</title>
+  </programme>
+  <programme start="20261208090000 +0800" stop="20261208100000 +0800" channel="fm-2422">
+    <title lang="zh">汽车音乐时间</title>
+  </programme>
+  <programme start="20261208100000 +0800" stop="20261208110000 +0800" channel="fm-2422">
+    <title lang="zh">音乐爱旅行</title>
+  </programme>
+  <programme start="20261208110000 +0800" stop="20261208120000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261208120000 +0800" stop="20261208130000 +0800" channel="fm-2422">
+    <title lang="zh">天天大头条</title>
+  </programme>
+  <programme start="20261208130000 +0800" stop="20261208140000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261208140000 +0800" stop="20261208150000 +0800" channel="fm-2422">
+    <title lang="zh">生活艺术家</title>
+  </programme>
+  <programme start="20261208150000 +0800" stop="20261208160000 +0800" channel="fm-2422">
+    <title lang="zh">音乐爱旅行</title>
+  </programme>
+  <programme start="20261208160000 +0800" stop="20261208170000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261208170000 +0800" stop="20261208180000 +0800" channel="fm-2422">
+    <title lang="zh">人间烟火</title>
+  </programme>
+  <programme start="20261208180000 +0800" stop="20261208183000 +0800" channel="fm-2422">
+    <title lang="zh">华语金曲星光荟</title>
+  </programme>
+  <programme start="20261208183000 +0800" stop="20261208190000 +0800" channel="fm-2422">
+    <title lang="zh">转播央广</title>
+  </programme>
+  <programme start="20261208190000 +0800" stop="20261208200000 +0800" channel="fm-2422">
+    <title lang="zh">汽车音乐时间</title>
+  </programme>
+  <programme start="20261208200000 +0800" stop="20261208210000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261208210000 +0800" stop="20261208220000 +0800" channel="fm-2422">
+    <title lang="zh">阳光书房</title>
+  </programme>
+  <programme start="20261208220000 +0800" stop="20261208230000 +0800" channel="fm-2422">
+    <title lang="zh">天下故事会</title>
+  </programme>
+  <programme start="20261208230000 +0800" stop="20261208235900 +0800" channel="fm-2422">
+    <title lang="zh">FM剧场</title>
+    <desc lang="zh">FM剧场</desc>
+  </programme>
+  <programme start="20261209000000 +0800" stop="20261209010000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261209010000 +0800" stop="20261209020000 +0800" channel="fm-2422">
+    <title lang="zh">阳光书房</title>
+  </programme>
+  <programme start="20261209020000 +0800" stop="20261209030000 +0800" channel="fm-2422">
+    <title lang="zh">天下故事会</title>
+  </programme>
+  <programme start="20261209030000 +0800" stop="20261209040000 +0800" channel="fm-2422">
+    <title lang="zh">FM剧场</title>
+    <desc lang="zh">FM剧场</desc>
+  </programme>
+  <programme start="20261209040000 +0800" stop="20261209050000 +0800" channel="fm-2422">
+    <title lang="zh">天天大头条</title>
+  </programme>
+  <programme start="20261209050000 +0800" stop="20261209063000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="fm-2422">
+    <title lang="zh">转播央广</title>
+  </programme>
+  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="fm-2422">
+    <title lang="zh">华语金曲星光荟</title>
+  </programme>
+  <programme start="20261209073000 +0800" stop="20261209090000 +0800" channel="fm-2422">
+    <title lang="zh">一路同行</title>
+  </programme>
+  <programme start="20261209090000 +0800" stop="20261209100000 +0800" channel="fm-2422">
+    <title lang="zh">汽车音乐时间</title>
+  </programme>
+  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="fm-2422">
+    <title lang="zh">音乐爱旅行</title>
+  </programme>
+  <programme start="20261209110000 +0800" stop="20261209120000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261209120000 +0800" stop="20261209130000 +0800" channel="fm-2422">
+    <title lang="zh">天天大头条</title>
+  </programme>
+  <programme start="20261209130000 +0800" stop="20261209140000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261209140000 +0800" stop="20261209150000 +0800" channel="fm-2422">
+    <title lang="zh">生活艺术家</title>
+  </programme>
+  <programme start="20261209150000 +0800" stop="20261209160000 +0800" channel="fm-2422">
+    <title lang="zh">音乐爱旅行</title>
+  </programme>
+  <programme start="20261209160000 +0800" stop="20261209170000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261209170000 +0800" stop="20261209180000 +0800" channel="fm-2422">
+    <title lang="zh">人间烟火</title>
+  </programme>
+  <programme start="20261209180000 +0800" stop="20261209183000 +0800" channel="fm-2422">
+    <title lang="zh">华语金曲星光荟</title>
+  </programme>
+  <programme start="20261209183000 +0800" stop="20261209190000 +0800" channel="fm-2422">
+    <title lang="zh">转播央广</title>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209200000 +0800" channel="fm-2422">
+    <title lang="zh">汽车音乐时间</title>
+  </programme>
+  <programme start="20261209200000 +0800" stop="20261209210000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261209210000 +0800" stop="20261209220000 +0800" channel="fm-2422">
+    <title lang="zh">阳光书房</title>
+  </programme>
+  <programme start="20261209220000 +0800" stop="20261209230000 +0800" channel="fm-2422">
+    <title lang="zh">天下故事会</title>
+  </programme>
+  <programme start="20261209230000 +0800" stop="20261209235900 +0800" channel="fm-2422">
+    <title lang="zh">FM剧场</title>
+    <desc lang="zh">FM剧场</desc>
+  </programme>
+  <programme start="20261210000000 +0800" stop="20261210010000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261210010000 +0800" stop="20261210020000 +0800" channel="fm-2422">
+    <title lang="zh">阳光书房</title>
+  </programme>
+  <programme start="20261210020000 +0800" stop="20261210030000 +0800" channel="fm-2422">
+    <title lang="zh">天下故事会</title>
+  </programme>
+  <programme start="20261210030000 +0800" stop="20261210040000 +0800" channel="fm-2422">
+    <title lang="zh">FM剧场</title>
+    <desc lang="zh">FM剧场</desc>
+  </programme>
+  <programme start="20261210040000 +0800" stop="20261210050000 +0800" channel="fm-2422">
+    <title lang="zh">天天大头条</title>
+  </programme>
+  <programme start="20261210050000 +0800" stop="20261210063000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261210063000 +0800" stop="20261210070000 +0800" channel="fm-2422">
+    <title lang="zh">转播央广</title>
+  </programme>
+  <programme start="20261210070000 +0800" stop="20261210073000 +0800" channel="fm-2422">
+    <title lang="zh">华语金曲星光荟</title>
+  </programme>
+  <programme start="20261210073000 +0800" stop="20261210090000 +0800" channel="fm-2422">
+    <title lang="zh">一路同行</title>
+  </programme>
+  <programme start="20261210090000 +0800" stop="20261210100000 +0800" channel="fm-2422">
+    <title lang="zh">汽车音乐时间</title>
+  </programme>
+  <programme start="20261210100000 +0800" stop="20261210110000 +0800" channel="fm-2422">
+    <title lang="zh">音乐爱旅行</title>
+  </programme>
+  <programme start="20261210110000 +0800" stop="20261210120000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210130000 +0800" channel="fm-2422">
+    <title lang="zh">天天大头条</title>
+  </programme>
+  <programme start="20261210130000 +0800" stop="20261210140000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="fm-2422">
+    <title lang="zh">生活艺术家</title>
+  </programme>
+  <programme start="20261210150000 +0800" stop="20261210160000 +0800" channel="fm-2422">
+    <title lang="zh">音乐爱旅行</title>
+  </programme>
+  <programme start="20261210160000 +0800" stop="20261210170000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261210170000 +0800" stop="20261210180000 +0800" channel="fm-2422">
+    <title lang="zh">人间烟火</title>
+  </programme>
+  <programme start="20261210180000 +0800" stop="20261210183000 +0800" channel="fm-2422">
+    <title lang="zh">华语金曲星光荟</title>
+  </programme>
+  <programme start="20261210183000 +0800" stop="20261210190000 +0800" channel="fm-2422">
+    <title lang="zh">转播央广</title>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210200000 +0800" channel="fm-2422">
+    <title lang="zh">汽车音乐时间</title>
+  </programme>
+  <programme start="20261210200000 +0800" stop="20261210210000 +0800" channel="fm-2422">
+    <title lang="zh">乐海冲浪</title>
+  </programme>
+  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="fm-2422">
+    <title lang="zh">阳光书房</title>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210230000 +0800" channel="fm-2422">
+    <title lang="zh">天下故事会</title>
+  </programme>
+  <programme start="20261210230000 +0800" stop="20261210235900 +0800" channel="fm-2422">
+    <title lang="zh">FM剧场</title>
+    <desc lang="zh">FM剧场</desc>
   </programme>
   <programme start="20261207000000 +0800" stop="20261207060000 +0800" channel="fm-2442">
     <title lang="zh">禹州夜间节目</title>
@@ -94837,6 +96099,138 @@
   <programme start="20261210220000 +0800" stop="20261210235900 +0800" channel="fm-2443">
     <title lang="zh">怀旧经典金曲</title>
   </programme>
+  <programme start="20261208000000 +0800" stop="20261208070000 +0800" channel="fm-2465">
+    <title lang="zh">音乐爱联播</title>
+    <desc lang="zh">音乐爱联播</desc>
+  </programme>
+  <programme start="20261208070000 +0800" stop="20261208083000 +0800" channel="fm-2465">
+    <title lang="zh">音乐加块冰</title>
+    <desc lang="zh">音乐加块冰</desc>
+  </programme>
+  <programme start="20261208083000 +0800" stop="20261208100000 +0800" channel="fm-2465">
+    <title lang="zh">娱乐人来疯</title>
+    <desc lang="zh">娱乐人来疯</desc>
+  </programme>
+  <programme start="20261208100000 +0800" stop="20261208110000 +0800" channel="fm-2465">
+    <title lang="zh">手机总动员</title>
+    <desc lang="zh">手机总动员</desc>
+  </programme>
+  <programme start="20261208110000 +0800" stop="20261208123000 +0800" channel="fm-2465">
+    <title lang="zh">飞周秀</title>
+    <desc lang="zh">飞周秀</desc>
+  </programme>
+  <programme start="20261208123000 +0800" stop="20261208140000 +0800" channel="fm-2465">
+    <title lang="zh">音乐乐天派</title>
+    <desc lang="zh">音乐乐天派</desc>
+  </programme>
+  <programme start="20261208140000 +0800" stop="20261208150000 +0800" channel="fm-2465">
+    <title lang="zh">点石成金</title>
+    <desc lang="zh">点石成金</desc>
+  </programme>
+  <programme start="20261208150000 +0800" stop="20261208163000 +0800" channel="fm-2465">
+    <title lang="zh">音乐加速器</title>
+    <desc lang="zh">音乐加速器</desc>
+  </programme>
+  <programme start="20261208163000 +0800" stop="20261208180000 +0800" channel="fm-2465">
+    <title lang="zh">我为歌狂</title>
+    <desc lang="zh">我为歌狂</desc>
+  </programme>
+  <programme start="20261208180000 +0800" stop="20261208190000 +0800" channel="fm-2465">
+    <title lang="zh">音乐遇见你</title>
+    <desc lang="zh">音乐遇见你</desc>
+  </programme>
+  <programme start="20261208190000 +0800" stop="20261208235900 +0800" channel="fm-2465">
+    <title lang="zh">音乐爱联播</title>
+    <desc lang="zh">音乐爱联播</desc>
+  </programme>
+  <programme start="20261209000000 +0800" stop="20261209070000 +0800" channel="fm-2465">
+    <title lang="zh">音乐爱联播</title>
+    <desc lang="zh">音乐爱联播</desc>
+  </programme>
+  <programme start="20261209070000 +0800" stop="20261209083000 +0800" channel="fm-2465">
+    <title lang="zh">音乐加块冰</title>
+    <desc lang="zh">音乐加块冰</desc>
+  </programme>
+  <programme start="20261209083000 +0800" stop="20261209100000 +0800" channel="fm-2465">
+    <title lang="zh">娱乐人来疯</title>
+    <desc lang="zh">娱乐人来疯</desc>
+  </programme>
+  <programme start="20261209100000 +0800" stop="20261209110000 +0800" channel="fm-2465">
+    <title lang="zh">手机总动员</title>
+    <desc lang="zh">手机总动员</desc>
+  </programme>
+  <programme start="20261209110000 +0800" stop="20261209123000 +0800" channel="fm-2465">
+    <title lang="zh">飞周秀</title>
+    <desc lang="zh">飞周秀</desc>
+  </programme>
+  <programme start="20261209123000 +0800" stop="20261209140000 +0800" channel="fm-2465">
+    <title lang="zh">音乐乐天派</title>
+    <desc lang="zh">音乐乐天派</desc>
+  </programme>
+  <programme start="20261209140000 +0800" stop="20261209150000 +0800" channel="fm-2465">
+    <title lang="zh">点石成金</title>
+    <desc lang="zh">点石成金</desc>
+  </programme>
+  <programme start="20261209150000 +0800" stop="20261209163000 +0800" channel="fm-2465">
+    <title lang="zh">音乐加速器</title>
+    <desc lang="zh">音乐加速器</desc>
+  </programme>
+  <programme start="20261209163000 +0800" stop="20261209180000 +0800" channel="fm-2465">
+    <title lang="zh">我为歌狂</title>
+    <desc lang="zh">我为歌狂</desc>
+  </programme>
+  <programme start="20261209180000 +0800" stop="20261209190000 +0800" channel="fm-2465">
+    <title lang="zh">音乐遇见你</title>
+    <desc lang="zh">音乐遇见你</desc>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209235900 +0800" channel="fm-2465">
+    <title lang="zh">音乐爱联播</title>
+    <desc lang="zh">音乐爱联播</desc>
+  </programme>
+  <programme start="20261210000000 +0800" stop="20261210070000 +0800" channel="fm-2465">
+    <title lang="zh">音乐爱联播</title>
+    <desc lang="zh">音乐爱联播</desc>
+  </programme>
+  <programme start="20261210070000 +0800" stop="20261210083000 +0800" channel="fm-2465">
+    <title lang="zh">音乐加块冰</title>
+    <desc lang="zh">音乐加块冰</desc>
+  </programme>
+  <programme start="20261210083000 +0800" stop="20261210100000 +0800" channel="fm-2465">
+    <title lang="zh">娱乐人来疯</title>
+    <desc lang="zh">娱乐人来疯</desc>
+  </programme>
+  <programme start="20261210100000 +0800" stop="20261210110000 +0800" channel="fm-2465">
+    <title lang="zh">手机总动员</title>
+    <desc lang="zh">手机总动员</desc>
+  </programme>
+  <programme start="20261210110000 +0800" stop="20261210123000 +0800" channel="fm-2465">
+    <title lang="zh">飞周秀</title>
+    <desc lang="zh">飞周秀</desc>
+  </programme>
+  <programme start="20261210123000 +0800" stop="20261210140000 +0800" channel="fm-2465">
+    <title lang="zh">音乐乐天派</title>
+    <desc lang="zh">音乐乐天派</desc>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="fm-2465">
+    <title lang="zh">点石成金</title>
+    <desc lang="zh">点石成金</desc>
+  </programme>
+  <programme start="20261210150000 +0800" stop="20261210163000 +0800" channel="fm-2465">
+    <title lang="zh">音乐加速器</title>
+    <desc lang="zh">音乐加速器</desc>
+  </programme>
+  <programme start="20261210163000 +0800" stop="20261210180000 +0800" channel="fm-2465">
+    <title lang="zh">我为歌狂</title>
+    <desc lang="zh">我为歌狂</desc>
+  </programme>
+  <programme start="20261210180000 +0800" stop="20261210190000 +0800" channel="fm-2465">
+    <title lang="zh">音乐遇见你</title>
+    <desc lang="zh">音乐遇见你</desc>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210235900 +0800" channel="fm-2465">
+    <title lang="zh">音乐爱联播</title>
+    <desc lang="zh">音乐爱联播</desc>
+  </programme>
   <programme start="20261207000000 +0800" stop="20261207060000 +0800" channel="fm-2467">
     <title lang="zh">转播 央视新闻频道</title>
   </programme>
@@ -95092,6 +96486,105 @@
   </programme>
   <programme start="20261210203000 +0800" stop="20261210235900 +0800" channel="fm-2467">
     <title lang="zh">转播 央视新闻频道</title>
+  </programme>
+  <programme start="20261208000000 +0800" stop="20261208063000 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261208063000 +0800" stop="20261208070000 +0800" channel="fm-2507">
+    <title lang="zh">转央广新闻和报纸摘要</title>
+  </programme>
+  <programme start="20261208070000 +0800" stop="20261208073000 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261208073000 +0800" stop="20261208100000 +0800" channel="fm-2507">
+    <title lang="zh">994 早班车</title>
+  </programme>
+  <programme start="20261208100000 +0800" stop="20261208120000 +0800" channel="fm-2507">
+    <title lang="zh">乐爱乐动听</title>
+  </programme>
+  <programme start="20261208120000 +0800" stop="20261208140000 +0800" channel="fm-2507">
+    <title lang="zh">音乐正当午</title>
+  </programme>
+  <programme start="20261208140000 +0800" stop="20261208160000 +0800" channel="fm-2507">
+    <title lang="zh">走在大路上</title>
+  </programme>
+  <programme start="20261208160000 +0800" stop="20261208183000 +0800" channel="fm-2507">
+    <title lang="zh">下班万岁</title>
+  </programme>
+  <programme start="20261208183000 +0800" stop="20261208190000 +0800" channel="fm-2507">
+    <title lang="zh">转央广全国新闻联播</title>
+  </programme>
+  <programme start="20261208190000 +0800" stop="20261208235900 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261209000000 +0800" stop="20261209063000 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261209063000 +0800" stop="20261209070000 +0800" channel="fm-2507">
+    <title lang="zh">转央广新闻和报纸摘要</title>
+  </programme>
+  <programme start="20261209070000 +0800" stop="20261209073000 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261209073000 +0800" stop="20261209100000 +0800" channel="fm-2507">
+    <title lang="zh">994 早班车</title>
+  </programme>
+  <programme start="20261209100000 +0800" stop="20261209120000 +0800" channel="fm-2507">
+    <title lang="zh">乐爱乐动听</title>
+  </programme>
+  <programme start="20261209120000 +0800" stop="20261209140000 +0800" channel="fm-2507">
+    <title lang="zh">音乐正当午</title>
+  </programme>
+  <programme start="20261209140000 +0800" stop="20261209160000 +0800" channel="fm-2507">
+    <title lang="zh">走在大路上</title>
+  </programme>
+  <programme start="20261209160000 +0800" stop="20261209183000 +0800" channel="fm-2507">
+    <title lang="zh">下班万岁</title>
+  </programme>
+  <programme start="20261209183000 +0800" stop="20261209190000 +0800" channel="fm-2507">
+    <title lang="zh">转央广全国新闻联播</title>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209235900 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261210000000 +0800" stop="20261210063000 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261210063000 +0800" stop="20261210070000 +0800" channel="fm-2507">
+    <title lang="zh">转央广新闻和报纸摘要</title>
+  </programme>
+  <programme start="20261210070000 +0800" stop="20261210073000 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
+  </programme>
+  <programme start="20261210073000 +0800" stop="20261210100000 +0800" channel="fm-2507">
+    <title lang="zh">994 早班车</title>
+  </programme>
+  <programme start="20261210100000 +0800" stop="20261210120000 +0800" channel="fm-2507">
+    <title lang="zh">乐爱乐动听</title>
+  </programme>
+  <programme start="20261210120000 +0800" stop="20261210140000 +0800" channel="fm-2507">
+    <title lang="zh">音乐正当午</title>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210160000 +0800" channel="fm-2507">
+    <title lang="zh">走在大路上</title>
+  </programme>
+  <programme start="20261210160000 +0800" stop="20261210183000 +0800" channel="fm-2507">
+    <title lang="zh">下班万岁</title>
+  </programme>
+  <programme start="20261210183000 +0800" stop="20261210190000 +0800" channel="fm-2507">
+    <title lang="zh">转央广全国新闻联播</title>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210235900 +0800" channel="fm-2507">
+    <title lang="zh">边走边听</title>
+    <desc lang="zh">边走边听</desc>
   </programme>
   <programme start="20261207060000 +0800" stop="20261207063000 +0800" channel="fm-2559">
     <title lang="zh">阜南新闻</title>
@@ -102483,8 +103976,11 @@
   <programme start="20261208161820 +0800" stop="20261208170710 +0800" channel="CCTV1">
     <title lang="zh">重器19</title>
   </programme>
-  <programme start="20261208170710 +0800" stop="20261208172610 +0800" channel="CCTV1">
-    <title lang="zh">第一动画乐园</title>
+  <programme start="20261208170710 +0800" stop="20261208172410 +0800" channel="CCTV1">
+    <title lang="zh">第一动画乐园:林海雪原</title>
+  </programme>
+  <programme start="20261208172410 +0800" stop="20261208173715 +0800" channel="CCTV1">
+    <title lang="zh">千秋诗颂</title>
   </programme>
   <programme start="20261208172610 +0800" stop="20261208173715 +0800" channel="CCTV1">
     <title lang="zh">千秋诗颂</title>
@@ -102510,19 +104006,25 @@
   <programme start="20261208193910 +0800" stop="20261208200700 +0800" channel="CCTV1">
     <title lang="zh">焦点访谈</title>
   </programme>
-  <programme start="20261208200700 +0800" stop="20261208204500 +0800" channel="CCTV1">
+  <programme start="20261208200700 +0800" stop="20261208205300 +0800" channel="CCTV1">
     <title lang="zh">多喜一家人27</title>
   </programme>
   <programme start="20261208204500 +0800" stop="20261208210300 +0800" channel="CCTV1">
     <title lang="zh">广告</title>
   </programme>
+  <programme start="20261208205300 +0800" stop="20261208210300 +0800" channel="CCTV1">
+    <title lang="zh">广告</title>
+  </programme>
   <programme start="20261208210200 +0800" stop="20261208214500 +0800" channel="CCTV1">
     <title lang="zh">多喜一家人28</title>
   </programme>
-  <programme start="20261208210300 +0800" stop="20261208214500 +0800" channel="CCTV1">
+  <programme start="20261208210300 +0800" stop="20261208214900 +0800" channel="CCTV1">
     <title lang="zh">多喜一家人28</title>
   </programme>
   <programme start="20261208214500 +0800" stop="20261208220000 +0800" channel="CCTV1">
+    <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261208214900 +0800" stop="20261208220000 +0800" channel="CCTV1">
     <title lang="zh">广告</title>
   </programme>
   <programme start="20261208220000 +0800" stop="20261208223615 +0800" channel="CCTV1">
@@ -103582,7 +105084,7 @@
     <title lang="zh">越战越勇</title>
   </programme>
   <programme start="20261208173300 +0800" stop="20261208183400 +0800" channel="CCTV3">
-    <title lang="zh">综艺喜乐汇</title>
+    <title lang="zh">爱笑时光机</title>
   </programme>
   <programme start="20261208183400 +0800" stop="20261208200000 +0800" channel="CCTV3">
     <title lang="zh">开门大吉</title>
@@ -103630,7 +105132,7 @@
     <title lang="zh">文化十分</title>
   </programme>
   <programme start="20261209072900 +0800" stop="20261209083300 +0800" channel="CCTV3">
-    <title lang="zh">新花路放-最美的心愿之旅(8)</title>
+    <title lang="zh">新花路放-最美的心愿之旅(10)</title>
   </programme>
   <programme start="20261209083300 +0800" stop="20261209100000 +0800" channel="CCTV3">
     <title lang="zh">你好时光Ⅱ(8)</title>
@@ -103647,8 +105149,8 @@
   <programme start="20261209132600 +0800" stop="20261209150200 +0800" channel="CCTV3">
     <title lang="zh">CMG冬日歌会:湖南双牌站</title>
   </programme>
-  <programme start="20261209150200 +0800" stop="20261209152400 +0800" channel="CCTV3">
-    <title lang="zh">综艺喜乐汇:锦绣神州歌曲集锦</title>
+  <programme start="20261209150200 +0800" stop="20261209152900 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇:锦绣神州歌曲集锦(9)</title>
   </programme>
   <programme start="20261209150700 +0800" stop="20261209152900 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇:锦绣神州歌曲集锦</title>
@@ -103695,22 +105197,37 @@
   <programme start="20261209234800 +0800" stop="20261209235959 +0800" channel="CCTV3">
     <title lang="zh">藏海传(8)</title>
   </programme>
-  <programme start="20261210000000 +0800" stop="20261210002900 +0800" channel="CCTV3">
+  <programme start="20261210000000 +0800" stop="20261210003400 +0800" channel="CCTV3">
     <title lang="zh">藏海传(8)</title>
   </programme>
   <programme start="20261210002900 +0800" stop="20261210011500 +0800" channel="CCTV3">
     <title lang="zh">藏海传(9)</title>
   </programme>
+  <programme start="20261210003400 +0800" stop="20261210012000 +0800" channel="CCTV3">
+    <title lang="zh">藏海传(9)</title>
+  </programme>
   <programme start="20261210011500 +0800" stop="20261210020100 +0800" channel="CCTV3">
+    <title lang="zh">藏海传(10)</title>
+  </programme>
+  <programme start="20261210012000 +0800" stop="20261210020600 +0800" channel="CCTV3">
     <title lang="zh">藏海传(10)</title>
   </programme>
   <programme start="20261210020100 +0800" stop="20261210025100 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
+  <programme start="20261210020600 +0800" stop="20261210025600 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇</title>
+  </programme>
   <programme start="20261210025100 +0800" stop="20261210034100 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
+  <programme start="20261210025600 +0800" stop="20261210034600 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇</title>
+  </programme>
   <programme start="20261210034100 +0800" stop="20261210050300 +0800" channel="CCTV3">
+    <title lang="zh">星光大道</title>
+  </programme>
+  <programme start="20261210034600 +0800" stop="20261210050300 +0800" channel="CCTV3">
     <title lang="zh">星光大道</title>
   </programme>
   <programme start="20261210050300 +0800" stop="20261210051300 +0800" channel="CCTV3">
@@ -104931,7 +106448,7 @@
   <programme start="20261208173100 +0800" stop="20261208190000 +0800" channel="CCTV5PLUS">
     <title lang="zh">CBA第10轮:山西汾酒-北京首钢</title>
   </programme>
-  <programme start="20261208190000 +0800" stop="20261208210300 +0800" channel="CCTV5PLUS">
+  <programme start="20261208190000 +0800" stop="20261208211500 +0800" channel="CCTV5PLUS">
     <title lang="zh">中国排球超级联赛女子第10轮</title>
   </programme>
   <programme start="20261208203100 +0800" stop="20261208213200 +0800" channel="CCTV5PLUS">
@@ -104940,16 +106457,25 @@
   <programme start="20261208210300 +0800" stop="20261208213200 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026/2027短道速滑世巡赛上海站</title>
   </programme>
+  <programme start="20261208211500 +0800" stop="20261208214400 +0800" channel="CCTV5PLUS">
+    <title lang="zh">2026/2027短道速滑世巡赛上海站</title>
+  </programme>
   <programme start="20261208213200 +0800" stop="20261208223400 +0800" channel="CCTV5PLUS">
+    <title lang="zh">国际马联场地障碍世界杯马德里站</title>
+  </programme>
+  <programme start="20261208214400 +0800" stop="20261208223400 +0800" channel="CCTV5PLUS">
     <title lang="zh">国际马联场地障碍世界杯马德里站</title>
   </programme>
   <programme start="20261208223400 +0800" stop="20261208235959 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026年ATP年终总决赛</title>
   </programme>
-  <programme start="20261209000000 +0800" stop="20261209000500 +0800" channel="CCTV5PLUS">
+  <programme start="20261209000000 +0800" stop="20261209001700 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026年ATP年终总决赛</title>
   </programme>
   <programme start="20261209000500 +0800" stop="20261209010600 +0800" channel="CCTV5PLUS">
+    <title lang="zh">速度滑冰世界杯日本带广站</title>
+  </programme>
+  <programme start="20261209001700 +0800" stop="20261209010600 +0800" channel="CCTV5PLUS">
     <title lang="zh">速度滑冰世界杯日本带广站</title>
   </programme>
   <programme start="20261209010600 +0800" stop="20261209023600 +0800" channel="CCTV5PLUS">
@@ -105888,16 +107414,22 @@
   <programme start="20261208193300 +0800" stop="20261208200300 +0800" channel="CCTV7">
     <title lang="zh">军事报道</title>
   </programme>
-  <programme start="20261208200300 +0800" stop="20261208200900 +0800" channel="CCTV7">
+  <programme start="20261208200300 +0800" stop="20261208201000 +0800" channel="CCTV7">
     <title lang="zh">国防微视频-军歌嘹亮:战长空</title>
   </programme>
   <programme start="20261208200900 +0800" stop="20261208204300 +0800" channel="CCTV7">
     <title lang="zh">防务新观察</title>
   </programme>
-  <programme start="20261208204300 +0800" stop="20261208211600 +0800" channel="CCTV7">
+  <programme start="20261208201000 +0800" stop="20261208204300 +0800" channel="CCTV7">
+    <title lang="zh">防务新观察</title>
+  </programme>
+  <programme start="20261208204300 +0800" stop="20261208211700 +0800" channel="CCTV7">
     <title lang="zh">军事纪实</title>
   </programme>
   <programme start="20261208211600 +0800" stop="20261208215200 +0800" channel="CCTV7">
+    <title lang="zh">军事科技</title>
+  </programme>
+  <programme start="20261208211700 +0800" stop="20261208215200 +0800" channel="CCTV7">
     <title lang="zh">军事科技</title>
   </programme>
   <programme start="20261208215200 +0800" stop="20261208224300 +0800" channel="CCTV7">
@@ -107013,8 +108545,11 @@
   <programme start="20261208143000 +0800" stop="20261208152800 +0800" channel="CCTV9">
     <title lang="zh">魅力万象(341):猎豹家族传奇(2)</title>
   </programme>
-  <programme start="20261208152800 +0800" stop="20261208155700 +0800" channel="CCTV9">
+  <programme start="20261208152800 +0800" stop="20261208155500 +0800" channel="CCTV9">
     <title lang="zh">故事中国(299):慢慢到达(1)</title>
+  </programme>
+  <programme start="20261208155500 +0800" stop="20261208162700 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(299):慢慢到达(2)</title>
   </programme>
   <programme start="20261208155700 +0800" stop="20261208162700 +0800" channel="CCTV9">
     <title lang="zh">故事中国(299):慢慢到达(2)</title>
@@ -107067,10 +108602,13 @@
   <programme start="20261209035400 +0800" stop="20261209041100 +0800" channel="CCTV9">
     <title lang="zh">9视频(342):古代时间简史(2)</title>
   </programme>
-  <programme start="20261209041100 +0800" stop="20261209044600 +0800" channel="CCTV9">
+  <programme start="20261209041100 +0800" stop="20261209044700 +0800" channel="CCTV9">
     <title lang="zh">活力·源(342):城市野性居民(2)</title>
   </programme>
   <programme start="20261209044600 +0800" stop="20261209051400 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(300):慢慢到达(3)</title>
+  </programme>
+  <programme start="20261209044700 +0800" stop="20261209051400 +0800" channel="CCTV9">
     <title lang="zh">故事中国(300):慢慢到达(3)</title>
   </programme>
   <programme start="20261209051400 +0800" stop="20261209054200 +0800" channel="CCTV9">
@@ -107986,7 +109524,7 @@
     <title lang="zh">雪中悍刀行(1)</title>
   </programme>
   <programme start="20261208190000 +0800" stop="20261208193000 +0800" channel="CCTV11">
-    <title lang="zh">青春戏苑:越调-白奶奶醉酒专辑</title>
+    <title lang="zh">典藏:越调-白奶奶醉酒专辑(2)</title>
   </programme>
   <programme start="20261208193000 +0800" stop="20261208211000 +0800" channel="CCTV11">
     <title lang="zh">乔太守乱点鸳鸯谱</title>
@@ -109435,10 +110973,10 @@
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
   <programme start="20261209060000 +0800" stop="20261209063500 +0800" channel="CCTV14">
-    <title lang="zh">风车剧场</title>
+    <title lang="zh">玉米人</title>
   </programme>
   <programme start="20261209063500 +0800" stop="20261209071500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">海莉心历险</title>
   </programme>
   <programme start="20261209071500 +0800" stop="20261209080000 +0800" channel="CCTV14">
     <title lang="zh">大风车:动物好伙伴</title>
@@ -109450,19 +110988,19 @@
     <title lang="zh">小小智慧树</title>
   </programme>
   <programme start="20261209084500 +0800" stop="20261209120000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊出没之小小世界Ⅱ</title>
   </programme>
   <programme start="20261209120000 +0800" stop="20261209133000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">布鲁伊Ⅰ</title>
   </programme>
   <programme start="20261209133000 +0800" stop="20261209140500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">呼叫超级土豆</title>
   </programme>
   <programme start="20261209140500 +0800" stop="20261209153000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">2049超能猩云队</title>
   </programme>
   <programme start="20261209153000 +0800" stop="20261209170000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">加菲猫的幸福生活</title>
   </programme>
   <programme start="20261209170000 +0800" stop="20261209171500 +0800" channel="CCTV14">
     <title lang="zh">新闻袋袋裤</title>
@@ -109480,7 +111018,7 @@
     <title lang="zh">名师有名堂Ⅲ(22)</title>
   </programme>
   <programme start="20261209184100 +0800" stop="20261209215000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊出没之小小世界Ⅱ</title>
   </programme>
   <programme start="20261209215000 +0800" stop="20261209224500 +0800" channel="CCTV14">
     <title lang="zh">一起「趣」观赛(43)</title>
@@ -111339,11 +112877,14 @@
   <programme start="20261208073300 +0800" stop="20261208080100 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场:家和万事兴之兄弟姐妹13</title>
   </programme>
-  <programme start="20261208080100 +0800" stop="20261208084000 +0800" channel="CCTV17">
+  <programme start="20261208080100 +0800" stop="20261208083900 +0800" channel="CCTV17">
     <title lang="zh">动画片:啦咘啦哆警长大战羚羚羊</title>
   </programme>
   <programme start="20261208080200 +0800" stop="20261208084100 +0800" channel="CCTV17">
     <title lang="zh">动画片:啦咘啦哆警长大战羚羚羊</title>
+  </programme>
+  <programme start="20261208083900 +0800" stop="20261208093100 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之兄弟姐妹14</title>
   </programme>
   <programme start="20261208084000 +0800" stop="20261208093100 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场:家和万事兴之兄弟姐妹14</title>
@@ -111396,13 +112937,19 @@
   <programme start="20261208153000 +0800" stop="20261208161700 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼10</title>
   </programme>
-  <programme start="20261208153400 +0800" stop="20261208161700 +0800" channel="CCTV17">
+  <programme start="20261208153400 +0800" stop="20261208161900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼10</title>
   </programme>
   <programme start="20261208161700 +0800" stop="20261208170100 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼11</title>
   </programme>
+  <programme start="20261208161900 +0800" stop="20261208170500 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:千金女贼11</title>
+  </programme>
   <programme start="20261208170100 +0800" stop="20261208175700 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:千金女贼12</title>
+  </programme>
+  <programme start="20261208170500 +0800" stop="20261208175700 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼12</title>
   </programme>
   <programme start="20261208175700 +0800" stop="20261208183000 +0800" channel="CCTV17">
@@ -111417,8 +112964,11 @@
   <programme start="20261208190000 +0800" stop="20261208193000 +0800" channel="CCTV17">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme start="20261208193000 +0800" stop="20261208193600 +0800" channel="CCTV17">
+  <programme start="20261208193000 +0800" stop="20261208193400 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261208193400 +0800" stop="20261208200700 +0800" channel="CCTV17">
+    <title lang="zh">去“湘”当有味的地方第二季</title>
   </programme>
   <programme start="20261208193500 +0800" stop="20261208193900 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
@@ -111432,11 +112982,17 @@
   <programme start="20261208200100 +0800" stop="20261208201000 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
+  <programme start="20261208200700 +0800" stop="20261208201700 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
+  </programme>
   <programme start="20261208201000 +0800" stop="20261208210000 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录13</title>
   </programme>
   <programme start="20261208201300 +0800" stop="20261208202100 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261208201700 +0800" stop="20261208210400 +0800" channel="CCTV17">
+    <title lang="zh">金鹰独播剧场:古乐风华录13</title>
   </programme>
   <programme start="20261208202100 +0800" stop="20261208210700 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录13</title>
@@ -111444,11 +113000,17 @@
   <programme start="20261208210000 +0800" stop="20261208210600 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
+  <programme start="20261208210400 +0800" stop="20261208211000 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
+  </programme>
   <programme start="20261208210600 +0800" stop="20261208215600 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录14</title>
   </programme>
   <programme start="20261208210700 +0800" stop="20261208211500 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261208211000 +0800" stop="20261208215600 +0800" channel="CCTV17">
+    <title lang="zh">金鹰独播剧场:古乐风华录14</title>
   </programme>
   <programme start="20261208211500 +0800" stop="20261208220100 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录14</title>
@@ -160216,6 +161778,9 @@ CHILL CLUB 為你帶來本地流行音樂，細聽港的歌聲。</desc>
   <programme start="20261208050000 +0800" stop="20261208084700 +0800" channel="國會頻道1台">
     <title lang="zh">前日立法院會議轉播</title>
   </programme>
+  <programme start="20261208080000 +0800" stop="20261208084700 +0800" channel="國會頻道1台">
+    <title lang="zh">內政委員會</title>
+  </programme>
   <programme start="20261208084700 +0800" stop="20261208090000 +0800" channel="國會頻道1台">
     <title lang="zh">週二會議預報</title>
   </programme>
@@ -161788,8 +163353,48 @@ CHILL CLUB 為你帶來本地流行音樂，細聽港的歌聲。</desc>
     <title lang="zh">蘿拉·柯茲現場直播</title>
     <desc lang="zh">蘿拉·柯茲透過新聞、法律與流行文化的視角，激發獨特的對話，並報導當天最有趣的故事。</desc>
   </programme>
-  <programme start="20261210130000 +0800" stop="20261211000000 +0800" channel="CNN">
+  <programme start="20261210130000 +0800" stop="20261210140000 +0800" channel="CNN">
     <title lang="zh">直播：艾力克斯·麥可森訪談錄</title>
     <desc lang="zh">艾歷克斯·麥可森以犀利的分析、嶄新的視角和幽默的幽默，探討這些屢聞的突發新聞。</desc>
+  </programme>
+  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="CNN">
+    <title lang="zh">直播：艾力克斯·麥可森訪談錄</title>
+    <desc lang="zh">艾歷克斯·麥可森以犀利的分析、嶄新的視角和幽默的幽默，探討這些屢聞的突發新聞。</desc>
+  </programme>
+  <programme start="20261210150000 +0800" stop="20261210160000 +0800" channel="CNN">
+    <title lang="zh">安德森庫珀 360 度全方位審視</title>
+    <desc lang="zh">安德森·庫珀在報導與調查方面不僅屢屢屢屢矚目;安德森仍致力於讓掌權者負起責任;與他同行的嘉賓經常包括政治與法律分析師。</desc>
+  </programme>
+  <programme start="20261210160000 +0800" stop="20261210170000 +0800" channel="CNN">
+    <title lang="zh">艾比菲利普 CNN 夜間新聞</title>
+    <desc lang="zh">艾比·菲利普在當天最重要的故事與議題上，主導一場座談會，探討塑造我們世界的議題。</desc>
+  </programme>
+  <programme start="20261210170000 +0800" stop="20261210180000 +0800" channel="CNN">
+    <title lang="zh">安德森庫珀 360 度全方位審視</title>
+    <desc lang="zh">安德森·庫珀在報導與調查方面不僅屢屢屢屢矚目;安德森仍致力於讓掌權者負起責任;與他同行的嘉賓經常包括政治與法律分析師。</desc>
+  </programme>
+  <programme start="20261210180000 +0800" stop="20261210190000 +0800" channel="CNN">
+    <title lang="zh">Live: CNN Headline Express</title>
+    <desc lang="zh">布萊德·史密斯為您帶來最熱門的新聞標題與最值得關注的精彩報導。</desc>
+  </programme>
+  <programme start="20261210190000 +0800" stop="20261210200000 +0800" channel="CNN">
+    <title lang="zh">Live: CNN This Morning</title>
+    <desc lang="zh">來自世界各地的故事，以及與奧迪·科尼什的對話。</desc>
+  </programme>
+  <programme start="20261210200000 +0800" stop="20261210210000 +0800" channel="CNN">
+    <title lang="zh">Live: CNN News Central</title>
+    <desc lang="zh">來自全球的最新消息，由CNN沉浸式新聞中心約翰·伯曼、凱特·博爾杜安和莎拉·西德納一同直播。</desc>
+  </programme>
+  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="CNN">
+    <title lang="zh">Live: CNN News Central</title>
+    <desc lang="zh">來自全球的最新消息，由CNN沉浸式新聞中心約翰·伯曼、凱特·博爾杜安和莎拉·西德納一同直播。</desc>
+  </programme>
+  <programme start="20261210220000 +0800" stop="20261210230000 +0800" channel="CNN">
+    <title lang="zh">Live: CNN News Central</title>
+    <desc lang="zh">來自全球的最新消息，由CNN沉浸式新聞中心約翰·伯曼、凱特·博爾杜安和莎拉·西德納一同直播。</desc>
+  </programme>
+  <programme start="20261210230000 +0800" stop="20261211000000 +0800" channel="CNN">
+    <title lang="zh">Live: The Situation Room</title>
+    <desc lang="zh">沃爾夫·布利澤和帕梅拉·布朗是來自世界各地突發新聞、政治和非凡報導的指揮中心。</desc>
   </programme>
   </tv>
