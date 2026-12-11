@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://m3u.tinyplab.com/epg.xml"
+#EXTM3U
 #EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/IHOT爱体育.png" group-title="IHOT频道",iHOT 爱体育
 http://111.22.153.159:35455/itv/2000000004000000060.m3u8?cdn=hnbblive
 #EXTINF:-1 tvg-id="newtv精品体育" tvg-name="newtv精品体育" tvg-logo="https://live.fanmingming.com/tv/NEWTV精品体育.png" group-title="NewTV",NewTV精品体育

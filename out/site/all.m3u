@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://m3u.tinyplab.com/epg.xml"
+#EXTM3U
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视" group-title="4K8K频道",东方卫视4K
 http://101.35.240.114:88/live.php?id=东方卫视4K
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视" group-title="4K8K频道",北京卫视4K
