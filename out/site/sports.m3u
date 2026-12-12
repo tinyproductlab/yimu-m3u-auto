@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://m3u.tinyplab.com/epg.xml"
 #EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/IHOT爱体育.png" group-title="IHOT频道",iHOT 爱体育
 http://111.22.153.159:35455/itv/2000000004000000060.m3u8?cdn=hnbblive
 #EXTINF:-1 tvg-id="newtv精品体育" tvg-name="newtv精品体育" tvg-logo="https://live.fanmingming.com/tv/NEWTV精品体育.png" group-title="NewTV",NewTV精品体育
@@ -28,25 +28,11 @@ http://livealone302.iqilu.com/iqilu/typd.m3u8
 #EXTINF:-1 tvg-id="iHOT爱体育" tvg-name="iHOT爱体育" tvg-logo="https://live.fanmingming.com/tv/IHOT爱体育.png" group-title="iHOT",iHOT爱体育
 http://gslbserv.itv.cmvideo.cn/6000000006000290630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000290630&livemode=1&stbId=3
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="•中國「Relay」",CCTV 5 体育「Relay」
-https://iptv.yang-1989.xyz/cn/cyf9kp.m3u8
+https://iptv.yang-1989.xyz/cn/hsychw.m3u8
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5%2B.webp" group-title="•中國「Relay」",CCTV 5+ 体育赛事「Relay」
-https://iptv.yang-1989.xyz/cn/2peu2u.m3u8
-#EXTINF:-1 tvg-id="fm-845" tvg-name="五星体育广播" tvg-logo="https://img-ossimg.ajmide.com/program/1CMhRD.png" group-title="•電台「Relay」",五星体育广播
-https://iptv.yang-1989.xyz/radio/erdpha.m3u8
-#EXTINF:-1 tvg-id="fm-359" tvg-name="北京体育广播" tvg-logo="https://ytmedia.radio.cn/25010/adfile/202607/27/23/b2026072723341.jpg" group-title="•電台「Relay」",北京体育广播
-https://iptv.yang-1989.xyz/radio/a754p8.m3u8
-#EXTINF:-1 tvg-id="fm-424" tvg-name="南京体育广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202412%2F04%2F10%2FdkJuzmPKVSUBKt3cO46FNGpSiVQjUo2hcsckMbnQyQj2n2024120410883.jpg" group-title="•電台「Relay」",南京体育广播
-https://iptv.yang-1989.xyz/radio/9dupq7.m3u8
-#EXTINF:-1 tvg-id="fm-820" tvg-name="大连体育广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10608969.png" group-title="•電台「Relay」",大连体育广播
-https://iptv.yang-1989.xyz/radio/frkq3g.m3u8
-#EXTINF:-1 tvg-id="fm-520" tvg-name="山东体育休闲广播" tvg-logo="https://ytmedia.radio.cn/CCYT%2F202409%2F10%2F21%2FuNd3iTBKmLj72024091021147.jpg" group-title="•電台「Relay」",山东体育休闲广播
-https://iptv.yang-1989.xyz/radio/e92sab.m3u8
-#EXTINF:-1 tvg-id="fm-764" tvg-name="秦皇岛体育音乐广播" tvg-logo="http://ytmedia.radio.cn/radioLogo/10593013.png" group-title="•電台「Relay」",秦皇岛体育音乐广播
-https://iptv.yang-1989.xyz/radio/77p7sz.m3u8
-#EXTINF:-1 tvg-id="fm-1005" tvg-name="青岛音乐体育广播" tvg-logo="https://ytmedia.radio.cn/25010/adfile/202607/08/09/952qpSnAj3tdMRXpLZDZV4aD2026070809607.jpg" group-title="•電台「Relay」",青岛音乐体育广播
-https://iptv.yang-1989.xyz/radio/r4vecd.m3u8
+https://iptv.yang-1989.xyz/cn/chcf5n.m3u8
 #EXTINF:-1 tvg-id="Now Sports 精選" tvg-name="Now Sports 精選" tvg-logo="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" group-title="•香港「Relay」",Now Sports 精選「Relay」
-https://iptv.yang-1989.xyz/hk/5h273t.m3u8
+https://iptv.yang-1989.xyz/hk/9c83xx.m3u8
 #EXTINF:-1 tvg-id="BRTV体育休闲" tvg-name="北京体育休闲" tvg-logo="https://live.fanmingming.cn/tv/北京体育休闲.png" group-title="☘️北京频道",BRTV体育休闲
 http://smjdenny.eu.org:35455/bptv/10000100000000050000000003870779.m3u8
 #EXTINF:-1 tvg-id="安徽综艺体育" tvg-name="安徽综艺体育" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/anhui/Anhui4.png" group-title="☘️安徽频道",安徽综艺体育
