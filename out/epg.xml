@@ -3752,10 +3752,13 @@
   <programme start="20261217005000 +0800" stop="20261217013600 +0800" channel="CCTV2">
     <title lang="zh">中国经济大讲堂</title>
   </programme>
-  <programme start="20261217013600 +0800" stop="20261217014700 +0800" channel="CCTV2">
+  <programme start="20261217013600 +0800" stop="20261217014800 +0800" channel="CCTV2">
     <title lang="zh">雕琢岁月(2)</title>
   </programme>
   <programme start="20261217014700 +0800" stop="20261217021300 +0800" channel="CCTV2">
+    <title lang="zh">精品财经纪录</title>
+  </programme>
+  <programme start="20261217014800 +0800" stop="20261217021300 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录</title>
   </programme>
   <programme start="20261217021300 +0800" stop="20261217025800 +0800" channel="CCTV2">
@@ -3764,16 +3767,22 @@
   <programme start="20261217025800 +0800" stop="20261217033300 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:大泰山(3)</title>
   </programme>
-  <programme start="20261217033300 +0800" stop="20261217043200 +0800" channel="CCTV2">
+  <programme start="20261217033300 +0800" stop="20261217043300 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
   <programme start="20261217043200 +0800" stop="20261217050100 +0800" channel="CCTV2">
     <title lang="zh">回家吃饭</title>
   </programme>
-  <programme start="20261217050100 +0800" stop="20261217053100 +0800" channel="CCTV2">
+  <programme start="20261217043300 +0800" stop="20261217050100 +0800" channel="CCTV2">
+    <title lang="zh">回家吃饭</title>
+  </programme>
+  <programme start="20261217050100 +0800" stop="20261217053200 +0800" channel="CCTV2">
     <title lang="zh">消费新主张</title>
   </programme>
   <programme start="20261217053100 +0800" stop="20261217055800 +0800" channel="CCTV2">
+    <title lang="zh">解码财经</title>
+  </programme>
+  <programme start="20261217053200 +0800" stop="20261217055800 +0800" channel="CCTV2">
     <title lang="zh">解码财经</title>
   </programme>
   <programme start="20261217055800 +0800" stop="20261217055900 +0800" channel="CCTV2">
