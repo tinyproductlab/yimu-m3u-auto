@@ -13,7 +13,7 @@
       "degraded_cache": false
     },
     "kimentanm": {
-      "fetched": 76,
+      "fetched": 78,
       "degraded_cache": false
     },
     "suxuang": {
@@ -21,11 +21,11 @@
       "degraded_cache": false
     }
   },
-  "generated_at": "2026-12-18 12:52:50 UTC",
-  "deduped": 1272,
-  "final": 1272,
+  "generated_at": "2026-12-18 22:03:48 UTC",
+  "deduped": 1274,
+  "final": 1274,
   "epg": {
     "channels": 85,
-    "programmes": 14175
+    "programmes": 14317
   }
 }
