@@ -175,10 +175,6 @@
     <display-name>Now新聞台</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/Now新聞台.webp" />
   </channel>
-  <channel id="Now財經台">
-    <display-name>Now財經台</display-name>
-    <icon src="https://iptv.yang-1989.xyz/logo/Now財經台.webp" />
-  </channel>
   <channel id="Now Sports 精選">
     <display-name>Now Sports 精選</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/Now%20Sports%20精選.webp" />
@@ -3117,13 +3113,13 @@
     <title lang="zh">小城大事7</title>
   </programme>
   <programme start="20261217170650 +0800" stop="20261217173725 +0800" channel="CCTV1">
-    <title lang="zh">第一动画乐园</title>
+    <title lang="zh">第一动画乐园:林海雪原</title>
   </programme>
   <programme start="20261217173725 +0800" stop="20261217181955 +0800" channel="CCTV1">
     <title lang="zh">生活圈</title>
   </programme>
   <programme start="20261217181955 +0800" stop="20261217185055 +0800" channel="CCTV1">
-    <title lang="zh">农耕探文明第四季</title>
+    <title lang="zh">农耕探文明第四季18</title>
   </programme>
   <programme start="20261217185055 +0800" stop="20261217190000 +0800" channel="CCTV1">
     <title lang="zh">秘境之眼</title>
@@ -3137,13 +3133,19 @@
   <programme start="20261217193200 +0800" stop="20261217193925 +0800" channel="CCTV1">
     <title lang="zh">天气预报</title>
   </programme>
-  <programme start="20261217193925 +0800" stop="20261217200700 +0800" channel="CCTV1">
+  <programme start="20261217193925 +0800" stop="20261217200800 +0800" channel="CCTV1">
     <title lang="zh">焦点访谈</title>
   </programme>
   <programme start="20261217200700 +0800" stop="20261217204500 +0800" channel="CCTV1">
     <title lang="zh">家在澳门5</title>
   </programme>
+  <programme start="20261217200800 +0800" stop="20261217205400 +0800" channel="CCTV1">
+    <title lang="zh">家在澳门5</title>
+  </programme>
   <programme start="20261217204500 +0800" stop="20261217210300 +0800" channel="CCTV1">
+    <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261217205400 +0800" stop="20261217210300 +0800" channel="CCTV1">
     <title lang="zh">广告</title>
   </programme>
   <programme start="20261217210300 +0800" stop="20261217214500 +0800" channel="CCTV1">
@@ -3866,13 +3868,19 @@
   <programme start="20261217233600 +0800" stop="20261217235959 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
-  <programme start="20261218000000 +0800" stop="20261218003900 +0800" channel="CCTV2">
+  <programme start="20261218000000 +0800" stop="20261218004000 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
   <programme start="20261218003900 +0800" stop="20261218010900 +0800" channel="CCTV2">
     <title lang="zh">经济半小时</title>
   </programme>
+  <programme start="20261218004000 +0800" stop="20261218011000 +0800" channel="CCTV2">
+    <title lang="zh">经济半小时</title>
+  </programme>
   <programme start="20261218010900 +0800" stop="20261218020900 +0800" channel="CCTV2">
+    <title lang="zh">职场健康课</title>
+  </programme>
+  <programme start="20261218011000 +0800" stop="20261218020900 +0800" channel="CCTV2">
     <title lang="zh">职场健康课</title>
   </programme>
   <programme start="20261218020900 +0800" stop="20261218025300 +0800" channel="CCTV2">
@@ -4323,7 +4331,7 @@
     <title lang="zh">全民畅舞(28)</title>
   </programme>
   <programme start="20261217170000 +0800" stop="20261217180400 +0800" channel="CCTV3">
-    <title lang="zh">综艺喜乐汇</title>
+    <title lang="zh">爱笑时光机</title>
   </programme>
   <programme start="20261217180400 +0800" stop="20261217193000 +0800" channel="CCTV3">
     <title lang="zh">开门大吉</title>
@@ -5009,8 +5017,8 @@
   <programme start="20261218092800 +0800" stop="20261218095800 +0800" channel="CCTV4">
     <title lang="zh">中国文艺</title>
   </programme>
-  <programme start="20261218095800 +0800" stop="20261218100200 +0800" channel="CCTV4">
-    <title lang="zh">《记住乡愁》片段展播(33)</title>
+  <programme start="20261218095800 +0800" stop="20261218105700 +0800" channel="CCTV4">
+    <title lang="zh">山海藏珍(1)</title>
   </programme>
   <programme start="20261218100200 +0800" stop="20261218100600 +0800" channel="CCTV4">
     <title lang="zh">《记住乡愁》片段展播(34)</title>
@@ -5022,6 +5030,9 @@
     <title lang="zh">《记住乡愁》片段展播(35)</title>
   </programme>
   <programme start="20261218105500 +0800" stop="20261218113000 +0800" channel="CCTV4">
+    <title lang="zh">国家记忆</title>
+  </programme>
+  <programme start="20261218105700 +0800" stop="20261218113000 +0800" channel="CCTV4">
     <title lang="zh">国家记忆</title>
   </programme>
   <programme start="20261218113000 +0800" stop="20261218120000 +0800" channel="CCTV4">
@@ -6941,10 +6952,13 @@
   <programme start="20261217193300 +0800" stop="20261217200300 +0800" channel="CCTV7">
     <title lang="zh">军事报道</title>
   </programme>
-  <programme start="20261217200300 +0800" stop="20261217200900 +0800" channel="CCTV7">
+  <programme start="20261217200300 +0800" stop="20261217201000 +0800" channel="CCTV7">
     <title lang="zh">国防微视频-军歌嘹亮</title>
   </programme>
   <programme start="20261217200900 +0800" stop="20261217204300 +0800" channel="CCTV7">
+    <title lang="zh">防务新观察</title>
+  </programme>
+  <programme start="20261217201000 +0800" stop="20261217204300 +0800" channel="CCTV7">
     <title lang="zh">防务新观察</title>
   </programme>
   <programme start="20261217204300 +0800" stop="20261217211600 +0800" channel="CCTV7">
@@ -8042,8 +8056,11 @@
   <programme start="20261217192700 +0800" stop="20261217200000 +0800" channel="CCTV9">
     <title lang="zh">活力·源(104):中老铁路纪行(1)</title>
   </programme>
-  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="CCTV9">
+  <programme start="20261217200000 +0800" stop="20261217204400 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(354):义净(1)</title>
+  </programme>
+  <programme start="20261217204400 +0800" stop="20261217210000 +0800" channel="CCTV9">
+    <title lang="zh">荒野之上</title>
   </programme>
   <programme start="20261217210000 +0800" stop="20261217220400 +0800" channel="CCTV9">
     <title lang="zh">寰宇视野:金雕-野性的呼唤(1)</title>
@@ -8066,13 +8083,19 @@
   <programme start="20261218012700 +0800" stop="20261218022300 +0800" channel="CCTV9">
     <title lang="zh">魅力万象(351)</title>
   </programme>
-  <programme start="20261218022300 +0800" stop="20261218025300 +0800" channel="CCTV9">
+  <programme start="20261218022300 +0800" stop="20261218025400 +0800" channel="CCTV9">
     <title lang="zh">活力·源(351)</title>
   </programme>
   <programme start="20261218025300 +0800" stop="20261218035400 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(354):义净(1)</title>
   </programme>
+  <programme start="20261218025400 +0800" stop="20261218035500 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(354):义净(1)</title>
+  </programme>
   <programme start="20261218035400 +0800" stop="20261218041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(351):虫儿飞(5)</title>
+  </programme>
+  <programme start="20261218035500 +0800" stop="20261218041100 +0800" channel="CCTV9">
     <title lang="zh">9视频(351):虫儿飞(5)</title>
   </programme>
   <programme start="20261218041100 +0800" stop="20261218044600 +0800" channel="CCTV9">
@@ -9015,7 +9038,7 @@
     <title lang="zh">雪中悍刀行(19)</title>
   </programme>
   <programme start="20261217190000 +0800" stop="20261217193000 +0800" channel="CCTV11">
-    <title lang="zh">青春戏苑:豫剧-花枪缘专辑(2)</title>
+    <title lang="zh">典藏:豫剧-花枪缘专辑(2)</title>
   </programme>
   <programme start="20261217193000 +0800" stop="20261217203000 +0800" channel="CCTV11">
     <title lang="zh">中国戏曲像音像集萃:寄印传奇</title>
@@ -10461,10 +10484,10 @@
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
   <programme start="20261218060000 +0800" stop="20261218063500 +0800" channel="CCTV14">
-    <title lang="zh">风车剧场</title>
+    <title lang="zh">玉米人</title>
   </programme>
   <programme start="20261218063500 +0800" stop="20261218071500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">海莉心历险</title>
   </programme>
   <programme start="20261218071500 +0800" stop="20261218080000 +0800" channel="CCTV14">
     <title lang="zh">动感特区</title>
@@ -10476,19 +10499,19 @@
     <title lang="zh">小小智慧树</title>
   </programme>
   <programme start="20261218084500 +0800" stop="20261218120000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊熊帮帮团</title>
   </programme>
   <programme start="20261218120000 +0800" stop="20261218133000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">布鲁伊</title>
   </programme>
   <programme start="20261218133000 +0800" stop="20261218140500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">嘿,托玛</title>
   </programme>
   <programme start="20261218140500 +0800" stop="20261218153000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">我的哪吒与变形金刚</title>
   </programme>
   <programme start="20261218153000 +0800" stop="20261218170000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">加菲猫的幸福生活</title>
   </programme>
   <programme start="20261218170000 +0800" stop="20261218171500 +0800" channel="CCTV14">
     <title lang="zh">新闻袋袋裤</title>
@@ -10500,7 +10523,7 @@
     <title lang="zh">智慧树</title>
   </programme>
   <programme start="20261218183500 +0800" stop="20261218215000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊熊帮帮团</title>
   </programme>
   <programme start="20261218215000 +0800" stop="20261218224500 +0800" channel="CCTV14">
     <title lang="zh">一起「趣」观赛(44)</title>
@@ -12365,17 +12388,29 @@
   <programme start="20261217145200 +0800" stop="20261217153300 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场:家和万事兴之花好月圆20</title>
   </programme>
-  <programme start="20261217153300 +0800" stop="20261217162200 +0800" channel="CCTV17">
+  <programme start="20261217153300 +0800" stop="20261217161800 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼37</title>
+  </programme>
+  <programme start="20261217161800 +0800" stop="20261217170500 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:千金女贼38</title>
   </programme>
   <programme start="20261217162200 +0800" stop="20261217170900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼38</title>
   </programme>
+  <programme start="20261217170500 +0800" stop="20261217175000 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:千金女贼39</title>
+  </programme>
   <programme start="20261217170900 +0800" stop="20261217175500 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼39</title>
   </programme>
+  <programme start="20261217175000 +0800" stop="20261217175600 +0800" channel="CCTV17">
+    <title lang="zh">国宝时刻第二季</title>
+  </programme>
   <programme start="20261217175500 +0800" stop="20261217180000 +0800" channel="CCTV17">
     <title lang="zh">国宝时刻第二季</title>
+  </programme>
+  <programme start="20261217175600 +0800" stop="20261217183000 +0800" channel="CCTV17">
+    <title lang="zh">新闻大求真</title>
   </programme>
   <programme start="20261217175700 +0800" stop="20261217183000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
@@ -12392,7 +12427,7 @@
   <programme start="20261217190000 +0800" stop="20261217193000 +0800" channel="CCTV17">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme start="20261217193000 +0800" stop="20261217193100 +0800" channel="CCTV17">
+  <programme start="20261217193000 +0800" stop="20261217193600 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
   <programme start="20261217193100 +0800" stop="20261217200700 +0800" channel="CCTV17">
@@ -12401,14 +12436,26 @@
   <programme start="20261217193500 +0800" stop="20261217200700 +0800" channel="CCTV17">
     <title lang="zh">去“湘”当有味的地方第二季</title>
   </programme>
+  <programme start="20261217193600 +0800" stop="20261217195900 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:箴言书院4</title>
+  </programme>
+  <programme start="20261217195900 +0800" stop="20261217200900 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
+  </programme>
   <programme start="20261217200700 +0800" stop="20261217201000 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261217200900 +0800" stop="20261217205600 +0800" channel="CCTV17">
+    <title lang="zh">金鹰独播剧场:古乐风华录27</title>
   </programme>
   <programme start="20261217201000 +0800" stop="20261217210200 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录27</title>
   </programme>
   <programme start="20261217201700 +0800" stop="20261217210400 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录27</title>
+  </programme>
+  <programme start="20261217205600 +0800" stop="20261217210500 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
   </programme>
   <programme start="20261217210200 +0800" stop="20261217210500 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
@@ -12461,11 +12508,20 @@
   <programme start="20261218025300 +0800" stop="20261218032200 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
   </programme>
-  <programme start="20261218032200 +0800" stop="20261218035100 +0800" channel="CCTV17">
+  <programme start="20261218032200 +0800" stop="20261218035400 +0800" channel="CCTV17">
     <title lang="zh">平民英雄</title>
   </programme>
   <programme start="20261218035100 +0800" stop="20261218044200 +0800" channel="CCTV17">
     <title lang="zh">纪录片</title>
+  </programme>
+  <programme start="20261218035400 +0800" stop="20261218040200 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:中国官箴4</title>
+  </programme>
+  <programme start="20261218040200 +0800" stop="20261218041000 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:中国官箴5</title>
+  </programme>
+  <programme start="20261218041000 +0800" stop="20261218044200 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:中国官箴6</title>
   </programme>
   <programme start="20261218044200 +0800" stop="20261218051100 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
@@ -12473,23 +12529,35 @@
   <programme start="20261218051100 +0800" stop="20261218054100 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
   </programme>
-  <programme start="20261218054100 +0800" stop="20261218060900 +0800" channel="CCTV17">
+  <programme start="20261218054100 +0800" stop="20261218063000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
   </programme>
   <programme start="20261218060900 +0800" stop="20261218070000 +0800" channel="CCTV17">
     <title lang="zh">纪录片</title>
   </programme>
+  <programme start="20261218063000 +0800" stop="20261218065500 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:马王堆·岁月不朽1</title>
+  </programme>
+  <programme start="20261218065500 +0800" stop="20261218070000 +0800" channel="CCTV17">
+    <title lang="zh">国宝时刻第二季</title>
+  </programme>
   <programme start="20261218070000 +0800" stop="20261218070100 +0800" channel="CCTV17">
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
-  <programme start="20261218070100 +0800" stop="20261218073500 +0800" channel="CCTV17">
+  <programme start="20261218070100 +0800" stop="20261218073000 +0800" channel="CCTV17">
     <title lang="zh">湖南新闻联播</title>
+  </programme>
+  <programme start="20261218073000 +0800" stop="20261218080300 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆17</title>
   </programme>
   <programme start="20261218073500 +0800" stop="20261218080300 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
   </programme>
-  <programme start="20261218080300 +0800" stop="20261218084300 +0800" channel="CCTV17">
-    <title lang="zh">动画片:啦咘啦哆警长大战羚羚羊</title>
+  <programme start="20261218080300 +0800" stop="20261218084000 +0800" channel="CCTV17">
+    <title lang="zh">动画片:啦咘啦哆警长大战羚羚羊第二季</title>
+  </programme>
+  <programme start="20261218084000 +0800" stop="20261218093200 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆18</title>
   </programme>
   <programme start="20261218084300 +0800" stop="20261218092900 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
@@ -12497,8 +12565,17 @@
   <programme start="20261218092900 +0800" stop="20261218103100 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
   </programme>
+  <programme start="20261218093200 +0800" stop="20261218102500 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆19</title>
+  </programme>
+  <programme start="20261218102500 +0800" stop="20261218111700 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆20</title>
+  </programme>
   <programme start="20261218103100 +0800" stop="20261218112000 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
+  </programme>
+  <programme start="20261218111700 +0800" stop="20261218121000 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆21</title>
   </programme>
   <programme start="20261218112000 +0800" stop="20261218121000 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
@@ -12506,11 +12583,17 @@
   <programme start="20261218121000 +0800" stop="20261218123000 +0800" channel="CCTV17">
     <title lang="zh">午间新闻</title>
   </programme>
-  <programme start="20261218123000 +0800" stop="20261218123900 +0800" channel="CCTV17">
+  <programme start="20261218123000 +0800" stop="20261218123500 +0800" channel="CCTV17">
     <title lang="zh">卫视气象站</title>
+  </programme>
+  <programme start="20261218123500 +0800" stop="20261218133300 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆22</title>
   </programme>
   <programme start="20261218123900 +0800" stop="20261218133600 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
+  </programme>
+  <programme start="20261218133300 +0800" stop="20261218143100 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆23</title>
   </programme>
   <programme start="20261218133600 +0800" stop="20261218141800 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
@@ -12518,8 +12601,14 @@
   <programme start="20261218141800 +0800" stop="20261218145900 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
   </programme>
+  <programme start="20261218143100 +0800" stop="20261218153000 +0800" channel="CCTV17">
+    <title lang="zh">偶像独播剧场:家和万事兴之花好月圆24</title>
+  </programme>
   <programme start="20261218145900 +0800" stop="20261218153300 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场</title>
+  </programme>
+  <programme start="20261218153000 +0800" stop="20261218162200 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:千金女贼40</title>
   </programme>
   <programme start="20261218153300 +0800" stop="20261218162200 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼40</title>
@@ -12527,8 +12616,11 @@
   <programme start="20261218162200 +0800" stop="20261218170900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼41</title>
   </programme>
-  <programme start="20261218170900 +0800" stop="20261218175600 +0800" channel="CCTV17">
+  <programme start="20261218170900 +0800" stop="20261218175000 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼42</title>
+  </programme>
+  <programme start="20261218175000 +0800" stop="20261218175600 +0800" channel="CCTV17">
+    <title lang="zh">国宝时刻第二季</title>
   </programme>
   <programme start="20261218175600 +0800" stop="20261218183000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
@@ -12542,19 +12634,28 @@
   <programme start="20261218190000 +0800" stop="20261218193000 +0800" channel="CCTV17">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme start="20261218193000 +0800" stop="20261218193400 +0800" channel="CCTV17">
+  <programme start="20261218193000 +0800" stop="20261218193200 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261218193200 +0800" stop="20261218201000 +0800" channel="CCTV17">
+    <title lang="zh">流动未来1</title>
   </programme>
   <programme start="20261218193400 +0800" stop="20261218201500 +0800" channel="CCTV17">
     <title lang="zh">去“湘”当有味的地方第二季</title>
   </programme>
+  <programme start="20261218201000 +0800" stop="20261218220000 +0800" channel="CCTV17">
+    <title lang="zh">声生不息·天涯共此时</title>
+  </programme>
   <programme start="20261218201500 +0800" stop="20261218220000 +0800" channel="CCTV17">
     <title lang="zh">声生不息·天涯共此时</title>
   </programme>
-  <programme start="20261218220000 +0800" stop="20261218234100 +0800" channel="CCTV17">
+  <programme start="20261218220000 +0800" stop="20261218235000 +0800" channel="CCTV17">
     <title lang="zh">先出发再说</title>
   </programme>
   <programme start="20261218234100 +0800" stop="20261218235959 +0800" channel="CCTV17">
+    <title lang="zh">声生不息·天涯共此时</title>
+  </programme>
+  <programme start="20261218235000 +0800" stop="20261218235959 +0800" channel="CCTV17">
     <title lang="zh">声生不息·天涯共此时</title>
   </programme>
   <programme start="20261219000000 +0800" stop="20261219011400 +0800" channel="CCTV17">
@@ -28800,989 +28901,6 @@ COLLAR 自2022年初正式出道，至今已有將近三年半的時間。而在
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
   <programme start="20261219233000 +0800" stop="20261220000000 +0800" channel="Now新聞台">
-    <title lang="zh">Now深宵新聞[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215000000 +0800" stop="20261215010000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261214</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261215010000 +0800" stop="20261215020000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261215020000 +0800" stop="20261215023000 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261214</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261215023000 +0800" stop="20261215030000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261214</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261215030000 +0800" stop="20261215060000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261215060000 +0800" stop="20261215063000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261215 第一節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261215063000 +0800" stop="20261215070000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261215 第一節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261215070000 +0800" stop="20261215073000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261215 第二節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261215073000 +0800" stop="20261215080000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261215 第二節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261215080000 +0800" stop="20261215083000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261215 第三節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261215083000 +0800" stop="20261215090000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261215 第三節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261215090000 +0800" stop="20261215093000 +0800" channel="Now財經台">
-    <title lang="zh">牛熊先機[直播]</title>
-    <desc lang="zh">每朝開市前主持聯同各方專家點出左右市埸主要因素, 總結股市、金市、匯市、油價等表現, 開市是牛是熊, 為你全面剖析。</desc>
-  </programme>
-  <programme start="20261215093000 +0800" stop="20261215110000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261215 第一節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261215110000 +0800" stop="20261215120000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261215 第二節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261215120000 +0800" stop="20261215123000 +0800" channel="Now財經台">
-    <title lang="zh">午間股評 -20261215[直播]</title>
-    <desc lang="zh">專家檢討早市整體表現, 探討個別股票成敗得失, 專業分析員提供買賣資訊, 輔助投資者進一步掌握股壇形勢, 部署下午再戰。</desc>
-  </programme>
-  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="Now財經台">
-    <title lang="zh">Now午間新聞</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215130000 +0800" stop="20261215150000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261215 第三節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261215150000 +0800" stop="20261215160000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261215 第四節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261215160000 +0800" stop="20261215170000 +0800" channel="Now財經台">
-    <title lang="zh">收市檢討 -20261215[直播]</title>
-    <desc lang="zh">即日市況, 作出深入淺出的分析, 並會為接聽觀眾電話, 為投資者提供中肯的買賣策略。</desc>
-  </programme>
-  <programme start="20261215170000 +0800" stop="20261215172500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215172500 +0800" stop="20261215173000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261215173000 +0800" stop="20261215175500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215175500 +0800" stop="20261215180000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261215180000 +0800" stop="20261215183000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215183000 +0800" stop="20261215190000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215192100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261215192100 +0800" stop="20261215192400 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261215192400 +0800" stop="20261215193000 +0800" channel="Now財經台">
-    <title lang="zh">THEi高科院 呈獻: 創科著陸-實戰方程式 -學以致用  智見未來</title>
-    <desc lang="zh">電動車普及化, 移動機械人可隨時上門充電；吞嚥困難長者, 照護食色香味俱全。北部都會區機遇處處, 產、學、研緊密聯繫, 培育應用科學人才, 香港高等教育科技學院(THEi)呈獻, 節目【創科著陸】應對社會需求, 譜寫實戰方程式。</desc>
-  </programme>
-  <programme start="20261215193000 +0800" stop="20261215195500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261215195500 +0800" stop="20261215200000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261215200000 +0800" stop="20261215202100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261215202100 +0800" stop="20261215203000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261215203000 +0800" stop="20261215205100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261215205100 +0800" stop="20261215210000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261215212100 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261215</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261215212100 +0800" stop="20261215213000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261215213000 +0800" stop="20261215223000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261215</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261215223000 +0800" stop="20261215230000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261215[直播]</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261215230000 +0800" stop="20261215232100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261215232100 +0800" stop="20261215233000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261215233000 +0800" stop="20261216000000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段精華 -20261215</title>
-  </programme>
-  <programme start="20261216000000 +0800" stop="20261216010000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261215</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261216010000 +0800" stop="20261216012100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216012100 +0800" stop="20261216013000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216013000 +0800" stop="20261216015100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216015100 +0800" stop="20261216020000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216020000 +0800" stop="20261216022100 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261215</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261216022100 +0800" stop="20261216023000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216023000 +0800" stop="20261216030000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261215</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261216030000 +0800" stop="20261216032100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216032100 +0800" stop="20261216033000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216033000 +0800" stop="20261216035100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216035100 +0800" stop="20261216040000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216040000 +0800" stop="20261216042100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216042100 +0800" stop="20261216043000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216043000 +0800" stop="20261216045100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216045100 +0800" stop="20261216050000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216050000 +0800" stop="20261216052100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216052100 +0800" stop="20261216053000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216053000 +0800" stop="20261216055100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216055100 +0800" stop="20261216060000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216060000 +0800" stop="20261216063000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261216 第一節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261216063000 +0800" stop="20261216070000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261216 第一節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261216070000 +0800" stop="20261216073000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261216 第二節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261216073000 +0800" stop="20261216080000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261216 第二節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261216080000 +0800" stop="20261216083000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261216 第三節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261216083000 +0800" stop="20261216090000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261216 第三節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261216090000 +0800" stop="20261216093000 +0800" channel="Now財經台">
-    <title lang="zh">牛熊先機[直播]</title>
-    <desc lang="zh">每朝開市前主持聯同各方專家點出左右市埸主要因素, 總結股市、金市、匯市、油價等表現, 開市是牛是熊, 為你全面剖析。</desc>
-  </programme>
-  <programme start="20261216093000 +0800" stop="20261216110000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261216 第一節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261216110000 +0800" stop="20261216120000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261216 第二節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261216120000 +0800" stop="20261216122100 +0800" channel="Now財經台">
-    <title lang="zh">午間股評 -20261216[直播]</title>
-    <desc lang="zh">專家檢討早市整體表現, 探討個別股票成敗得失, 專業分析員提供買賣資訊, 輔助投資者進一步掌握股壇形勢, 部署下午再戰。</desc>
-  </programme>
-  <programme start="20261216122100 +0800" stop="20261216123000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216123000 +0800" stop="20261216130000 +0800" channel="Now財經台">
-    <title lang="zh">Now午間新聞</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261216130000 +0800" stop="20261216150000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261216 第三節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261216150000 +0800" stop="20261216160000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261216 第四節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261216160000 +0800" stop="20261216165100 +0800" channel="Now財經台">
-    <title lang="zh">收市檢討 -20261216[直播]</title>
-    <desc lang="zh">即日市況, 作出深入淺出的分析, 並會為接聽觀眾電話, 為投資者提供中肯的買賣策略。</desc>
-  </programme>
-  <programme start="20261216165100 +0800" stop="20261216170000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261216170000 +0800" stop="20261216172500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261216172500 +0800" stop="20261216173000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261216173000 +0800" stop="20261216175500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261216175500 +0800" stop="20261216180000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261216183000 +0800" stop="20261216190000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261216190000 +0800" stop="20261216193000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216193000 +0800" stop="20261216195500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261216195500 +0800" stop="20261216200000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261216200000 +0800" stop="20261216210000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216213000 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261216</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261216213000 +0800" stop="20261216223000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261216</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261216223000 +0800" stop="20261216230000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261216[直播]</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261216230000 +0800" stop="20261216233000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261216233000 +0800" stop="20261217000000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段精華 -20261216</title>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217010000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261216</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261217010000 +0800" stop="20261217020000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261217020000 +0800" stop="20261217023000 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261216</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261216</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261217030000 +0800" stop="20261217060000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261217060000 +0800" stop="20261217063000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261217 第一節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261217063000 +0800" stop="20261217070000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261217 第一節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261217 第二節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261217 第二節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261217 第三節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261217083000 +0800" stop="20261217090000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261217 第三節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261217090000 +0800" stop="20261217093000 +0800" channel="Now財經台">
-    <title lang="zh">牛熊先機[直播]</title>
-    <desc lang="zh">每朝開市前主持聯同各方專家點出左右市埸主要因素, 總結股市、金市、匯市、油價等表現, 開市是牛是熊, 為你全面剖析。</desc>
-  </programme>
-  <programme start="20261217093000 +0800" stop="20261217110000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261217 第一節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261217110000 +0800" stop="20261217120000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261217 第二節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261217120000 +0800" stop="20261217123000 +0800" channel="Now財經台">
-    <title lang="zh">午間股評 -20261217[直播]</title>
-    <desc lang="zh">專家檢討早市整體表現, 探討個別股票成敗得失, 專業分析員提供買賣資訊, 輔助投資者進一步掌握股壇形勢, 部署下午再戰。</desc>
-  </programme>
-  <programme start="20261217123000 +0800" stop="20261217130000 +0800" channel="Now財經台">
-    <title lang="zh">Now午間新聞</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261217130000 +0800" stop="20261217150000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261217 第三節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261217150000 +0800" stop="20261217160000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261217 第四節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261217160000 +0800" stop="20261217170000 +0800" channel="Now財經台">
-    <title lang="zh">收市檢討 -20261217[直播]</title>
-    <desc lang="zh">即日市況, 作出深入淺出的分析, 並會為接聽觀眾電話, 為投資者提供中肯的買賣策略。</desc>
-  </programme>
-  <programme start="20261217170000 +0800" stop="20261217172500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261217172500 +0800" stop="20261217173000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261217173000 +0800" stop="20261217175500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261217175500 +0800" stop="20261217180000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261217190000 +0800" stop="20261217192100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261217192100 +0800" stop="20261217193000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261217193000 +0800" stop="20261217195500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261217195500 +0800" stop="20261217200000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261217200000 +0800" stop="20261217202100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261217202100 +0800" stop="20261217203000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261217203000 +0800" stop="20261217205100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261217205100 +0800" stop="20261217210000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261217210000 +0800" stop="20261217212100 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261217</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261217212100 +0800" stop="20261217213000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261217213000 +0800" stop="20261217223000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261217</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261217[直播]</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261217230000 +0800" stop="20261217232100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261217232100 +0800" stop="20261217233000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段精華 -20261217</title>
-  </programme>
-  <programme start="20261218000000 +0800" stop="20261218010000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261217</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261218010000 +0800" stop="20261218012100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218012100 +0800" stop="20261218013000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218013000 +0800" stop="20261218015100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218015100 +0800" stop="20261218020000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218020000 +0800" stop="20261218022100 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261217</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261218022100 +0800" stop="20261218023000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218023000 +0800" stop="20261218030000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261217</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261218030000 +0800" stop="20261218032100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218032100 +0800" stop="20261218033000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218033000 +0800" stop="20261218035100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218035100 +0800" stop="20261218040000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218040000 +0800" stop="20261218042100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218042100 +0800" stop="20261218043000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218043000 +0800" stop="20261218045100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218045100 +0800" stop="20261218050000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218050000 +0800" stop="20261218052100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218052100 +0800" stop="20261218053000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218053000 +0800" stop="20261218055100 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218055100 +0800" stop="20261218060000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218060000 +0800" stop="20261218063000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261218 第一節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261218063000 +0800" stop="20261218070000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261218 第一節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261218070000 +0800" stop="20261218073000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261218 第二節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261218073000 +0800" stop="20261218080000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261218 第二節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261218080000 +0800" stop="20261218083000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261218 第三節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261218083000 +0800" stop="20261218090000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261218 第三節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261218090000 +0800" stop="20261218093000 +0800" channel="Now財經台">
-    <title lang="zh">牛熊先機[直播]</title>
-    <desc lang="zh">每朝開市前主持聯同各方專家點出左右市埸主要因素, 總結股市、金市、匯市、油價等表現, 開市是牛是熊, 為你全面剖析。</desc>
-  </programme>
-  <programme start="20261218093000 +0800" stop="20261218110000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261218 第一節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261218110000 +0800" stop="20261218120000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261218 第二節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261218120000 +0800" stop="20261218122100 +0800" channel="Now財經台">
-    <title lang="zh">午間股評 -20261218[直播]</title>
-    <desc lang="zh">專家檢討早市整體表現, 探討個別股票成敗得失, 專業分析員提供買賣資訊, 輔助投資者進一步掌握股壇形勢, 部署下午再戰。</desc>
-  </programme>
-  <programme start="20261218122100 +0800" stop="20261218123000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218123000 +0800" stop="20261218130000 +0800" channel="Now財經台">
-    <title lang="zh">Now午間新聞</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261218130000 +0800" stop="20261218150000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261218 第三節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261218150000 +0800" stop="20261218160000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段 -20261218 第四節[直播]</title>
-    <desc lang="zh">要掌握第一手市場資訊, 各路財經專家與主持緊貼大市走勢, 為你提供全面訊息, 分析港股焦點新聞消息。</desc>
-  </programme>
-  <programme start="20261218160000 +0800" stop="20261218165100 +0800" channel="Now財經台">
-    <title lang="zh">收市檢討 -20261218[直播]</title>
-    <desc lang="zh">即日市況, 作出深入淺出的分析, 並會為接聽觀眾電話, 為投資者提供中肯的買賣策略。</desc>
-  </programme>
-  <programme start="20261218165100 +0800" stop="20261218170000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261218170000 +0800" stop="20261218172500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261218172500 +0800" stop="20261218173000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261218173000 +0800" stop="20261218175500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261218175500 +0800" stop="20261218180000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261218180000 +0800" stop="20261218183000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261218183000 +0800" stop="20261218190000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261218190000 +0800" stop="20261218193000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218193000 +0800" stop="20261218195500 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261218195500 +0800" stop="20261218200000 +0800" channel="Now財經台">
-    <title lang="zh">世味天下</title>
-    <desc lang="zh">「世味天下」每日從全球報章中揀選特別的時事報道, 有趣的花邊新聞, 助你擴闊視野。</desc>
-  </programme>
-  <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218210000 +0800" stop="20261218213000 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261218</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261218213000 +0800" stop="20261218215400 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261218</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261218215400 +0800" stop="20261218220000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261218220000 +0800" stop="20261218222400 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇[直播]</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261218222400 +0800" stop="20261218223000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261218223000 +0800" stop="20261218230000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261218[直播]</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261218230000 +0800" stop="20261218233000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞[直播]</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261218233000 +0800" stop="20261219000000 +0800" channel="Now財經台">
-    <title lang="zh">交易時段精華 -20261218</title>
-  </programme>
-  <programme start="20261219000000 +0800" stop="20261219010000 +0800" channel="Now財經台">
-    <title lang="zh">港股今日睇 -20261218</title>
-    <desc lang="zh">總結大市每日形勢、分析技術圖表、追蹤大戶動向, 更會請來專業評論員即時分析市場第一手資訊, 亦會接聽觀眾電話詢問股市概況, 為您仔細分析大市走勢。</desc>
-  </programme>
-  <programme start="20261219010000 +0800" stop="20261219020000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261219020000 +0800" stop="20261219023000 +0800" channel="Now財經台">
-    <title lang="zh">樓市每日睇 -20261218</title>
-    <desc lang="zh">請來真正地產界資深行家, 提供獨到行內人貼士, 報道及剖析每日樓市動態、最新一二手樓市資訊、成交紀錄等。</desc>
-  </programme>
-  <programme start="20261219023000 +0800" stop="20261219030000 +0800" channel="Now財經台">
-    <title lang="zh">環球金融快線 -20261218</title>
-    <desc lang="zh">要投資有道, 就請留意環球金融快線。每晚請來不同資深財經評論家為你把關, 全面審視美股開市前後形勢、外圍氣氛、歐洲股市、匯市、債市、油價和現貨金等市場因素, 深入分析環球市況。</desc>
-  </programme>
-  <programme start="20261219030000 +0800" stop="20261219060000 +0800" channel="Now財經台">
-    <title lang="zh">Now財經新聞</title>
-    <desc lang="zh">逢交易日為你報道最新本地、內地及環球財經消息、市場動態、匯市形勢等。</desc>
-  </programme>
-  <programme start="20261219060000 +0800" stop="20261219063000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261219 第一節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261219063000 +0800" stop="20261219065400 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261219 第一節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261219065400 +0800" stop="20261219070000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219070000 +0800" stop="20261219073000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261219 第二節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261219073000 +0800" stop="20261219075400 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261219 第二節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261219075400 +0800" stop="20261219080000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219080000 +0800" stop="20261219083000 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261219 第三節[直播]</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261219083000 +0800" stop="20261219085400 +0800" channel="Now財經台">
-    <title lang="zh">Now早晨 -20261219 第三節</title>
-    <desc lang="zh">每朝無間斷為你提供天氣、交通、本地同國際新聞, 還有環球金融消息, 讓觀眾在上班之前, 都能夠盡握時事脈搏。</desc>
-  </programme>
-  <programme start="20261219085400 +0800" stop="20261219090000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219090000 +0800" stop="20261219092400 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219092400 +0800" stop="20261219093000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219093000 +0800" stop="20261219100000 +0800" channel="Now財經台">
-    <title lang="zh">一周睇樓團 -20261219</title>
-    <desc lang="zh">為大家搜羅香港最新地產資訊, 包括新盤介紹、二手放盤, 以及特色的家居設計。</desc>
-  </programme>
-  <programme start="20261219100000 +0800" stop="20261219101600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219101600 +0800" stop="20261219102400 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261218</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219102400 +0800" stop="20261219103000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219103000 +0800" stop="20261219104600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219104600 +0800" stop="20261219110000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261214</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219110000 +0800" stop="20261219113000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219113000 +0800" stop="20261219120000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219120000 +0800" stop="20261219123000 +0800" channel="Now財經台">
-    <title lang="zh">Now午間新聞[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219123000 +0800" stop="20261219124600 +0800" channel="Now財經台">
-    <title lang="zh">Now午間新聞</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219124600 +0800" stop="20261219130000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261218</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219130000 +0800" stop="20261219132100 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219132100 +0800" stop="20261219133000 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261219133000 +0800" stop="20261219141600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219141600 +0800" stop="20261219143000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261214</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219143000 +0800" stop="20261219144600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219144600 +0800" stop="20261219150000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261218</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219150000 +0800" stop="20261219152100 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219152100 +0800" stop="20261219152400 +0800" channel="Now財經台">
-    <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
-    <desc lang="zh">理財有方每集提供各項理財投資的實用知識, 滿足投資者的不同需要。</desc>
-  </programme>
-  <programme start="20261219152400 +0800" stop="20261219153000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219153000 +0800" stop="20261219154600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219154600 +0800" stop="20261219160000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261218</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219160000 +0800" stop="20261219161600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219161600 +0800" stop="20261219162400 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261214</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219162400 +0800" stop="20261219163000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219163000 +0800" stop="20261219164600 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219164600 +0800" stop="20261219170000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261218</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219170000 +0800" stop="20261219172400 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219172400 +0800" stop="20261219172700 +0800" channel="Now財經台">
-    <title lang="zh">氣象冷知識</title>
-  </programme>
-  <programme start="20261219172700 +0800" stop="20261219173000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219173000 +0800" stop="20261219180000 +0800" channel="Now財經台">
-    <title lang="zh">一周睇樓團 -20261219</title>
-    <desc lang="zh">為大家搜羅香港最新地產資訊, 包括新盤介紹、二手放盤, 以及特色的家居設計。</desc>
-  </programme>
-  <programme start="20261219180000 +0800" stop="20261219183000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219183000 +0800" stop="20261219190000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219190000 +0800" stop="20261219192400 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219192400 +0800" stop="20261219193000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219193000 +0800" stop="20261219200000 +0800" channel="Now財經台">
-    <title lang="zh">大鳴大放</title>
-    <desc lang="zh">識英雄重英雄, 請來各界重磅名人, 拋出論點, 言無不盡, 深入討論時事, 跨越維港神州, 宏觀全世界。</desc>
-  </programme>
-  <programme start="20261219200000 +0800" stop="20261219202400 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219202400 +0800" stop="20261219203000 +0800" channel="Now財經台">
-    <title lang="zh">時事資訊站</title>
-    <desc lang="zh">民生無小事, 《時事資訊站》由衣食住行出發, 為你精選時事動態, 緊貼社會步伐, 資訊一站掌握。</desc>
-  </programme>
-  <programme start="20261219203000 +0800" stop="20261219210000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219210000 +0800" stop="20261219213000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219213000 +0800" stop="20261219220000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219220000 +0800" stop="20261219223000 +0800" channel="Now財經台">
-    <title lang="zh">Now新聞報道[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219223000 +0800" stop="20261219230000 +0800" channel="Now財經台">
-    <title lang="zh">杏林在線 -20261219</title>
-    <desc lang="zh">「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-  </programme>
-  <programme start="20261219230000 +0800" stop="20261219233000 +0800" channel="Now財經台">
-    <title lang="zh">Now深宵新聞[直播]</title>
-    <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-  </programme>
-  <programme start="20261219233000 +0800" stop="20261220000000 +0800" channel="Now財經台">
     <title lang="zh">Now深宵新聞[直播]</title>
     <desc lang="zh">即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
   </programme>
