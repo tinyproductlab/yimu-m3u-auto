@@ -267,6 +267,22 @@
     <display-name>緯來育樂台</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/緯來育樂台.webp" />
   </channel>
+  <channel id="愛爾達體育1台">
+    <display-name>愛爾達體育1台</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/愛爾達體育1台.webp" />
+  </channel>
+  <channel id="愛爾達體育2台">
+    <display-name>愛爾達體育2台</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/愛爾達體育2台.webp" />
+  </channel>
+  <channel id="愛爾達體育3台">
+    <display-name>愛爾達體育3台</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/愛爾達體育3台.webp" />
+  </channel>
+  <channel id="愛爾達體育4台">
+    <display-name>愛爾達體育4台</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/愛爾達體育4台.webp" />
+  </channel>
   <channel id="DAZN 1">
     <display-name>DAZN 1</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/DAZN%201.webp" />
@@ -274,6 +290,10 @@
   <channel id="DAZN 2">
     <display-name>DAZN 2</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/DAZN%202.webp" />
+  </channel>
+  <channel id="壹新闻">
+    <display-name>壹新闻</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/壹新闻.webp" />
   </channel>
   <channel id="年代新聞台">
     <display-name>年代新聞台</display-name>
@@ -720,7 +740,7 @@
   <programme start="20261220223500 +0800" stop="20261220230000 +0800" channel="睛彩广场舞">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261220230000 +0800" stop="20261221000000 +0800" channel="睛彩广场舞">
+  <programme start="20261220230000 +0800" stop="20261221012000 +0800" channel="睛彩广场舞">
     <title lang="zh">足球世界:2026/2027西甲第17轮</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216000100 +0800" channel="睛彩少年">
@@ -1248,7 +1268,7 @@
   <programme start="20261220230000 +0800" stop="20261220231000 +0800" channel="睛彩少年">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261220231000 +0800" stop="20261221000100 +0800" channel="睛彩少年">
+  <programme start="20261220231000 +0800" stop="20261221000000 +0800" channel="睛彩少年">
     <title lang="zh">青少年健身课</title>
   </programme>
   <programme start="20261215232500 +0800" stop="20261216010500 +0800" channel="睛彩竞技">
@@ -1746,7 +1766,7 @@
   <programme start="20261220231500 +0800" stop="20261220233000 +0800" channel="睛彩竞技">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261220233000 +0800" stop="20261221000000 +0800" channel="睛彩竞技">
+  <programme start="20261220233000 +0800" stop="20261221024000 +0800" channel="睛彩竞技">
     <title lang="zh">英超赛场:2026/2027英超第16轮</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216001000 +0800" channel="睛彩篮球">
@@ -2163,7 +2183,7 @@
   <programme start="20261220213500 +0800" stop="20261220214500 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261220214500 +0800" stop="20261221001000 +0800" channel="睛彩篮球">
+  <programme start="20261220214500 +0800" stop="20261221000000 +0800" channel="睛彩篮球">
     <title lang="zh">小众项目</title>
   </programme>
   <programme start="20261215230500 +0800" stop="20261216010500 +0800" channel="咪咕体育">
@@ -3207,7 +3227,7 @@
     <title lang="zh">天气预报</title>
   </programme>
   <programme start="20261218193925 +0800" stop="20261218200700 +0800" channel="CCTV1">
-    <title lang="zh">焦点访谈</title>
+    <title lang="zh">运筹帷幄谋大势-自信从容显担当</title>
   </programme>
   <programme start="20261218194000 +0800" stop="20261218200600 +0800" channel="CCTV1">
     <title lang="zh">焦点访谈</title>
@@ -3929,16 +3949,22 @@
   <programme start="20261219000700 +0800" stop="20261219004100 +0800" channel="CCTV2">
     <title lang="zh">经济半小时</title>
   </programme>
-  <programme start="20261219004100 +0800" stop="20261219014000 +0800" channel="CCTV2">
+  <programme start="20261219004100 +0800" stop="20261219014100 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
   <programme start="20261219014000 +0800" stop="20261219014700 +0800" channel="CCTV2">
     <title lang="zh">雕琢岁月(2)</title>
   </programme>
-  <programme start="20261219014700 +0800" stop="20261219023000 +0800" channel="CCTV2">
+  <programme start="20261219014100 +0800" stop="20261219014700 +0800" channel="CCTV2">
+    <title lang="zh">雕琢岁月(2)</title>
+  </programme>
+  <programme start="20261219014700 +0800" stop="20261219023100 +0800" channel="CCTV2">
     <title lang="zh">对话</title>
   </programme>
   <programme start="20261219023000 +0800" stop="20261219030500 +0800" channel="CCTV2">
+    <title lang="zh">精品财经纪录:大泰山(4)</title>
+  </programme>
+  <programme start="20261219023100 +0800" stop="20261219030500 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:大泰山(4)</title>
   </programme>
   <programme start="20261219030500 +0800" stop="20261219035000 +0800" channel="CCTV2">
@@ -4166,10 +4192,19 @@
   <programme start="20261220213000 +0800" stop="20261220221600 +0800" channel="CCTV2">
     <title lang="zh">中国经济大讲堂</title>
   </programme>
-  <programme start="20261220221600 +0800" stop="20261220230800 +0800" channel="CCTV2">
+  <programme start="20261220221600 +0800" stop="20261220221900 +0800" channel="CCTV2">
+    <title lang="zh">中国ESG榜样盛典:我们的ESG答卷</title>
+  </programme>
+  <programme start="20261220221900 +0800" stop="20261220222300 +0800" channel="CCTV2">
+    <title lang="zh">中国ESG榜样盛典:我们的ESG答卷</title>
+  </programme>
+  <programme start="20261220222300 +0800" stop="20261220231400 +0800" channel="CCTV2">
     <title lang="zh">南海Ⅰ号Ⅱ(2)</title>
   </programme>
   <programme start="20261220230800 +0800" stop="20261220235959 +0800" channel="CCTV2">
+    <title lang="zh">一槌定音</title>
+  </programme>
+  <programme start="20261220231400 +0800" stop="20261220235959 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216004500 +0800" channel="CCTV3">
@@ -4445,20 +4480,32 @@
   <programme start="20261219161300 +0800" stop="20261219171700 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
-  <programme start="20261219171700 +0800" stop="20261219184800 +0800" channel="CCTV3">
+  <programme start="20261219171700 +0800" stop="20261219184700 +0800" channel="CCTV3">
     <title lang="zh">越战越勇</title>
+  </programme>
+  <programme start="20261219184700 +0800" stop="20261219193000 +0800" channel="CCTV3">
+    <title lang="zh">诗酒又一春(5)</title>
   </programme>
   <programme start="20261219184800 +0800" stop="20261219193000 +0800" channel="CCTV3">
     <title lang="zh">诗酒又一春(5)</title>
   </programme>
-  <programme start="20261219193000 +0800" stop="20261219210000 +0800" channel="CCTV3">
+  <programme start="20261219193000 +0800" stop="20261219205400 +0800" channel="CCTV3">
     <title lang="zh">开门迎春晚</title>
+  </programme>
+  <programme start="20261219205400 +0800" stop="20261219223100 +0800" channel="CCTV3">
+    <title lang="zh">笑有新生</title>
   </programme>
   <programme start="20261219210000 +0800" stop="20261219223900 +0800" channel="CCTV3">
     <title lang="zh">笑有新生</title>
   </programme>
+  <programme start="20261219223100 +0800" stop="20261219233800 +0800" channel="CCTV3">
+    <title lang="zh">新花路放-最美的心愿之旅(6)</title>
+  </programme>
   <programme start="20261219223900 +0800" stop="20261219234500 +0800" channel="CCTV3">
     <title lang="zh">新花路放-最美的心愿之旅(6)</title>
+  </programme>
+  <programme start="20261219233800 +0800" stop="20261219235959 +0800" channel="CCTV3">
+    <title lang="zh">藏海传(38)</title>
   </programme>
   <programme start="20261219234500 +0800" stop="20261219234600 +0800" channel="CCTV3">
     <title lang="zh">笑有新生</title>
@@ -4466,23 +4513,41 @@
   <programme start="20261219234600 +0800" stop="20261219235959 +0800" channel="CCTV3">
     <title lang="zh">藏海传(38)</title>
   </programme>
-  <programme start="20261220000000 +0800" stop="20261220003200 +0800" channel="CCTV3">
+  <programme start="20261220000000 +0800" stop="20261220002400 +0800" channel="CCTV3">
     <title lang="zh">藏海传(38)</title>
+  </programme>
+  <programme start="20261220002400 +0800" stop="20261220011000 +0800" channel="CCTV3">
+    <title lang="zh">藏海传(39)</title>
   </programme>
   <programme start="20261220003200 +0800" stop="20261220011800 +0800" channel="CCTV3">
     <title lang="zh">藏海传(39)</title>
   </programme>
+  <programme start="20261220011000 +0800" stop="20261220015600 +0800" channel="CCTV3">
+    <title lang="zh">藏海传(40)</title>
+  </programme>
   <programme start="20261220011800 +0800" stop="20261220020400 +0800" channel="CCTV3">
     <title lang="zh">藏海传(40)</title>
   </programme>
+  <programme start="20261220015600 +0800" stop="20261220024600 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇</title>
+  </programme>
   <programme start="20261220020400 +0800" stop="20261220025400 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇</title>
+  </programme>
+  <programme start="20261220024600 +0800" stop="20261220033600 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
   <programme start="20261220025400 +0800" stop="20261220034400 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
+  <programme start="20261220033600 +0800" stop="20261220045400 +0800" channel="CCTV3">
+    <title lang="zh">星光大道</title>
+  </programme>
   <programme start="20261220034400 +0800" stop="20261220050200 +0800" channel="CCTV3">
     <title lang="zh">星光大道</title>
+  </programme>
+  <programme start="20261220045400 +0800" stop="20261220062000 +0800" channel="CCTV3">
+    <title lang="zh">CMG冬日歌会:湖南双牌站</title>
   </programme>
   <programme start="20261220050200 +0800" stop="20261220051100 +0800" channel="CCTV3">
     <title lang="zh">连环话:桃园结义</title>
@@ -4493,16 +4558,31 @@
   <programme start="20261220061700 +0800" stop="20261220065300 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇:多彩少年(4)</title>
   </programme>
+  <programme start="20261220062000 +0800" stop="20261220065600 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇:多彩少年(4)</title>
+  </programme>
   <programme start="20261220065300 +0800" stop="20261220075500 +0800" channel="CCTV3">
+    <title lang="zh">跟着春晚游中国义乌篇(2)</title>
+  </programme>
+  <programme start="20261220065600 +0800" stop="20261220075800 +0800" channel="CCTV3">
     <title lang="zh">跟着春晚游中国义乌篇(2)</title>
   </programme>
   <programme start="20261220075500 +0800" stop="20261220094600 +0800" channel="CCTV3">
     <title lang="zh">中国婺林大会</title>
   </programme>
+  <programme start="20261220075800 +0800" stop="20261220095100 +0800" channel="CCTV3">
+    <title lang="zh">中国婺林大会</title>
+  </programme>
   <programme start="20261220094600 +0800" stop="20261220113000 +0800" channel="CCTV3">
     <title lang="zh">笑有新生</title>
   </programme>
+  <programme start="20261220095100 +0800" stop="20261220113500 +0800" channel="CCTV3">
+    <title lang="zh">笑有新生</title>
+  </programme>
   <programme start="20261220113000 +0800" stop="20261220130700 +0800" channel="CCTV3">
+    <title lang="zh">开门迎春晚</title>
+  </programme>
+  <programme start="20261220113500 +0800" stop="20261220130700 +0800" channel="CCTV3">
     <title lang="zh">开门迎春晚</title>
   </programme>
   <programme start="20261220130700 +0800" stop="20261220152100 +0800" channel="CCTV3">
@@ -5019,25 +5099,31 @@
     <title lang="zh">中国新闻</title>
   </programme>
   <programme start="20261219043000 +0800" stop="20261219050000 +0800" channel="CCTV4">
-    <title lang="zh">今日关注</title>
+    <title lang="zh">中国文艺</title>
   </programme>
   <programme start="20261219050000 +0800" stop="20261219053000 +0800" channel="CCTV4">
     <title lang="zh">国家记忆</title>
   </programme>
-  <programme start="20261219053000 +0800" stop="20261219055800 +0800" channel="CCTV4">
+  <programme start="20261219053000 +0800" stop="20261219060200 +0800" channel="CCTV4">
     <title lang="zh">鲁健访谈</title>
   </programme>
   <programme start="20261219055800 +0800" stop="20261219063000 +0800" channel="CCTV4">
     <title lang="zh">中国文艺</title>
   </programme>
+  <programme start="20261219060200 +0800" stop="20261219064400 +0800" channel="CCTV4">
+    <title lang="zh">远方的家</title>
+  </programme>
   <programme start="20261219063000 +0800" stop="20261219070000 +0800" channel="CCTV4">
     <title lang="zh">海峡两岸</title>
+  </programme>
+  <programme start="20261219064400 +0800" stop="20261219070000 +0800" channel="CCTV4">
+    <title lang="zh">平凡匠心</title>
   </programme>
   <programme start="20261219070000 +0800" stop="20261219073000 +0800" channel="CCTV4">
     <title lang="zh">中国新闻</title>
   </programme>
   <programme start="20261219073000 +0800" stop="20261219080000 +0800" channel="CCTV4">
-    <title lang="zh">今日关注</title>
+    <title lang="zh">海峡两岸</title>
   </programme>
   <programme start="20261219080000 +0800" stop="20261219090000 +0800" channel="CCTV4">
     <title lang="zh">今日环球</title>
@@ -5103,7 +5189,7 @@
     <title lang="zh">中国新闻</title>
   </programme>
   <programme start="20261219213000 +0800" stop="20261219220000 +0800" channel="CCTV4">
-    <title lang="zh">今日关注</title>
+    <title lang="zh">深度国际</title>
   </programme>
   <programme start="20261219220000 +0800" stop="20261219223000 +0800" channel="CCTV4">
     <title lang="zh">中国缘</title>
@@ -6899,10 +6985,13 @@
   <programme start="20261218193300 +0800" stop="20261218200300 +0800" channel="CCTV7">
     <title lang="zh">军事报道</title>
   </programme>
-  <programme start="20261218200300 +0800" stop="20261218200900 +0800" channel="CCTV7">
+  <programme start="20261218200300 +0800" stop="20261218201000 +0800" channel="CCTV7">
     <title lang="zh">国防微视频-军歌嘹亮:砺剑海疆</title>
   </programme>
   <programme start="20261218200900 +0800" stop="20261218204300 +0800" channel="CCTV7">
+    <title lang="zh">防务新观察</title>
+  </programme>
+  <programme start="20261218201000 +0800" stop="20261218204300 +0800" channel="CCTV7">
     <title lang="zh">防务新观察</title>
   </programme>
   <programme start="20261218204300 +0800" stop="20261218211600 +0800" channel="CCTV7">
@@ -7106,16 +7195,28 @@
   <programme start="20261220200900 +0800" stop="20261220204400 +0800" channel="CCTV7">
     <title lang="zh">防务新观察</title>
   </programme>
-  <programme start="20261220204400 +0800" stop="20261220211400 +0800" channel="CCTV7">
+  <programme start="20261220204400 +0800" stop="20261220211200 +0800" channel="CCTV7">
+    <title lang="zh">时光军史馆:档案见证·长征(1)</title>
+  </programme>
+  <programme start="20261220211200 +0800" stop="20261220214200 +0800" channel="CCTV7">
     <title lang="zh">时光军史馆</title>
   </programme>
   <programme start="20261220211400 +0800" stop="20261220215200 +0800" channel="CCTV7">
     <title lang="zh">兵器面面观:环球兵器大事件</title>
   </programme>
+  <programme start="20261220214200 +0800" stop="20261220222000 +0800" channel="CCTV7">
+    <title lang="zh">兵器面面观:环球兵器大事件</title>
+  </programme>
   <programme start="20261220215200 +0800" stop="20261220224200 +0800" channel="CCTV7">
     <title lang="zh">沉默的荣耀(11)</title>
   </programme>
+  <programme start="20261220222000 +0800" stop="20261220231000 +0800" channel="CCTV7">
+    <title lang="zh">沉默的荣耀(11)</title>
+  </programme>
   <programme start="20261220224200 +0800" stop="20261220233700 +0800" channel="CCTV7">
+    <title lang="zh">沉默的荣耀(12)</title>
+  </programme>
+  <programme start="20261220231000 +0800" stop="20261220235959 +0800" channel="CCTV7">
     <title lang="zh">沉默的荣耀(12)</title>
   </programme>
   <programme start="20261220233700 +0800" stop="20261220235959 +0800" channel="CCTV7">
@@ -7997,8 +8098,11 @@
   <programme start="20261218192700 +0800" stop="20261218200000 +0800" channel="CCTV9">
     <title lang="zh">活力·源(105):中老铁路纪行(2)</title>
   </programme>
-  <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="CCTV9">
+  <programme start="20261218200000 +0800" stop="20261218205000 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(355):义净(2)</title>
+  </programme>
+  <programme start="20261218205000 +0800" stop="20261218210000 +0800" channel="CCTV9">
+    <title lang="zh">荒野之上</title>
   </programme>
   <programme start="20261218210000 +0800" stop="20261218220400 +0800" channel="CCTV9">
     <title lang="zh">寰宇视野:金雕-野性的呼唤(2)</title>
@@ -8024,10 +8128,13 @@
   <programme start="20261219022300 +0800" stop="20261219025300 +0800" channel="CCTV9">
     <title lang="zh">活力·源(352)</title>
   </programme>
-  <programme start="20261219025300 +0800" stop="20261219035400 +0800" channel="CCTV9">
+  <programme start="20261219025300 +0800" stop="20261219035500 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(355):义净(2)</title>
   </programme>
   <programme start="20261219035400 +0800" stop="20261219041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(352):虫儿飞(6)</title>
+  </programme>
+  <programme start="20261219035500 +0800" stop="20261219041100 +0800" channel="CCTV9">
     <title lang="zh">9视频(352):虫儿飞(6)</title>
   </programme>
   <programme start="20261219041100 +0800" stop="20261219044600 +0800" channel="CCTV9">
@@ -8955,7 +9062,7 @@
     <title lang="zh">丁宝桢(2)</title>
   </programme>
   <programme start="20261218190000 +0800" stop="20261218193000 +0800" channel="CCTV11">
-    <title lang="zh">青春戏苑:溯光-越剧柳毅传书专辑</title>
+    <title lang="zh">典藏:溯光篇-越剧柳毅传书专辑</title>
   </programme>
   <programme start="20261218193000 +0800" stop="20261218203400 +0800" channel="CCTV11">
     <title lang="zh">一鸣惊人</title>
@@ -8976,7 +9083,7 @@
     <title lang="zh">唐宫奇案之青雾风鸣(1)</title>
   </programme>
   <programme start="20261219002900 +0800" stop="20261219010000 +0800" channel="CCTV11">
-    <title lang="zh">青春戏苑:溯光-越剧柳毅传书专辑</title>
+    <title lang="zh">典藏:溯光篇-越剧柳毅传书专辑</title>
   </programme>
   <programme start="20261219010000 +0800" stop="20261219060000 +0800" channel="CCTV11">
     <title lang="zh">再见</title>
@@ -8991,7 +9098,7 @@
     <title lang="zh">一鸣惊人</title>
   </programme>
   <programme start="20261219083400 +0800" stop="20261219091600 +0800" channel="CCTV11">
-    <title lang="zh">青春戏苑:溯光-越剧柳毅传书专辑</title>
+    <title lang="zh">典藏:溯光篇-越剧柳毅传书专辑</title>
   </programme>
   <programme start="20261219091600 +0800" stop="20261219101600 +0800" channel="CCTV11">
     <title lang="zh">中国戏曲像音像集萃:三凤求凰</title>
@@ -9938,8 +10045,11 @@
   <programme start="20261218190000 +0800" stop="20261218193200 +0800" channel="CCTV13">
     <title lang="zh">新闻联播</title>
   </programme>
-  <programme start="20261218193200 +0800" stop="20261218193900 +0800" channel="CCTV13">
+  <programme start="20261218193200 +0800" stop="20261218193800 +0800" channel="CCTV13">
     <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261218193800 +0800" stop="20261218200000 +0800" channel="CCTV13">
+    <title lang="zh">运筹帷幄谋大势,自信从容显担当</title>
   </programme>
   <programme start="20261218193900 +0800" stop="20261218200000 +0800" channel="CCTV13">
     <title lang="zh">焦点访谈</title>
@@ -9968,7 +10078,7 @@
   <programme start="20261219003000 +0800" stop="20261219010000 +0800" channel="CCTV13">
     <title lang="zh">高端访谈</title>
   </programme>
-  <programme start="20261219010000 +0800" stop="20261219012100 +0800" channel="CCTV13">
+  <programme start="20261219010000 +0800" stop="20261219013700 +0800" channel="CCTV13">
     <title lang="zh">新闻直播间</title>
   </programme>
   <programme start="20261219012100 +0800" stop="20261219013700 +0800" channel="CCTV13">
@@ -9995,7 +10105,7 @@
   <programme start="20261219043300 +0800" stop="20261219050000 +0800" channel="CCTV13">
     <title lang="zh">新闻1+1</title>
   </programme>
-  <programme start="20261219050000 +0800" stop="20261219051800 +0800" channel="CCTV13">
+  <programme start="20261219050000 +0800" stop="20261219053400 +0800" channel="CCTV13">
     <title lang="zh">新闻直播间</title>
   </programme>
   <programme start="20261219051800 +0800" stop="20261219053400 +0800" channel="CCTV13">
@@ -10401,28 +10511,28 @@
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
   <programme start="20261219060000 +0800" stop="20261219074500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊猫和高卢鸡</title>
   </programme>
   <programme start="20261219074500 +0800" stop="20261219084500 +0800" channel="CCTV14">
     <title lang="zh">七巧板</title>
   </programme>
   <programme start="20261219084500 +0800" stop="20261219120000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊熊帮帮团</title>
   </programme>
   <programme start="20261219120000 +0800" stop="20261219133000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">布鲁伊</title>
   </programme>
   <programme start="20261219133000 +0800" stop="20261219153000 +0800" channel="CCTV14">
     <title lang="zh">熊出没-原始时代</title>
   </programme>
   <programme start="20261219153000 +0800" stop="20261219170000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">加菲猫的幸福生活</title>
   </programme>
   <programme start="20261219170000 +0800" stop="20261219183500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">汤姆猫超能战队</title>
   </programme>
   <programme start="20261219183500 +0800" stop="20261219215000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊熊帮帮团</title>
   </programme>
   <programme start="20261219215000 +0800" stop="20261219233000 +0800" channel="CCTV14">
     <title lang="zh">战上海</title>
@@ -10763,11 +10873,17 @@
   <programme start="20261220093500 +0800" stop="20261220105100 +0800" channel="CCTV15">
     <title lang="zh">民歌·中国</title>
   </programme>
-  <programme start="20261220105100 +0800" stop="20261220120900 +0800" channel="CCTV15">
+  <programme start="20261220105100 +0800" stop="20261220120600 +0800" channel="CCTV15">
     <title lang="zh">精彩音乐汇</title>
+  </programme>
+  <programme start="20261220120600 +0800" stop="20261220133400 +0800" channel="CCTV15">
+    <title lang="zh">CCTV音乐厅:唱享中国</title>
   </programme>
   <programme start="20261220120900 +0800" stop="20261220133700 +0800" channel="CCTV15">
     <title lang="zh">CCTV音乐厅:唱享中国</title>
+  </programme>
+  <programme start="20261220133400 +0800" stop="20261220154300 +0800" channel="CCTV15">
+    <title lang="zh">影视留声机:经典电影欣赏</title>
   </programme>
   <programme start="20261220133700 +0800" stop="20261220154300 +0800" channel="CCTV15">
     <title lang="zh">影视留声机:经典电影欣赏</title>
@@ -12356,16 +12472,22 @@
   <programme start="20261218162200 +0800" stop="20261218170900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼41</title>
   </programme>
-  <programme start="20261218170300 +0800" stop="20261218175000 +0800" channel="CCTV17">
+  <programme start="20261218170300 +0800" stop="20261218174900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼42</title>
   </programme>
   <programme start="20261218170900 +0800" stop="20261218175000 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:千金女贼42</title>
   </programme>
+  <programme start="20261218174900 +0800" stop="20261218175700 +0800" channel="CCTV17">
+    <title lang="zh">国宝时刻第二季</title>
+  </programme>
   <programme start="20261218175000 +0800" stop="20261218175600 +0800" channel="CCTV17">
     <title lang="zh">国宝时刻第二季</title>
   </programme>
   <programme start="20261218175600 +0800" stop="20261218183000 +0800" channel="CCTV17">
+    <title lang="zh">新闻大求真</title>
+  </programme>
+  <programme start="20261218175700 +0800" stop="20261218183000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
   </programme>
   <programme start="20261218183000 +0800" stop="20261218185600 +0800" channel="CCTV17">
@@ -12377,10 +12499,13 @@
   <programme start="20261218190000 +0800" stop="20261218193000 +0800" channel="CCTV17">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme start="20261218193000 +0800" stop="20261218193200 +0800" channel="CCTV17">
+  <programme start="20261218193000 +0800" stop="20261218193300 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
   <programme start="20261218193200 +0800" stop="20261218201000 +0800" channel="CCTV17">
+    <title lang="zh">去“湘”当有味的地方第三季</title>
+  </programme>
+  <programme start="20261218193300 +0800" stop="20261218201500 +0800" channel="CCTV17">
     <title lang="zh">去“湘”当有味的地方第三季</title>
   </programme>
   <programme start="20261218193400 +0800" stop="20261218201500 +0800" channel="CCTV17">
@@ -40412,6 +40537,372 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
     <title lang="zh">一城一味･八閩有鮮味</title>
     <desc lang="zh">一部聚焦福建美食與城市溫度的紀錄片，以福州為核心，以鮮味為指引，輻射周圍的漳州、泉州、莆田、寧德等極具美食、人文、自然特色，且用戶好奇度高的八閩地區城市，尋覓最能代表當地特色的鮮味美食，突出食材鮮、做法鮮、味道鮮、佐料鮮的八閩鮮味。也透過一個不同的美食與美食背後的故事，讓觀眾感受到這些城市的溫度與魅力。</desc>
   </programme>
+  <programme start="20261219000000 +0800" stop="20261219020000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 獨行俠 VS 76人 12/18 例行賽 今日最新</title>
+  </programme>
+  <programme start="20261219020000 +0800" stop="20261219040000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 水晶宮 VS 曼聯 第15輪</title>
+  </programme>
+  <programme start="20261219040000 +0800" stop="20261219060000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 曼城 VS 切爾西 第15輪</title>
+  </programme>
+  <programme start="20261219060000 +0800" stop="20261219073000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">2026 世界短水道游泳錦標賽 準決賽/決賽 12/5</title>
+  </programme>
+  <programme start="20261219073000 +0800" stop="20261219080000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA動態#8 首播</title>
+  </programme>
+  <programme start="20261219080000 +0800" stop="20261219110000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 勇士 VS 暴龍 12/19 例行賽 LIVE</title>
+  </programme>
+  <programme start="20261219110000 +0800" stop="20261219113000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA動態#8</title>
+  </programme>
+  <programme start="20261219113000 +0800" stop="20261219123000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">MLB好球連發- 2026賽季回顧 首播</title>
+  </programme>
+  <programme start="20261219123000 +0800" stop="20261219130000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">體壇最前線 12/18</title>
+  </programme>
+  <programme start="20261219130000 +0800" stop="20261219150000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 勇士 VS 暴龍 12/19 例行賽 今日最新</title>
+  </programme>
+  <programme start="20261219150000 +0800" stop="20261219153000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">體壇最前線 12/18</title>
+  </programme>
+  <programme start="20261219153000 +0800" stop="20261219173000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">2026 世界短水道游泳錦標賽 準決賽/決賽 12/5</title>
+  </programme>
+  <programme start="20261219173000 +0800" stop="20261219180000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA動態#8</title>
+  </programme>
+  <programme start="20261219180000 +0800" stop="20261219200000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 勇士 VS 暴龍 12/19 例行賽 今日最新</title>
+  </programme>
+  <programme start="20261219200000 +0800" stop="20261219202000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">德甲精華 第13輪</title>
+  </programme>
+  <programme start="20261219202000 +0800" stop="20261219223500 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 布蘭特福德 VS 紐卡索聯 第16輪 LIVE</title>
+  </programme>
+  <programme start="20261219223500 +0800" stop="20261219225000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">義甲精華 第15輪</title>
+  </programme>
+  <programme start="20261219225000 +0800" stop="20261220010500 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 曼城 VS 赫爾城 第16輪 LIVE</title>
+  </programme>
+  <programme start="20261220010500 +0800" stop="20261220012000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">法甲精華 第14輪</title>
+  </programme>
+  <programme start="20261220012000 +0800" stop="20261220033500 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 利物浦 VS 托特納姆熱刺 第16輪 LIVE</title>
+  </programme>
+  <programme start="20261220033500 +0800" stop="20261220053500 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 布蘭特福德 VS 紐卡索聯 第16輪 今日最新</title>
+  </programme>
+  <programme start="20261220053500 +0800" stop="20261220060000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">體壇最前線 12/19 首播</title>
+  </programme>
+  <programme start="20261220060000 +0800" stop="20261220080000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 曼城 VS 赫爾城 第16輪 今日最新</title>
+  </programme>
+  <programme start="20261220080000 +0800" stop="20261220100000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 利物浦 VS 托特納姆熱刺 第16輪 今日最新</title>
+  </programme>
+  <programme start="20261220100000 +0800" stop="20261220130000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 湖人 VS 金塊 12/20 例行賽 LIVE</title>
+  </programme>
+  <programme start="20261220130000 +0800" stop="20261220133000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">體壇最前線 12/19</title>
+  </programme>
+  <programme start="20261220133000 +0800" stop="20261220153000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 湖人 VS 金塊 12/20 例行賽 今日最新</title>
+  </programme>
+  <programme start="20261220153000 +0800" stop="20261220173000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 利物浦 VS 托特納姆熱刺 第16輪 今日最新</title>
+  </programme>
+  <programme start="20261220173000 +0800" stop="20261220193000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">NBA 湖人 VS 金塊 12/20 例行賽 今日最新</title>
+  </programme>
+  <programme start="20261220193000 +0800" stop="20261220213000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 利物浦 VS 托特納姆熱刺 第16輪 今日最新</title>
+  </programme>
+  <programme start="20261220213000 +0800" stop="20261220215000 +0800" channel="愛爾達體育1台">
+    <title lang="zh">德甲精華 第13輪</title>
+  </programme>
+  <programme start="20261220215000 +0800" stop="20261221000500 +0800" channel="愛爾達體育1台">
+    <title lang="zh">英超 布萊頓 VS 伊普斯維奇鎮 第16輪 LIVE</title>
+  </programme>
+  <programme start="20261219000000 +0800" stop="20261219013000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 三重商工 VS 基隆商工 12/18 男生複賽</title>
+  </programme>
+  <programme start="20261219013000 +0800" stop="20261219032000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">亞洲冬季棒球聯盟 台灣海洋 VS 日職聯隊 11/22 例行賽</title>
+  </programme>
+  <programme start="20261219032000 +0800" stop="20261219053500 +0800" channel="愛爾達體育2台">
+    <title lang="zh">德甲 拜仁慕尼黑 VS 文達布萊梅 第14輪(原音) LIVE</title>
+  </programme>
+  <programme start="20261219053500 +0800" stop="20261219080000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">亞洲冬季棒球聯盟 台灣山林 VS 日本社會人 11/22 例行賽</title>
+  </programme>
+  <programme start="20261219080000 +0800" stop="20261219093000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 彰縣成功 VS 松山高中 12/18 男生複賽</title>
+  </programme>
+  <programme start="20261219093000 +0800" stop="20261219110000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 南山高中 VS 東泰高中 12/18 男生複賽</title>
+  </programme>
+  <programme start="20261219110000 +0800" stop="20261219133000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">WBC棒球經典賽 美國 VS 多明尼加 3/16 四強</title>
+  </programme>
+  <programme start="20261219133000 +0800" stop="20261219151000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 苗栗高商 VS 南山高中 12/19 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261219151000 +0800" stop="20261219165000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 金甌女中 VS 永仁高中 12/19 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261219165000 +0800" stop="20261219183000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 永平高中 VS 北一女中 12/19 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261219183000 +0800" stop="20261219203000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 淡水商工 VS 陽明高中 12/19 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261219203000 +0800" stop="20261219210000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">NBA動態#8</title>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219213000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">體壇最前線 12/19 LIVE</title>
+  </programme>
+  <programme start="20261219213000 +0800" stop="20261219215000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">義甲精華 第15輪</title>
+  </programme>
+  <programme start="20261219215000 +0800" stop="20261219225000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">歐冠精華 第6比賽日 12/10</title>
+  </programme>
+  <programme start="20261219225000 +0800" stop="20261220010500 +0800" channel="愛爾達體育2台">
+    <title lang="zh">英超 伯恩茅斯 VS 科文垂城 第16輪(原音) LIVE</title>
+  </programme>
+  <programme start="20261220010500 +0800" stop="20261220013000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">體壇最前線 12/19</title>
+  </programme>
+  <programme start="20261220013000 +0800" stop="20261220030000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 苗栗高商 VS 南山高中 12/19 女生預賽第二階段</title>
+  </programme>
+  <programme start="20261220030000 +0800" stop="20261220031500 +0800" channel="愛爾達體育2台">
+    <title lang="zh">義甲精華 第14輪</title>
+  </programme>
+  <programme start="20261220031500 +0800" stop="20261220033000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">義甲精華 第15輪</title>
+  </programme>
+  <programme start="20261220033000 +0800" stop="20261220055000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">義甲 AS羅馬 VS 尤文圖斯 第16輪(原音) LIVE</title>
+  </programme>
+  <programme start="20261220055000 +0800" stop="20261220072000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 金甌女中 VS 永仁高中 12/19 女生預賽第二階段</title>
+  </programme>
+  <programme start="20261220072000 +0800" stop="20261220075000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">體壇最前線 12/19</title>
+  </programme>
+  <programme start="20261220075000 +0800" stop="20261220092000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 永平高中 VS 北一女中 12/19 女生預賽第二階段</title>
+  </programme>
+  <programme start="20261220092000 +0800" stop="20261220105000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 淡水商工 VS 陽明高中 12/19 女生預賽第二階段</title>
+  </programme>
+  <programme start="20261220105000 +0800" stop="20261220133000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">WBC棒球經典賽 委內瑞拉 VS 美國 3/18 冠軍戰</title>
+  </programme>
+  <programme start="20261220133000 +0800" stop="20261220151000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 永平高中 VS 苗栗高商 12/20 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261220151000 +0800" stop="20261220165000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 淡水商工 VS 金甌女中 12/20 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261220165000 +0800" stop="20261220183000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 南山高中 VS 北一女中 12/20 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261220183000 +0800" stop="20261220203000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">HBL 永仁高中 VS 陽明高中 12/20 女生預賽第二階段 LIVE</title>
+  </programme>
+  <programme start="20261220203000 +0800" stop="20261220210000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">歐冠足球誌#15</title>
+  </programme>
+  <programme start="20261220210000 +0800" stop="20261220213000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">體壇最前線 12/20 LIVE</title>
+  </programme>
+  <programme start="20261220213000 +0800" stop="20261220215000 +0800" channel="愛爾達體育2台">
+    <title lang="zh">義甲精華 第15輪</title>
+  </programme>
+  <programme start="20261220215000 +0800" stop="20261221000500 +0800" channel="愛爾達體育2台">
+    <title lang="zh">英超 桑德蘭 VS 水晶宮 第16輪(原音) LIVE</title>
+  </programme>
+  <programme start="20261219000000 +0800" stop="20261219003000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">體壇最前線 12/18 首播</title>
+  </programme>
+  <programme start="20261219003000 +0800" stop="20261219013000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">2026 Crufts 敏捷障礙賽 非牧羊犬組 精華回顧</title>
+  </programme>
+  <programme start="20261219013000 +0800" stop="20261219045000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 周天成 四強(下) 12/12</title>
+  </programme>
+  <programme start="20261219045000 +0800" stop="20261219072000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 單打八強(下) 12/12</title>
+  </programme>
+  <programme start="20261219072000 +0800" stop="20261219103000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 四強(上) 12/12</title>
+  </programme>
+  <programme start="20261219103000 +0800" stop="20261219110000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">體壇最前線 12/18</title>
+  </programme>
+  <programme start="20261219110000 +0800" stop="20261219143000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 單打八強(上) 12/12</title>
+  </programme>
+  <programme start="20261219143000 +0800" stop="20261219173000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 周天成 四強(下) 12/12</title>
+  </programme>
+  <programme start="20261219173000 +0800" stop="20261219203000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 單打四強 12/13</title>
+  </programme>
+  <programme start="20261219203000 +0800" stop="20261219234500 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 決賽 12/13</title>
+  </programme>
+  <programme start="20261219234500 +0800" stop="20261220000000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">義甲精華 第15輪</title>
+  </programme>
+  <programme start="20261220000000 +0800" stop="20261220003000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">體壇最前線 12/19 首播</title>
+  </programme>
+  <programme start="20261220003000 +0800" stop="20261220012000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">2026 Crufts 敏捷障礙賽 各犬型組 / 國際邀請賽 精華回顧</title>
+  </programme>
+  <programme start="20261220012000 +0800" stop="20261220033500 +0800" channel="愛爾達體育3台">
+    <title lang="zh">德甲 RB萊比錫 VS 多特蒙德 第14輪(原音) LIVE</title>
+  </programme>
+  <programme start="20261220033500 +0800" stop="20261220040000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">體壇最前線 12/19</title>
+  </programme>
+  <programme start="20261220040000 +0800" stop="20261220043000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">英超名人堂 #27 朴智星</title>
+  </programme>
+  <programme start="20261220043000 +0800" stop="20261220053500 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 林昀儒/鄭怡靜 VS 王楚欽/孫穎莎 混雙決賽 12/12</title>
+  </programme>
+  <programme start="20261220053500 +0800" stop="20261220073000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 單打四強 12/13</title>
+  </programme>
+  <programme start="20261220073000 +0800" stop="20261220103000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 決賽 12/13</title>
+  </programme>
+  <programme start="20261220103000 +0800" stop="20261220104500 +0800" channel="愛爾達體育3台">
+    <title lang="zh">世界羽球戰報第八季 #12 年終賽回顧 首播</title>
+  </programme>
+  <programme start="20261220104500 +0800" stop="20261220130000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">英超 曼城 VS 赫爾城 第16輪 今日最新</title>
+  </programme>
+  <programme start="20261220130000 +0800" stop="20261220140000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">ISU花式滑冰大獎賽 總決賽 女子短曲 12/10</title>
+  </programme>
+  <programme start="20261220140000 +0800" stop="20261220145000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">ISU花式滑冰大獎賽 總決賽 男子短曲 12/10</title>
+  </programme>
+  <programme start="20261220145000 +0800" stop="20261220160000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">ISU花式滑冰大獎賽 總決賽 女子長曲 12/12</title>
+  </programme>
+  <programme start="20261220160000 +0800" stop="20261220170000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">ISU花式滑冰大獎賽 總決賽 男子長曲 12/11</title>
+  </programme>
+  <programme start="20261220170000 +0800" stop="20261220174500 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 男單決賽 安東森對法漢</title>
+  </programme>
+  <programme start="20261220174500 +0800" stop="20261220190000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 王楚欽對雨果 男單四強</title>
+  </programme>
+  <programme start="20261220190000 +0800" stop="20261220203000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">WTT總決賽 雨果對戶上隼輔 男單決賽</title>
+  </programme>
+  <programme start="20261220203000 +0800" stop="20261220233000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">BWF 年終賽 決賽 12/13</title>
+  </programme>
+  <programme start="20261220233000 +0800" stop="20261220234500 +0800" channel="愛爾達體育3台">
+    <title lang="zh">世界羽球戰報第八季 #12 年終賽回顧</title>
+  </programme>
+  <programme start="20261220234500 +0800" stop="20261221000000 +0800" channel="愛爾達體育3台">
+    <title lang="zh">英超名人堂 #28 Acun Ilicali</title>
+  </programme>
+  <programme start="20261218233000 +0800" stop="20261219020000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">新北富邦國際城市U18 彰化縣 VS 新北藍 四強賽 12/18 今日最新</title>
+  </programme>
+  <programme start="20261219020000 +0800" stop="20261219050000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">WBC棒球經典賽 中華 VS 南韓 3/8 C組預賽</title>
+  </programme>
+  <programme start="20261219050000 +0800" stop="20261219060000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">2026 WEC世界耐久錦標賽特輯#9 - 賽季回顧(原音)</title>
+  </programme>
+  <programme start="20261219060000 +0800" stop="20261219063000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">歐冠足球誌#14</title>
+  </programme>
+  <programme start="20261219063000 +0800" stop="20261219090000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">日本職業桌球T.League 神奈川阿碧艾露 VS 日本生命紅色妖精 12/13 例行賽</title>
+  </programme>
+  <programme start="20261219090000 +0800" stop="20261219113000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">新北富邦國際城市U18 彰化縣 VS 臺東縣 季軍戰 12/19 LIVE</title>
+  </programme>
+  <programme start="20261219113000 +0800" stop="20261219140000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">新北富邦國際城市U18 新北藍 VS 新北白 冠軍戰 12/19 LIVE</title>
+  </programme>
+  <programme start="20261219140000 +0800" stop="20261219150000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">新北富邦國際城市U18 閉幕典禮 12/19 LIVE</title>
+  </programme>
+  <programme start="20261219150000 +0800" stop="20261219170000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">UBA 12/19 臺灣師大 VS 中信金融 男子預賽 LIVE</title>
+  </programme>
+  <programme start="20261219170000 +0800" stop="20261219190000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">UBA 12/19 健行科大 VS 義守大學 男子預賽 LIVE</title>
+  </programme>
+  <programme start="20261219190000 +0800" stop="20261219193000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">2026 BWF世界羽球雜誌#11 安洗瑩 偉大新定義</title>
+  </programme>
+  <programme start="20261219193000 +0800" stop="20261219210000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">F1 阿布達比站 正賽</title>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219233000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">新北富邦國際城市U18 彰化縣 VS 臺東縣 季軍戰 12/19 今日最新</title>
+  </programme>
+  <programme start="20261219233000 +0800" stop="20261220020000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">新北富邦國際城市U18 新北藍 VS 新北白 冠軍戰 12/19 今日最新</title>
+  </programme>
+  <programme start="20261220020000 +0800" stop="20261220050000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">WBC棒球經典賽 中華 VS 南韓 3/8 C組預賽</title>
+  </programme>
+  <programme start="20261220050000 +0800" stop="20261220080000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">2026 東吳國際超級馬拉松 Part1</title>
+  </programme>
+  <programme start="20261220080000 +0800" stop="20261220103000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">IFSC世界運動攀登系列賽 先鋒賽 霞慕尼站 決賽(原音)</title>
+  </programme>
+  <programme start="20261220103000 +0800" stop="20261220121000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">HBL A4 VS 一勝 12/20 男生外卡 LIVE</title>
+  </programme>
+  <programme start="20261220121000 +0800" stop="20261220140000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">HBL 二勝 VS B4 12/20 男生外卡 LIVE</title>
+  </programme>
+  <programme start="20261220140000 +0800" stop="20261220143000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">歐冠足球誌#14</title>
+  </programme>
+  <programme start="20261220143000 +0800" stop="20261220150000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">英超名人堂 #27 朴智星</title>
+  </programme>
+  <programme start="20261220150000 +0800" stop="20261220170000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">UBA 12/20 中信金融 VS 中原大學 男子預賽 LIVE</title>
+  </programme>
+  <programme start="20261220170000 +0800" stop="20261220190000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">UBA 12/20 高雄師大 VS 健行科大 男子預賽 LIVE</title>
+  </programme>
+  <programme start="20261220190000 +0800" stop="20261220220000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">爆米花棒球聯盟 臺北興富發 VS 新竹市 12/5 首播</title>
+  </programme>
+  <programme start="20261220220000 +0800" stop="20261221010000 +0800" channel="愛爾達體育4台">
+    <title lang="zh">爆米花棒球聯盟 新北凱撒 VS 臺中台壽霸龍 12/5 首播</title>
+  </programme>
   <programme start="20261218000000 +0800" stop="20261218030000 +0800" channel="DAZN 1">
     <title lang="zh">澳洲職棒</title>
     <desc lang="zh">澳洲職棒</desc>
@@ -40796,6 +41287,144 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
     <title lang="zh">(LIVE)西甲</title>
     <desc lang="zh">(LIVE)西甲 塞爾塔維戈 vs 馬德里競技 (12/20/26)</desc>
   </programme>
+  <programme start="20261219000000 +0800" stop="20261219010000 +0800" channel="壹新闻">
+    <title lang="zh">10點上新聞</title>
+  </programme>
+  <programme start="20261219010000 +0800" stop="20261219020000 +0800" channel="壹新闻">
+    <title lang="zh">新聞夜PRO</title>
+  </programme>
+  <programme start="20261219020000 +0800" stop="20261219040000 +0800" channel="壹新闻">
+    <title lang="zh">年代向錢看</title>
+  </programme>
+  <programme start="20261219040000 +0800" stop="20261219050000 +0800" channel="壹新闻">
+    <title lang="zh">10點上新聞</title>
+  </programme>
+  <programme start="20261219050000 +0800" stop="20261219060000 +0800" channel="壹新闻">
+    <title lang="zh">新聞夜PRO</title>
+  </programme>
+  <programme start="20261219060000 +0800" stop="20261219070000 +0800" channel="壹新闻">
+    <title lang="zh">10點上新聞</title>
+  </programme>
+  <programme start="20261219070000 +0800" stop="20261219090000 +0800" channel="壹新闻">
+    <title lang="zh">透早新聞</title>
+  </programme>
+  <programme start="20261219090000 +0800" stop="20261219100000 +0800" channel="壹新闻">
+    <title lang="zh">0900整點新聞</title>
+  </programme>
+  <programme start="20261219100000 +0800" stop="20261219110000 +0800" channel="壹新闻">
+    <title lang="zh">壹煮成名</title>
+  </programme>
+  <programme start="20261219110000 +0800" stop="20261219120000 +0800" channel="壹新闻">
+    <title lang="zh">1100壹手報</title>
+  </programme>
+  <programme start="20261219120000 +0800" stop="20261219130000 +0800" channel="壹新闻">
+    <title lang="zh">午間新聞</title>
+  </programme>
+  <programme start="20261219130000 +0800" stop="20261219140000 +0800" channel="壹新闻">
+    <title lang="zh">午間新聞</title>
+  </programme>
+  <programme start="20261219140000 +0800" stop="20261219150000 +0800" channel="壹新闻">
+    <title lang="zh">1400整點新聞</title>
+  </programme>
+  <programme start="20261219150000 +0800" stop="20261219160000 +0800" channel="壹新闻">
+    <title lang="zh">1500整點新聞</title>
+  </programme>
+  <programme start="20261219160000 +0800" stop="20261219170000 +0800" channel="壹新闻">
+    <title lang="zh">真相對話錄</title>
+  </programme>
+  <programme start="20261219170000 +0800" stop="20261219180000 +0800" channel="壹新闻">
+    <title lang="zh">前進壹晚報</title>
+  </programme>
+  <programme start="20261219180000 +0800" stop="20261219200000 +0800" channel="壹新闻">
+    <title lang="zh">壹電視晚間新聞</title>
+  </programme>
+  <programme start="20261219200000 +0800" stop="20261219210000 +0800" channel="壹新闻">
+    <title lang="zh">全球情報站</title>
+  </programme>
+  <programme start="20261219210000 +0800" stop="20261219220000 +0800" channel="壹新闻">
+    <title lang="zh">21整點新聞</title>
+  </programme>
+  <programme start="20261219220000 +0800" stop="20261219223000 +0800" channel="壹新闻">
+    <title lang="zh">娛樂壹級棒</title>
+  </programme>
+  <programme start="20261219223000 +0800" stop="20261219230000 +0800" channel="壹新闻">
+    <title lang="zh">主播凹鬥中</title>
+  </programme>
+  <programme start="20261219230000 +0800" stop="20261220000000 +0800" channel="壹新闻">
+    <title lang="zh">新聞思想啟</title>
+  </programme>
+  <programme start="20261220000000 +0800" stop="20261220010000 +0800" channel="壹新闻">
+    <title lang="zh">2400整點新聞</title>
+  </programme>
+  <programme start="20261220010000 +0800" stop="20261220020000 +0800" channel="壹新闻">
+    <title lang="zh">2100整點新聞</title>
+  </programme>
+  <programme start="20261220020000 +0800" stop="20261220023000 +0800" channel="壹新闻">
+    <title lang="zh">娛樂壹級棒</title>
+  </programme>
+  <programme start="20261220023000 +0800" stop="20261220030000 +0800" channel="壹新闻">
+    <title lang="zh">主播凹鬥中</title>
+  </programme>
+  <programme start="20261220030000 +0800" stop="20261220040000 +0800" channel="壹新闻">
+    <title lang="zh">2100整點新聞</title>
+  </programme>
+  <programme start="20261220040000 +0800" stop="20261220050000 +0800" channel="壹新闻">
+    <title lang="zh">新聞思想啟</title>
+  </programme>
+  <programme start="20261220050000 +0800" stop="20261220060000 +0800" channel="壹新闻">
+    <title lang="zh">2400整點新聞</title>
+  </programme>
+  <programme start="20261220060000 +0800" stop="20261220070000 +0800" channel="壹新闻">
+    <title lang="zh">2100整點新聞</title>
+  </programme>
+  <programme start="20261220070000 +0800" stop="20261220090000 +0800" channel="壹新闻">
+    <title lang="zh">透早新聞</title>
+  </programme>
+  <programme start="20261220090000 +0800" stop="20261220100000 +0800" channel="壹新闻">
+    <title lang="zh">09整點新聞</title>
+  </programme>
+  <programme start="20261220100000 +0800" stop="20261220110000 +0800" channel="壹新闻">
+    <title lang="zh">新聞思想啟</title>
+  </programme>
+  <programme start="20261220110000 +0800" stop="20261220120000 +0800" channel="壹新闻">
+    <title lang="zh">1100壹手報</title>
+  </programme>
+  <programme start="20261220120000 +0800" stop="20261220130000 +0800" channel="壹新闻">
+    <title lang="zh">午間新聞</title>
+  </programme>
+  <programme start="20261220130000 +0800" stop="20261220140000 +0800" channel="壹新闻">
+    <title lang="zh">午間新聞</title>
+  </programme>
+  <programme start="20261220140000 +0800" stop="20261220143000 +0800" channel="壹新闻">
+    <title lang="zh">娛樂壹級棒</title>
+  </programme>
+  <programme start="20261220143000 +0800" stop="20261220150000 +0800" channel="壹新闻">
+    <title lang="zh">主播凹鬥中</title>
+  </programme>
+  <programme start="20261220150000 +0800" stop="20261220160000 +0800" channel="壹新闻">
+    <title lang="zh">1500整點新聞</title>
+  </programme>
+  <programme start="20261220160000 +0800" stop="20261220170000 +0800" channel="壹新闻">
+    <title lang="zh">全球情報站</title>
+  </programme>
+  <programme start="20261220170000 +0800" stop="20261220180000 +0800" channel="壹新闻">
+    <title lang="zh">前進壹晚報</title>
+  </programme>
+  <programme start="20261220180000 +0800" stop="20261220200000 +0800" channel="壹新闻">
+    <title lang="zh">壹電視晚間新聞</title>
+  </programme>
+  <programme start="20261220200000 +0800" stop="20261220210000 +0800" channel="壹新闻">
+    <title lang="zh">真相對話錄</title>
+  </programme>
+  <programme start="20261220210000 +0800" stop="20261220220000 +0800" channel="壹新闻">
+    <title lang="zh">壹煮成名</title>
+  </programme>
+  <programme start="20261220220000 +0800" stop="20261220230000 +0800" channel="壹新闻">
+    <title lang="zh">10點上新聞</title>
+  </programme>
+  <programme start="20261220230000 +0800" stop="20261221000000 +0800" channel="壹新闻">
+    <title lang="zh">壹夜新聞</title>
+  </programme>
   <programme start="20261216000000 +0800" stop="20261216020000 +0800" channel="年代新聞台">
     <title lang="zh">新聞面對面</title>
     <desc lang="zh">邀請話題關鍵大人物，與記者交鋒辯論！誰說是、誰說非，最精彩的對話，都在新聞面對面。</desc>
@@ -41013,24 +41642,19 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
     <desc lang="zh">聚焦每日新聞焦點、公共政策、民生經濟、社會現象與國際情勢，邀請專家、資深媒體人與民意代表進行多元觀點對話與深度分析。</desc>
   </programme>
   <programme start="20261219000000 +0800" stop="20261219020000 +0800" channel="年代新聞台">
-    <title lang="zh">台灣向錢衝</title>
-    <desc lang="zh">《台灣向錢衝》，和全民一起拚經濟。最新的理財資訊，最精闢的投資見解，讓您小錢換大錢，讓您掌握錢的動向，邁向富翁之路。</desc>
+    <title lang="zh">新聞面對面</title>
   </programme>
   <programme start="20261219020000 +0800" stop="20261219040000 +0800" channel="年代新聞台">
     <title lang="zh">新聞真光譜</title>
-    <desc lang="zh">聚焦每日新聞焦點、公共政策、民生經濟、社會現象與國際情勢，邀請專家、資深媒體人與民意代表進行多元觀點對話與深度分析。</desc>
   </programme>
   <programme start="20261219040000 +0800" stop="20261219060000 +0800" channel="年代新聞台">
     <title lang="zh">新聞面對面</title>
-    <desc lang="zh">邀請話題關鍵大人物，與記者交鋒辯論！誰說是、誰說非，最精彩的對話，都在新聞面對面。</desc>
   </programme>
   <programme start="20261219060000 +0800" stop="20261219070000 +0800" channel="年代新聞台">
     <title lang="zh">聚焦2.0</title>
-    <desc lang="zh">無論是身體的痠痛病症，或是心理的躁鬱焦慮，透過每集邀請專業醫療菁英，知名人物現身說法，為您的健康把關，適合銀髮族和為人子女，每周一起坐下來觀看的知識型節目。</desc>
   </programme>
-  <programme start="20261219070000 +0800" stop="20261219080000 +0800" channel="年代新聞台">
-    <title lang="zh">0700年代早報</title>
-    <desc lang="zh">年代早報為您帶來3個小時的當日最新新聞重點，讓您一早即能掌握社會最新脈動。</desc>
+  <programme start="20261219070000 +0800" stop="20261219090000 +0800" channel="年代新聞台">
+    <title lang="zh">年代早報</title>
   </programme>
   <programme start="20261219080000 +0800" stop="20261219090000 +0800" channel="年代新聞台">
     <title lang="zh">0800年代早報</title>
@@ -41038,19 +41662,15 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
   </programme>
   <programme start="20261219090000 +0800" stop="20261219100000 +0800" channel="年代新聞台">
     <title lang="zh">0900年代新聞</title>
-    <desc lang="zh">年代整點新聞帶您掌握國內外最新新聞重點。</desc>
   </programme>
   <programme start="20261219100000 +0800" stop="20261219110000 +0800" channel="年代新聞台">
     <title lang="zh">1000年代新聞</title>
-    <desc lang="zh">年代整點新聞帶您掌握國內外最新新聞重點</desc>
   </programme>
   <programme start="20261219110000 +0800" stop="20261219120000 +0800" channel="年代新聞台">
     <title lang="zh">1100年代搶新聞</title>
-    <desc lang="zh">精選今日重點新聞，給您最深入的內幕追蹤，最深入的新聞報導，讓您快速掌握時事動態。</desc>
   </programme>
-  <programme start="20261219120000 +0800" stop="20261219130000 +0800" channel="年代新聞台">
-    <title lang="zh">1200年代午報</title>
-    <desc lang="zh">年代午報帶您掌握每日上午國內外最新新聞重點。</desc>
+  <programme start="20261219120000 +0800" stop="20261219140000 +0800" channel="年代新聞台">
+    <title lang="zh">年代午報</title>
   </programme>
   <programme start="20261219130000 +0800" stop="20261219140000 +0800" channel="年代新聞台">
     <title lang="zh">1300年代午報</title>
@@ -41058,71 +41678,54 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
   </programme>
   <programme start="20261219140000 +0800" stop="20261219150000 +0800" channel="年代新聞台">
     <title lang="zh">藝饗年代</title>
-    <desc lang="zh">看膩了政治紛擾,受夠了社會不安,忙亂的一天結束之前,心靈沉澱,讓思緒在文學、音樂、美術、表演藝術、書畫徜徉,讓眼界在國際精品、時尚流行、名家收藏裡飽讀,?藝饗年代?絕對高品質的新聞</desc>
   </programme>
   <programme start="20261219150000 +0800" stop="20261219160000 +0800" channel="年代新聞台">
     <title lang="zh">1500年代新聞</title>
-    <desc lang="zh">年代整點新聞帶您掌握國內外最新新聞重點</desc>
   </programme>
   <programme start="20261219160000 +0800" stop="20261219180000 +0800" channel="年代新聞台">
     <title lang="zh">新聞真光譜</title>
-    <desc lang="zh">聚焦每日新聞焦點、公共政策、民生經濟、社會現象與國際情勢，邀請專家、資深媒體人與民意代表進行多元觀點對話與深度分析。</desc>
   </programme>
   <programme start="20261219180000 +0800" stop="20261219190000 +0800" channel="年代新聞台">
     <title lang="zh">1800年代晚報</title>
-    <desc lang="zh">今天有哪些你不可不知的頭條大事？每天的要聞頭條，以簡潔明快的方式，讓觀眾有一個完整的了解。分分秒秒都緊湊、各類新聞都不錯過的「年代晚報」。</desc>
   </programme>
   <programme start="20261219190000 +0800" stop="20261219200000 +0800" channel="年代新聞台">
     <title lang="zh">1900年代晚報</title>
-    <desc lang="zh">今天有哪些你不可不知的頭條大事？每天的要聞頭條，以簡潔明快的方式，讓觀眾有一個完整的了解。分分秒秒都緊湊、各類新聞都不錯過的「年代晚報」。</desc>
   </programme>
   <programme start="20261219200000 +0800" stop="20261219210000 +0800" channel="年代新聞台">
     <title lang="zh">聚焦2.0</title>
-    <desc lang="zh">無論是身體的痠痛病症，或是心理的躁鬱焦慮，透過每集邀請專業醫療菁英，知名人物現身說法，為您的健康把關，適合銀髮族和為人子女，每周一起坐下來觀看的知識型節目。</desc>
   </programme>
   <programme start="20261219210000 +0800" stop="20261219220000 +0800" channel="年代新聞台">
     <title lang="zh">世界忙什麼</title>
-    <desc lang="zh">透過短時間精華報導為觀眾總結國際時事、新奇趣聞與社會議題。</desc>
   </programme>
   <programme start="20261219220000 +0800" stop="20261219230000 +0800" channel="年代新聞台">
     <title lang="zh">台灣向錢衝</title>
-    <desc lang="zh">《台灣向錢衝》，和全民一起拚經濟。最新的理財資訊，最精闢的投資見解，讓您小錢換大錢，讓您掌握錢的動向，邁向富翁之路。</desc>
   </programme>
   <programme start="20261219230000 +0800" stop="20261220000000 +0800" channel="年代新聞台">
     <title lang="zh">時空獵奇檔案</title>
-    <desc lang="zh">致力於探索世界各地不可思議的奇聞軼事、歷史懸案與超自然現象。節目結合豐富的影像資料與專家觀點，帶領觀眾穿梭古今時空，解密隱藏在日常背後的獵奇真相，滿足好奇心。</desc>
   </programme>
   <programme start="20261220000000 +0800" stop="20261220010000 +0800" channel="年代新聞台">
     <title lang="zh">世界忙什麼</title>
-    <desc lang="zh">透過短時間精華報導為觀眾總結國際時事、新奇趣聞與社會議題。</desc>
   </programme>
   <programme start="20261220010000 +0800" stop="20261220020000 +0800" channel="年代新聞台">
     <title lang="zh">台灣向錢衝</title>
-    <desc lang="zh">《台灣向錢衝》，和全民一起拚經濟。最新的理財資訊，最精闢的投資見解，讓您小錢換大錢，讓您掌握錢的動向，邁向富翁之路。</desc>
   </programme>
   <programme start="20261220020000 +0800" stop="20261220030000 +0800" channel="年代新聞台">
     <title lang="zh">聚焦2.0</title>
-    <desc lang="zh">無論是身體的痠痛病症，或是心理的躁鬱焦慮，透過每集邀請專業醫療菁英，知名人物現身說法，為您的健康把關，適合銀髮族和為人子女，每周一起坐下來觀看的知識型節目。</desc>
   </programme>
   <programme start="20261220030000 +0800" stop="20261220040000 +0800" channel="年代新聞台">
     <title lang="zh">時空獵奇檔案</title>
-    <desc lang="zh">致力於探索世界各地不可思議的奇聞軼事、歷史懸案與超自然現象。節目結合豐富的影像資料與專家觀點，帶領觀眾穿梭古今時空，解密隱藏在日常背後的獵奇真相，滿足好奇心。</desc>
   </programme>
   <programme start="20261220040000 +0800" stop="20261220050000 +0800" channel="年代新聞台">
     <title lang="zh">世界忙什麼</title>
-    <desc lang="zh">透過短時間精華報導為觀眾總結國際時事、新奇趣聞與社會議題。</desc>
   </programme>
   <programme start="20261220050000 +0800" stop="20261220060000 +0800" channel="年代新聞台">
     <title lang="zh">台灣向錢衝</title>
-    <desc lang="zh">《台灣向錢衝》，和全民一起拚經濟。最新的理財資訊，最精闢的投資見解，讓您小錢換大錢，讓您掌握錢的動向，邁向富翁之路。</desc>
   </programme>
   <programme start="20261220060000 +0800" stop="20261220070000 +0800" channel="年代新聞台">
     <title lang="zh">聚焦2.0</title>
-    <desc lang="zh">無論是身體的痠痛病症，或是心理的躁鬱焦慮，透過每集邀請專業醫療菁英，知名人物現身說法，為您的健康把關，適合銀髮族和為人子女，每周一起坐下來觀看的知識型節目。</desc>
   </programme>
-  <programme start="20261220070000 +0800" stop="20261220080000 +0800" channel="年代新聞台">
-    <title lang="zh">0700年代早報</title>
-    <desc lang="zh">年代早報為您帶來3個小時的當日最新新聞重點，讓您一早即能掌握社會最新脈動。</desc>
+  <programme start="20261220070000 +0800" stop="20261220090000 +0800" channel="年代新聞台">
+    <title lang="zh">年代早報</title>
   </programme>
   <programme start="20261220080000 +0800" stop="20261220090000 +0800" channel="年代新聞台">
     <title lang="zh">0800年代早報</title>
@@ -41130,19 +41733,15 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
   </programme>
   <programme start="20261220090000 +0800" stop="20261220100000 +0800" channel="年代新聞台">
     <title lang="zh">時空獵奇檔案</title>
-    <desc lang="zh">致力於探索世界各地不可思議的奇聞軼事、歷史懸案與超自然現象。節目結合豐富的影像資料與專家觀點，帶領觀眾穿梭古今時空，解密隱藏在日常背後的獵奇真相，滿足好奇心。</desc>
   </programme>
   <programme start="20261220100000 +0800" stop="20261220110000 +0800" channel="年代新聞台">
     <title lang="zh">1000年代新聞</title>
-    <desc lang="zh">年代整點新聞帶您掌握國內外最新新聞重點</desc>
   </programme>
   <programme start="20261220110000 +0800" stop="20261220120000 +0800" channel="年代新聞台">
     <title lang="zh">1100年代搶新聞</title>
-    <desc lang="zh">精選今日重點新聞，給您最深入的內幕追蹤，最深入的新聞報導，讓您快速掌握時事動態。</desc>
   </programme>
-  <programme start="20261220120000 +0800" stop="20261220130000 +0800" channel="年代新聞台">
-    <title lang="zh">1200年代午報</title>
-    <desc lang="zh">年代午報帶您掌握每日上午國內外最新新聞重點。</desc>
+  <programme start="20261220120000 +0800" stop="20261220140000 +0800" channel="年代新聞台">
+    <title lang="zh">年代午報</title>
   </programme>
   <programme start="20261220130000 +0800" stop="20261220140000 +0800" channel="年代新聞台">
     <title lang="zh">1300年代午報</title>
@@ -41150,39 +41749,30 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
   </programme>
   <programme start="20261220140000 +0800" stop="20261220150000 +0800" channel="年代新聞台">
     <title lang="zh">台灣向錢衝</title>
-    <desc lang="zh">《台灣向錢衝》，和全民一起拚經濟。最新的理財資訊，最精闢的投資見解，讓您小錢換大錢，讓您掌握錢的動向，邁向富翁之路。</desc>
   </programme>
   <programme start="20261220150000 +0800" stop="20261220160000 +0800" channel="年代新聞台">
     <title lang="zh">1500年代新聞</title>
-    <desc lang="zh">年代整點新聞帶您掌握國內外最新新聞重點</desc>
   </programme>
   <programme start="20261220160000 +0800" stop="20261220170000 +0800" channel="年代新聞台">
     <title lang="zh">世界忙什麼</title>
-    <desc lang="zh">透過短時間精華報導為觀眾總結國際時事、新奇趣聞與社會議題。</desc>
   </programme>
   <programme start="20261220170000 +0800" stop="20261220180000 +0800" channel="年代新聞台">
     <title lang="zh">1700年代搶新聞</title>
-    <desc lang="zh">精選今日重點新聞，給您最深入的內幕追蹤，最深入的新聞報導，讓您快速掌握時事動態。</desc>
   </programme>
   <programme start="20261220180000 +0800" stop="20261220190000 +0800" channel="年代新聞台">
     <title lang="zh">1800年代晚報</title>
-    <desc lang="zh">今天有哪些你不可不知的頭條大事？每天的要聞頭條，以簡潔明快的方式，讓觀眾有一個完整的了解。分分秒秒都緊湊、各類新聞都不錯過的「年代晚報」。</desc>
   </programme>
   <programme start="20261220190000 +0800" stop="20261220200000 +0800" channel="年代新聞台">
     <title lang="zh">1900年代晚報</title>
-    <desc lang="zh">今天有哪些你不可不知的頭條大事？每天的要聞頭條，以簡潔明快的方式，讓觀眾有一個完整的了解。分分秒秒都緊湊、各類新聞都不錯過的「年代晚報」。</desc>
   </programme>
   <programme start="20261220200000 +0800" stop="20261220210000 +0800" channel="年代新聞台">
     <title lang="zh">數字台灣</title>
-    <desc lang="zh">台灣，每天、每月、每年充滿各種經濟數字，「數字台灣」節目，結合周玉琴、謝金河與財經權威代表，用新聞專業的角度，財經專業的觀點，帶領民眾了解台灣總體經濟的現況、挑戰與未來的發展！</desc>
   </programme>
   <programme start="20261220210000 +0800" stop="20261220230000 +0800" channel="年代新聞台">
     <title lang="zh">雅琴看世界</title>
-    <desc lang="zh">張雅琴火力全開，焦點新聞內幕分析，關鍵人物深度訪談、國際新聞全面關注。張雅琴帶給您有關全球時事、奇聞軼事的高水準報導，您想知道的、您應該知道的，都在「雅琴看世界」。</desc>
   </programme>
   <programme start="20261220230000 +0800" stop="20261221000000 +0800" channel="年代新聞台">
     <title lang="zh">數字台灣</title>
-    <desc lang="zh">台灣，每天、每月、每年充滿各種經濟數字，「數字台灣」節目，結合周玉琴、謝金河與財經權威代表，用新聞專業的角度，財經專業的觀點，帶領民眾了解台灣總體經濟的現況、挑戰與未來的發展！</desc>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216010000 +0800" channel="中天新聞台">
     <title lang="zh">中天辣晚報</title>
