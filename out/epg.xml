@@ -4201,19 +4201,25 @@
   <programme start="20261222021900 +0800" stop="20261222022700 +0800" channel="CCTV2">
     <title lang="zh">中国民居Ⅲ(1)</title>
   </programme>
-  <programme start="20261222022700 +0800" stop="20261222030700 +0800" channel="CCTV2">
+  <programme start="20261222022700 +0800" stop="20261222030800 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:大河之北Ⅲ(1)</title>
   </programme>
   <programme start="20261222030700 +0800" stop="20261222033300 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:大唐盛世千年文物</title>
   </programme>
+  <programme start="20261222030800 +0800" stop="20261222033300 +0800" channel="CCTV2">
+    <title lang="zh">精品财经纪录:大唐盛世千年文物</title>
+  </programme>
   <programme start="20261222033300 +0800" stop="20261222043100 +0800" channel="CCTV2">
     <title lang="zh">职场健康课</title>
   </programme>
-  <programme start="20261222043100 +0800" stop="20261222050000 +0800" channel="CCTV2">
+  <programme start="20261222043100 +0800" stop="20261222050100 +0800" channel="CCTV2">
     <title lang="zh">回家吃饭</title>
   </programme>
   <programme start="20261222050000 +0800" stop="20261222053000 +0800" channel="CCTV2">
+    <title lang="zh">消费新主张</title>
+  </programme>
+  <programme start="20261222050100 +0800" stop="20261222053000 +0800" channel="CCTV2">
     <title lang="zh">消费新主张</title>
   </programme>
   <programme start="20261222053000 +0800" stop="20261222055700 +0800" channel="CCTV2">
@@ -8218,19 +8224,28 @@
   <programme start="20261222000000 +0800" stop="20261222003100 +0800" channel="CCTV9">
     <title lang="zh">寰宇视野(359):大猫的王国(1)</title>
   </programme>
-  <programme start="20261222003100 +0800" stop="20261222012700 +0800" channel="CCTV9">
+  <programme start="20261222003100 +0800" stop="20261222012800 +0800" channel="CCTV9">
     <title lang="zh">全景自然(355)</title>
   </programme>
   <programme start="20261222012700 +0800" stop="20261222022300 +0800" channel="CCTV9">
     <title lang="zh">魅力万象(355)</title>
   </programme>
-  <programme start="20261222022300 +0800" stop="20261222025300 +0800" channel="CCTV9">
+  <programme start="20261222012800 +0800" stop="20261222022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(355)</title>
+  </programme>
+  <programme start="20261222022300 +0800" stop="20261222025400 +0800" channel="CCTV9">
     <title lang="zh">活力·源(355):野性的呼唤Ⅱ(2)</title>
   </programme>
   <programme start="20261222025300 +0800" stop="20261222035400 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(358):义净(5)</title>
   </programme>
+  <programme start="20261222025400 +0800" stop="20261222035500 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(358):义净(5)</title>
+  </programme>
   <programme start="20261222035400 +0800" stop="20261222041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(355):动物守护行动(3)</title>
+  </programme>
+  <programme start="20261222035500 +0800" stop="20261222041100 +0800" channel="CCTV9">
     <title lang="zh">9视频(355):动物守护行动(3)</title>
   </programme>
   <programme start="20261222041100 +0800" stop="20261222044600 +0800" channel="CCTV9">
