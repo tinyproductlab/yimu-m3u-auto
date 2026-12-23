@@ -4030,13 +4030,19 @@
   <programme start="20261223000000 +0800" stop="20261223005100 +0800" channel="CCTV2">
     <title lang="zh">职场健康课</title>
   </programme>
-  <programme start="20261223005100 +0800" stop="20261223012300 +0800" channel="CCTV2">
+  <programme start="20261223005100 +0800" stop="20261223012400 +0800" channel="CCTV2">
     <title lang="zh">经济半小时</title>
   </programme>
   <programme start="20261223012300 +0800" stop="20261223020600 +0800" channel="CCTV2">
     <title lang="zh">对话</title>
   </programme>
+  <programme start="20261223012400 +0800" stop="20261223020700 +0800" channel="CCTV2">
+    <title lang="zh">对话</title>
+  </programme>
   <programme start="20261223020600 +0800" stop="20261223030500 +0800" channel="CCTV2">
+    <title lang="zh">一槌定音</title>
+  </programme>
+  <programme start="20261223020700 +0800" stop="20261223030500 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
   <programme start="20261223030500 +0800" stop="20261223032000 +0800" channel="CCTV2">
