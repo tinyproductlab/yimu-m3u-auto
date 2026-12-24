@@ -9,7 +9,7 @@
       "degraded_cache": false
     },
     "yang-1989": {
-      "fetched": 126,
+      "fetched": 133,
       "degraded_cache": false
     },
     "kimentanm": {
@@ -21,11 +21,11 @@
       "degraded_cache": false
     }
   },
-  "generated_at": "2026-12-24 06:13:15 UTC",
-  "deduped": 1275,
-  "final": 1275,
+  "generated_at": "2026-12-24 14:00:06 UTC",
+  "deduped": 1282,
+  "final": 1282,
   "epg": {
-    "channels": 90,
-    "programmes": 14671
+    "channels": 97,
+    "programmes": 15615
   }
 }

@@ -243,6 +243,34 @@
     <display-name>澳門體育</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/澳門體育.webp" />
   </channel>
+  <channel id="TVB1">
+    <display-name>TVB1</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVB1.webp" />
+  </channel>
+  <channel id="TVBe">
+    <display-name>TVBe</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVBe.webp" />
+  </channel>
+  <channel id="TVBDrama">
+    <display-name>TVB Drama</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVB%20Drama.webp" />
+  </channel>
+  <channel id="TVBNews">
+    <display-name>TVB News</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVB%20News.webp" />
+  </channel>
+  <channel id="TVBJ1">
+    <display-name>TVBJ1</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVBJ1.webp" />
+  </channel>
+  <channel id="TVBV">
+    <display-name>TVB Vietnam</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVB%20Vietnam.webp" />
+  </channel>
+  <channel id="TVBPearl">
+    <display-name>TVB Pearl Drama</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TVB%20Pearl%20Drama.webp" />
+  </channel>
   <channel id="緯來體育台">
     <display-name>緯來體育台</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" />
@@ -12534,7 +12562,10 @@
   <programme start="20261223235000 +0800" stop="20261223235959 +0800" channel="CCTV17">
     <title lang="zh">好好生活</title>
   </programme>
-  <programme start="20261224000000 +0800" stop="20261224001400 +0800" channel="CCTV17">
+  <programme start="20261224000000 +0800" stop="20261224000500 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
+  </programme>
+  <programme start="20261224000500 +0800" stop="20261224013000 +0800" channel="CCTV17">
     <title lang="zh">好好生活</title>
   </programme>
   <programme start="20261224001400 +0800" stop="20261224014600 +0800" channel="CCTV17">
@@ -37338,6 +37369,2835 @@ Lyman《造星5》奪冠後以最強「舞」器挑戰綜藝舞台，聯同十�
   </programme>
   <programme start="20261225233000 +0800" stop="20261226001000 +0800" channel="澳門體育">
     <title lang="zh">愛知．名古屋第20屆亞運會：飛碟雙向混合團體</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221003000 +0800" channel="TVB1">
+    <title lang="zh">巴黎基督徒 (重播)</title>
+  </programme>
+  <programme start="20261221003000 +0800" stop="20261221010000 +0800" channel="TVB1">
+    <title lang="zh">重點記錄</title>
+  </programme>
+  <programme start="20261221010000 +0800" stop="20261221020000 +0800" channel="TVB1">
+    <title lang="zh">劇集：霸道總裁愛上我</title>
+  </programme>
+  <programme start="20261221020000 +0800" stop="20261221023000 +0800" channel="TVB1">
+    <title lang="zh">連接天地 (重播)</title>
+  </programme>
+  <programme start="20261221023000 +0800" stop="20261221030000 +0800" channel="TVB1">
+    <title lang="zh">香港與世界新聞 (重播)</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221033000 +0800" channel="TVB1">
+    <title lang="zh">醫師話你知</title>
+  </programme>
+  <programme start="20261221033000 +0800" stop="20261221040000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261221040000 +0800" stop="20261221043000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261221043000 +0800" stop="20261221050000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221060000 +0800" channel="TVB1">
+    <title lang="zh">劇集：奔跑任務</title>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221063000 +0800" channel="TVB1">
+    <title lang="zh">森林之友</title>
+  </programme>
+  <programme start="20261221063000 +0800" stop="20261221070000 +0800" channel="TVB1">
+    <title lang="zh">中國觀察 2026</title>
+  </programme>
+  <programme start="20261221070000 +0800" stop="20261221073000 +0800" channel="TVB1">
+    <title lang="zh">醫師話你知 (重播)</title>
+  </programme>
+  <programme start="20261221073000 +0800" stop="20261221080000 +0800" channel="TVB1">
+    <title lang="zh">貧窮大地 III - 廣袤大地 (重播)</title>
+  </programme>
+  <programme start="20261221080000 +0800" stop="20261221083000 +0800" channel="TVB1">
+    <title lang="zh">缺席的要角</title>
+  </programme>
+  <programme start="20261221083000 +0800" stop="20261221093000 +0800" channel="TVB1">
+    <title lang="zh">與女神約會 (第二季)</title>
+  </programme>
+  <programme start="20261221093000 +0800" stop="20261221100000 +0800" channel="TVB1">
+    <title lang="zh">道之驛導覽 XIII</title>
+  </programme>
+  <programme start="20261221100000 +0800" stop="20261221103000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221103000 +0800" stop="20261221110000 +0800" channel="TVB1">
+    <title lang="zh">美食快遞</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221113000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261221113000 +0800" stop="20261221120000 +0800" channel="TVB1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261221120000 +0800" stop="20261221123000 +0800" channel="TVB1">
+    <title lang="zh">森林之友 (重播)</title>
+  </programme>
+  <programme start="20261221123000 +0800" stop="20261221130000 +0800" channel="TVB1">
+    <title lang="zh">缺席的要角（重播）</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221140000 +0800" channel="TVB1">
+    <title lang="zh">與女神約會 (第二季) (重播)</title>
+  </programme>
+  <programme start="20261221140000 +0800" stop="20261221143000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221143000 +0800" stop="20261221150000 +0800" channel="TVB1">
+    <title lang="zh">道之驛導覽 XIII</title>
+  </programme>
+  <programme start="20261221150000 +0800" stop="20261221153000 +0800" channel="TVB1">
+    <title lang="zh">美食快遞 (重播)</title>
+  </programme>
+  <programme start="20261221153000 +0800" stop="20261221160000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261221160000 +0800" stop="20261221163000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261221163000 +0800" stop="20261221170000 +0800" channel="TVB1">
+    <title lang="zh">貧窮大地 III - 廣袤大地 (重播)</title>
+  </programme>
+  <programme start="20261221170000 +0800" stop="20261221180000 +0800" channel="TVB1">
+    <title lang="zh">劇集 (重播)</title>
+  </programme>
+  <programme start="20261221180000 +0800" stop="20261221183000 +0800" channel="TVB1">
+    <title lang="zh">醫師話你知 (重播)</title>
+  </programme>
+  <programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="TVB1">
+    <title lang="zh">連接天地 (重播)</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221193000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221193000 +0800" stop="20261221200000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261221200000 +0800" stop="20261221204500 +0800" channel="TVB1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261221204500 +0800" stop="20261221210000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261221210000 +0800" stop="20261221213000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261221213000 +0800" stop="20261221220000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞</title>
+  </programme>
+  <programme start="20261221220000 +0800" stop="20261221230000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世</title>
+  </programme>
+  <programme start="20261221230000 +0800" stop="20261221233000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261221233000 +0800" stop="20261222000000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女</title>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222010000 +0800" channel="TVB1">
+    <title lang="zh">劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222020000 +0800" channel="TVB1">
+    <title lang="zh">劇集：老九門</title>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222023000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）</title>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222030000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞（重播）</title>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222033000 +0800" channel="TVB1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261222033000 +0800" stop="20261222040000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222043000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261222043000 +0800" stop="20261222053000 +0800" channel="TVB1">
+    <title lang="zh">鼠俠救世</title>
+  </programme>
+  <programme start="20261222053000 +0800" stop="20261222061500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261222061500 +0800" stop="20261222064500 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261222064500 +0800" stop="20261222070000 +0800" channel="TVB1">
+    <title lang="zh">資訊／深度報導</title>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222073000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222080000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222083000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261222083000 +0800" stop="20261222090000 +0800" channel="TVB1">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261222090000 +0800" stop="20261222100000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261222100000 +0800" stop="20261222110000 +0800" channel="TVB1">
+    <title lang="zh">劇集：老九門</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222113000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261222113000 +0800" stop="20261222120000 +0800" channel="TVB1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222123000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222130000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222140000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務（重播）</title>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TVB1">
+    <title lang="zh">劇集 (重播)</title>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222153000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261222153000 +0800" stop="20261222160000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222163000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261222163000 +0800" stop="20261222170000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222174500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261222174500 +0800" stop="20261222180000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222190000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世（重播）</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222193000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261222193000 +0800" stop="20261222200000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222204500 +0800" channel="TVB1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261222204500 +0800" stop="20261222210000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222213000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261222213000 +0800" stop="20261222220000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222230000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世</title>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261222233000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223000000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女</title>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223010000 +0800" channel="TVB1">
+    <title lang="zh">劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223020000 +0800" channel="TVB1">
+    <title lang="zh">劇集：老九門</title>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）</title>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞（重播）</title>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223033000 +0800" channel="TVB1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261223033000 +0800" stop="20261223040000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223043000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261223043000 +0800" stop="20261223053000 +0800" channel="TVB1">
+    <title lang="zh">鼠俠救世</title>
+  </programme>
+  <programme start="20261223053000 +0800" stop="20261223061500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261223061500 +0800" stop="20261223064500 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261223064500 +0800" stop="20261223070000 +0800" channel="TVB1">
+    <title lang="zh">資訊／深度報導</title>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223073000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261223073000 +0800" stop="20261223080000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223083000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261223083000 +0800" stop="20261223090000 +0800" channel="TVB1">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261223090000 +0800" stop="20261223100000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261223100000 +0800" stop="20261223110000 +0800" channel="TVB1">
+    <title lang="zh">劇集：老九門</title>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223113000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261223113000 +0800" stop="20261223120000 +0800" channel="TVB1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223123000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261223123000 +0800" stop="20261223130000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223140000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務（重播）</title>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TVB1">
+    <title lang="zh">劇集 (重播)</title>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223153000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261223153000 +0800" stop="20261223160000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223163000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261223163000 +0800" stop="20261223170000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223174500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261223174500 +0800" stop="20261223180000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世（重播）</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223193000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261223193000 +0800" stop="20261223200000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223204500 +0800" channel="TVB1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261223204500 +0800" stop="20261223210000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223213000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261223213000 +0800" stop="20261223220000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞</title>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世</title>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261223233000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261223233000 +0800" stop="20261224000000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女</title>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="TVB1">
+    <title lang="zh">劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224020000 +0800" channel="TVB1">
+    <title lang="zh">劇集：蟬鳴之顫</title>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）</title>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞（重播）</title>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="TVB1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261224043000 +0800" stop="20261224053000 +0800" channel="TVB1">
+    <title lang="zh">鼠俠救世</title>
+  </programme>
+  <programme start="20261224053000 +0800" stop="20261224061500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261224061500 +0800" stop="20261224064500 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261224064500 +0800" stop="20261224070000 +0800" channel="TVB1">
+    <title lang="zh">資訊／深度報導</title>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224073000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261224073000 +0800" stop="20261224080000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224083000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261224083000 +0800" stop="20261224090000 +0800" channel="TVB1">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224100000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224110000 +0800" channel="TVB1">
+    <title lang="zh">劇集：蟬鳴之顫</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224113000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="TVB1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224123000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務（重播）</title>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TVB1">
+    <title lang="zh">蟬鳴之顫</title>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224153000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261224153000 +0800" stop="20261224160000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224174500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261224174500 +0800" stop="20261224180000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世（重播）</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224193000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261224193000 +0800" stop="20261224200000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224204500 +0800" channel="TVB1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261224204500 +0800" stop="20261224210000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224213000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261224213000 +0800" stop="20261224220000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世</title>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女</title>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TVB1">
+    <title lang="zh">劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="TVB1">
+    <title lang="zh">劇集：蟬鳴之顫</title>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）</title>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞（重播）</title>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="TVB1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225043000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261225043000 +0800" stop="20261225053000 +0800" channel="TVB1">
+    <title lang="zh">鼠俠救世</title>
+  </programme>
+  <programme start="20261225053000 +0800" stop="20261225061500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261225061500 +0800" stop="20261225064500 +0800" channel="TVB1">
+    <title lang="zh">2026中國回顧（重播）</title>
+  </programme>
+  <programme start="20261225064500 +0800" stop="20261225070000 +0800" channel="TVB1">
+    <title lang="zh">資訊／深度報導</title>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225073000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225080000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225083000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261225083000 +0800" stop="20261225090000 +0800" channel="TVB1">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225100000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務</title>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225110000 +0800" channel="TVB1">
+    <title lang="zh">劇集：蟬鳴之顫</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225113000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261225113000 +0800" stop="20261225120000 +0800" channel="TVB1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225130000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女（重播）</title>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225140000 +0800" channel="TVB1">
+    <title lang="zh">黃金劇集：不可能的任務（重播）</title>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225150000 +0800" channel="TVB1">
+    <title lang="zh">蟬鳴之顫</title>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225153000 +0800" channel="TVB1">
+    <title lang="zh">輸了戰役，贏了戰爭（第二季）（重播）</title>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225160000 +0800" channel="TVB1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225163000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225170000 +0800" channel="TVB1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225174500 +0800" channel="TVB1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261225174500 +0800" stop="20261225180000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225190000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世（重播）</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="TVB1">
+    <title lang="zh">香港世界午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225204500 +0800" channel="TVB1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261225204500 +0800" stop="20261225210000 +0800" channel="TVB1">
+    <title lang="zh">時事與資訊（重播）</title>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225213000 +0800" channel="TVB1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225220000 +0800" channel="TVB1">
+    <title lang="zh">香港、國際及財經新聞</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225230000 +0800" channel="TVB1">
+    <title lang="zh">經典劇集：鼠俠救世</title>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="TVB1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="TVB1">
+    <title lang="zh">有其母必有其女</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221003000 +0800" channel="TVBe">
+    <title lang="zh">重點記錄</title>
+  </programme>
+  <programme start="20261221003000 +0800" stop="20261221010000 +0800" channel="TVBe">
+    <title lang="zh">馬來西亞的偷情滋味</title>
+  </programme>
+  <programme start="20261221010000 +0800" stop="20261221013000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261221013000 +0800" stop="20261221020000 +0800" channel="TVBe">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261221020000 +0800" stop="20261221023000 +0800" channel="TVBe">
+    <title lang="zh">煮食天下 - 香港．深圳．珠海</title>
+  </programme>
+  <programme start="20261221023000 +0800" stop="20261221030000 +0800" channel="TVBe">
+    <title lang="zh">鈴鈴鈴</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221033000 +0800" channel="TVBe">
+    <title lang="zh">煮食天下 (重播)</title>
+  </programme>
+  <programme start="20261221033000 +0800" stop="20261221040000 +0800" channel="TVBe">
+    <title lang="zh">煮食天下 (重播)</title>
+  </programme>
+  <programme start="20261221040000 +0800" stop="20261221050000 +0800" channel="TVBe">
+    <title lang="zh">煮食天下 (重播)</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221053000 +0800" channel="TVBe">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261221053000 +0800" stop="20261221060000 +0800" channel="TVBe">
+    <title lang="zh">中國觀察 2026</title>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221063000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄</title>
+  </programme>
+  <programme start="20261221063000 +0800" stop="20261221070000 +0800" channel="TVBe">
+    <title lang="zh">女神有約 - 狂歡篇</title>
+  </programme>
+  <programme start="20261221070000 +0800" stop="20261221073000 +0800" channel="TVBe">
+    <title lang="zh">Hands Up (重播)</title>
+  </programme>
+  <programme start="20261221073000 +0800" stop="20261221080000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案</title>
+  </programme>
+  <programme start="20261221080000 +0800" stop="20261221100000 +0800" channel="TVBe">
+    <title lang="zh">TVB劇集：律政強人</title>
+  </programme>
+  <programme start="20261221100000 +0800" stop="20261221103000 +0800" channel="TVBe">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261221103000 +0800" stop="20261221110000 +0800" channel="TVBe">
+    <title lang="zh">馬來西亞偷師尋味 (重播)</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221113000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄 (重播)</title>
+  </programme>
+  <programme start="20261221113000 +0800" stop="20261221120000 +0800" channel="TVBe">
+    <title lang="zh">愛情來得正當時 (重播)</title>
+  </programme>
+  <programme start="20261221120000 +0800" stop="20261221123000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261221123000 +0800" stop="20261221130000 +0800" channel="TVBe">
+    <title lang="zh">大灣區美味大作戰 (重播)</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221133000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221133000 +0800" stop="20261221140000 +0800" channel="TVBe">
+    <title lang="zh">馬來西亞偷師尋味 (重播)</title>
+  </programme>
+  <programme start="20261221140000 +0800" stop="20261221160000 +0800" channel="TVBe">
+    <title lang="zh">TVB劇集 (重播)：律政強人</title>
+  </programme>
+  <programme start="20261221160000 +0800" stop="20261221170000 +0800" channel="TVBe">
+    <title lang="zh">交易現場</title>
+  </programme>
+  <programme start="20261221170000 +0800" stop="20261221173000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄 (重播)</title>
+  </programme>
+  <programme start="20261221173000 +0800" stop="20261221180000 +0800" channel="TVBe">
+    <title lang="zh">女神有約 - 狂歡篇 (重播)</title>
+  </programme>
+  <programme start="20261221180000 +0800" stop="20261221183000 +0800" channel="TVBe">
+    <title lang="zh">基督徒的選擇（重播）</title>
+  </programme>
+  <programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="TVBe">
+    <title lang="zh">美味速遞週刊 (重播)</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221200000 +0800" channel="TVBe">
+    <title lang="zh">煮食天下 (重播)</title>
+  </programme>
+  <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="TVBe">
+    <title lang="zh">交易現場 (重播)</title>
+  </programme>
+  <programme start="20261221210000 +0800" stop="20261221213000 +0800" channel="TVBe">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261221213000 +0800" stop="20261221220000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261221220000 +0800" stop="20261221223000 +0800" channel="TVBe">
+    <title lang="zh">情景劇：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261221223000 +0800" stop="20261221233000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞</title>
+  </programme>
+  <programme start="20261221233000 +0800" stop="20261222000000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222003000 +0800" channel="TVBe">
+    <title lang="zh">交易現場</title>
+  </programme>
+  <programme start="20261222003000 +0800" stop="20261222010000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222013000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261222013000 +0800" stop="20261222020000 +0800" channel="TVBe">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222023000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活：長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222030000 +0800" channel="TVBe">
+    <title lang="zh">週末精選 (重播)</title>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222040000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄 + 女神有約 - 狂歡篇</title>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222043000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261222043000 +0800" stop="20261222050000 +0800" channel="TVBe">
+    <title lang="zh">情景劇 (重播)：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222060000 +0800" channel="TVBe">
+    <title lang="zh">滾燙美味 + 愛情來得正當時</title>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222063000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261222063000 +0800" stop="20261222070000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222073000 +0800" channel="TVBe">
+    <title lang="zh">Hands Up (重播)</title>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222080000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222090000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場：美味風雲</title>
+  </programme>
+  <programme start="20261222090000 +0800" stop="20261222093000 +0800" channel="TVBe">
+    <title lang="zh">長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261222093000 +0800" stop="20261222100000 +0800" channel="TVBe">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261222100000 +0800" stop="20261222103000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261222103000 +0800" stop="20261222110000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222120000 +0800" channel="TVBe">
+    <title lang="zh">劇集：守護神之保險調查</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222123000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222130000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222140000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場 (重播)：美味風雲</title>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TVBe">
+    <title lang="zh">滾燙美味 + 愛情來得正當時</title>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222153000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261222153000 +0800" stop="20261222160000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活 (重播) (重播下午5時至5時30分節目)</title>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222170000 +0800" channel="TVBe">
+    <title lang="zh">交易現場 (週二至週五)</title>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222173000 +0800" channel="TVBe">
+    <title lang="zh">週末精選 (重播)</title>
+  </programme>
+  <programme start="20261222173000 +0800" stop="20261222180000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222183000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222190000 +0800" channel="TVBe">
+    <title lang="zh">獨家猛料（重播）</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222200000 +0800" channel="TVBe">
+    <title lang="zh">劇集（重播）：祖國衛士</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="TVBe">
+    <title lang="zh">走進股市（重播）（週二至週五）</title>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222213000 +0800" channel="TVBe">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261222213000 +0800" stop="20261222220000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222223000 +0800" channel="TVBe">
+    <title lang="zh">情景劇：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261222223000 +0800" stop="20261222233000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞</title>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223000000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223003000 +0800" channel="TVBe">
+    <title lang="zh">交易現場</title>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223010000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223013000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223020000 +0800" channel="TVBe">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活：長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="TVBe">
+    <title lang="zh">週末精選 (重播)</title>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223040000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄 + 女神有約 - 狂歡篇</title>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223043000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261223043000 +0800" stop="20261223050000 +0800" channel="TVBe">
+    <title lang="zh">情景劇 (重播)：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223060000 +0800" channel="TVBe">
+    <title lang="zh">滾燙美味 + 愛情來得正當時</title>
+  </programme>
+  <programme start="20261223060000 +0800" stop="20261223063000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261223063000 +0800" stop="20261223070000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223073000 +0800" channel="TVBe">
+    <title lang="zh">Hands Up (重播)</title>
+  </programme>
+  <programme start="20261223073000 +0800" stop="20261223080000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案</title>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223090000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場：美味風雲</title>
+  </programme>
+  <programme start="20261223090000 +0800" stop="20261223093000 +0800" channel="TVBe">
+    <title lang="zh">長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261223093000 +0800" stop="20261223100000 +0800" channel="TVBe">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261223100000 +0800" stop="20261223103000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261223103000 +0800" stop="20261223110000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223120000 +0800" channel="TVBe">
+    <title lang="zh">劇集：守護神之保險調查</title>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223123000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261223123000 +0800" stop="20261223130000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223140000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場 (重播)：美味風雲</title>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TVBe">
+    <title lang="zh">滾燙美味 + 愛情來得正當時</title>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223153000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261223153000 +0800" stop="20261223160000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活 (重播) (重播下午5時至5時30分節目)</title>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TVBe">
+    <title lang="zh">交易現場 (週二至週五)</title>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223173000 +0800" channel="TVBe">
+    <title lang="zh">週末精選 (重播)</title>
+  </programme>
+  <programme start="20261223173000 +0800" stop="20261223180000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223183000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261223183000 +0800" stop="20261223190000 +0800" channel="TVBe">
+    <title lang="zh">獨家猛料（重播）</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TVBe">
+    <title lang="zh">劇集（重播）：祖國衛士</title>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TVBe">
+    <title lang="zh">走進股市（重播）（週二至週五）</title>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223213000 +0800" channel="TVBe">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261223213000 +0800" stop="20261223220000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223223000 +0800" channel="TVBe">
+    <title lang="zh">情景劇：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261223223000 +0800" stop="20261223233000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞</title>
+  </programme>
+  <programme start="20261223233000 +0800" stop="20261224000000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224003000 +0800" channel="TVBe">
+    <title lang="zh">交易現場</title>
+  </programme>
+  <programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224013000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261224013000 +0800" stop="20261224020000 +0800" channel="TVBe">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活：長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TVBe">
+    <title lang="zh">週末精選 (重播)</title>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224040000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄 + 女神有約 - 狂歡篇</title>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="TVBe">
+    <title lang="zh">情景劇 (重播)：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="TVBe">
+    <title lang="zh">美食快車 + 她的鐵路之旅</title>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224063000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261224063000 +0800" stop="20261224070000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224073000 +0800" channel="TVBe">
+    <title lang="zh">Hands Up (重播)</title>
+  </programme>
+  <programme start="20261224073000 +0800" stop="20261224080000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224090000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場：美味風雲</title>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224093000 +0800" channel="TVBe">
+    <title lang="zh">長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261224093000 +0800" stop="20261224100000 +0800" channel="TVBe">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224103000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261224103000 +0800" stop="20261224110000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224120000 +0800" channel="TVBe">
+    <title lang="zh">劇集：怪異檢察官</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224123000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場 (重播)：美味風雲</title>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TVBe">
+    <title lang="zh">美食快車 + 她的鐵路之旅</title>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224153000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261224153000 +0800" stop="20261224160000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活 (重播) (重播下午5時至5時30分節目)</title>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TVBe">
+    <title lang="zh">交易現場 (週二至週五)</title>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224173000 +0800" channel="TVBe">
+    <title lang="zh">週末精選 (重播)</title>
+  </programme>
+  <programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224183000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="TVBe">
+    <title lang="zh">獨家猛料（重播）</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TVBe">
+    <title lang="zh">劇集（重播）：怪異檢察官</title>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TVBe">
+    <title lang="zh">走進股市（重播）（週二至週五）</title>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224213000 +0800" channel="TVBe">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261224213000 +0800" stop="20261224220000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="TVBe">
+    <title lang="zh">情景劇：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261224223000 +0800" stop="20261224233000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞</title>
+  </programme>
+  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="TVBe">
+    <title lang="zh">交易現場</title>
+  </programme>
+  <programme start="20261225003000 +0800" stop="20261225010000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225013000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225020000 +0800" channel="TVBe">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活：長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TVBe">
+    <title lang="zh">中國評論 2026（週日重播）</title>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="TVBe">
+    <title lang="zh">異國美食尋味錄 + 女神有約 - 狂歡篇</title>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225043000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261225043000 +0800" stop="20261225050000 +0800" channel="TVBe">
+    <title lang="zh">情景劇 (重播)：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="TVBe">
+    <title lang="zh">美食快車 + 她的鐵路之旅</title>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225063000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261225063000 +0800" stop="20261225070000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225073000 +0800" channel="TVBe">
+    <title lang="zh">Hands Up (重播)</title>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225080000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場：美味風雲</title>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225093000 +0800" channel="TVBe">
+    <title lang="zh">長週末遊記 (第二輯)</title>
+  </programme>
+  <programme start="20261225093000 +0800" stop="20261225100000 +0800" channel="TVBe">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225103000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261225103000 +0800" stop="20261225110000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225120000 +0800" channel="TVBe">
+    <title lang="zh">劇集：怪異檢察官</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225130000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225140000 +0800" channel="TVBe">
+    <title lang="zh">黃金劇場 (重播)：美味風雲</title>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225150000 +0800" channel="TVBe">
+    <title lang="zh">美食快車 + 她的鐵路之旅</title>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225153000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225160000 +0800" channel="TVBe">
+    <title lang="zh">悠閒生活 (重播) (重播下午5時至5時30分節目)</title>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225170000 +0800" channel="TVBe">
+    <title lang="zh">交易現場 (週二至週五)</title>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="TVBe">
+    <title lang="zh">中國評論 2026（週日重播）</title>
+  </programme>
+  <programme start="20261225173000 +0800" stop="20261225180000 +0800" channel="TVBe">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225183000 +0800" channel="TVBe">
+    <title lang="zh">娛樂新聞報導 (重播)</title>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TVBe">
+    <title lang="zh">獨家猛料（重播）</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="TVBe">
+    <title lang="zh">劇集（重播）：怪異檢察官</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="TVBe">
+    <title lang="zh">走進股市（重播）（週二至週五）</title>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225213000 +0800" channel="TVBe">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225220000 +0800" channel="TVBe">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225223000 +0800" channel="TVBe">
+    <title lang="zh">情景劇：愛·回家之開心速遞</title>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225233000 +0800" channel="TVBe">
+    <title lang="zh">香港環球新聞</title>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="TVBe">
+    <title lang="zh">今日地產（重播）</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221010000 +0800" channel="TVBDrama">
+    <title lang="zh">週末劇集：（重播）</title>
+  </programme>
+  <programme start="20261221010000 +0800" stop="20261221020000 +0800" channel="TVBDrama">
+    <title lang="zh">週末古裝劇（重播）：神鵰俠侶95</title>
+  </programme>
+  <programme start="20261221020000 +0800" stop="20261221030000 +0800" channel="TVBDrama">
+    <title lang="zh">週末處境劇（重播）：同事三分親</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221040000 +0800" channel="TVBDrama">
+    <title lang="zh">天使在身邊</title>
+  </programme>
+  <programme start="20261221040000 +0800" stop="20261221050000 +0800" channel="TVBDrama">
+    <title lang="zh">週末古裝劇：神鵰俠侶95</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221060000 +0800" channel="TVBDrama">
+    <title lang="zh">週末經典劇集：完美男人</title>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221070000 +0800" channel="TVBDrama">
+    <title lang="zh">週末劇集：情越雙白線</title>
+  </programme>
+  <programme start="20261221070000 +0800" stop="20261221080000 +0800" channel="TVBDrama">
+    <title lang="zh">天使的誕生 (重播)</title>
+  </programme>
+  <programme start="20261221080000 +0800" stop="20261221090000 +0800" channel="TVBDrama">
+    <title lang="zh">週末處境喜劇：暢銷的秘密</title>
+  </programme>
+  <programme start="20261221090000 +0800" stop="20261221100000 +0800" channel="TVBDrama">
+    <title lang="zh">週末古裝劇（重播）：神鵰俠侶95</title>
+  </programme>
+  <programme start="20261221100000 +0800" stop="20261221110000 +0800" channel="TVBDrama">
+    <title lang="zh">週末經典劇集 (重播)：完美男人</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221120000 +0800" channel="TVBDrama">
+    <title lang="zh">週末劇集 (重播)：瓶中情</title>
+  </programme>
+  <programme start="20261221120000 +0800" stop="20261221130000 +0800" channel="TVBDrama">
+    <title lang="zh">天使的誕生 (重播)</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221140000 +0800" channel="TVBDrama">
+    <title lang="zh">週末處境劇（重播）：同事三分親</title>
+  </programme>
+  <programme start="20261221140000 +0800" stop="20261221150000 +0800" channel="TVBDrama">
+    <title lang="zh">週末古裝劇（重播）：神鵰俠侶95</title>
+  </programme>
+  <programme start="20261221150000 +0800" stop="20261221160000 +0800" channel="TVBDrama">
+    <title lang="zh">週末經典劇集 (重播)：完美男人</title>
+  </programme>
+  <programme start="20261221160000 +0800" stop="20261221170000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：尋找光明</title>
+  </programme>
+  <programme start="20261221170000 +0800" stop="20261221180000 +0800" channel="TVBDrama">
+    <title lang="zh">尋找光明</title>
+  </programme>
+  <programme start="20261221180000 +0800" stop="20261221190000 +0800" channel="TVBDrama">
+    <title lang="zh">尋找光明</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221200000 +0800" channel="TVBDrama">
+    <title lang="zh">尋找光明</title>
+  </programme>
+  <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="TVBDrama">
+    <title lang="zh">金獅傳說</title>
+  </programme>
+  <programme start="20261221210000 +0800" stop="20261221220000 +0800" channel="TVBDrama">
+    <title lang="zh">週末處境劇（重播）：同事三分親</title>
+  </programme>
+  <programme start="20261221220000 +0800" stop="20261221230000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261221230000 +0800" stop="20261222000000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222020000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222040000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222050000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集：香港愛情故事</title>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222060000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集：金獅傳說</title>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222080000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集：風雲</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222100000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神</title>
+  </programme>
+  <programme start="20261222100000 +0800" stop="20261222110000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222120000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222140000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222160000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神 (重播)</title>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222170000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222180000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222200000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222220000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222230000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223020000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223040000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集：香港愛情故事</title>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223060000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集：金獅傳說</title>
+  </programme>
+  <programme start="20261223060000 +0800" stop="20261223080000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集：風雲</title>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223100000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神</title>
+  </programme>
+  <programme start="20261223100000 +0800" stop="20261223110000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223120000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223140000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223160000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神 (重播)</title>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223200000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223220000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224020000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224040000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224050000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集：香港愛情故事</title>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集：金獅傳說</title>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224080000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集：風雲</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224100000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神</title>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224110000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224120000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224140000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224160000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神 (重播)</title>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224200000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224220000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225020000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225040000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集：香港愛情故事</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集：金獅傳說</title>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225080000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集：風雲</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225100000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神</title>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225110000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225120000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225140000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225160000 +0800" channel="TVBDrama">
+    <title lang="zh">少年車神 (重播)</title>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225170000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225180000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225200000 +0800" channel="TVBDrama">
+    <title lang="zh">星河劇集 (重播)：風雲</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225220000 +0800" channel="TVBDrama">
+    <title lang="zh">經典電影</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225230000 +0800" channel="TVBDrama">
+    <title lang="zh">無綫劇集 (重播)：香港愛情故事</title>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TVBDrama">
+    <title lang="zh">亞洲動作劇集 (重播)：金獅傳說</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221023000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261221023000 +0800" stop="20261221030000 +0800" channel="TVBNews">
+    <title lang="zh">星期日檔案</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221043000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261221043000 +0800" stop="20261221050000 +0800" channel="TVBNews">
+    <title lang="zh">講清講楚</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221060000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221090000 +0800" channel="TVBNews">
+    <title lang="zh">香港早晨</title>
+  </programme>
+  <programme start="20261221090000 +0800" stop="20261221120000 +0800" channel="TVBNews">
+    <title lang="zh">香港早晨</title>
+  </programme>
+  <programme start="20261221120000 +0800" stop="20261221130000 +0800" channel="TVBNews">
+    <title lang="zh">午間新聞 Noon News</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221160000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261221160000 +0800" stop="20261221183000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="TVBNews">
+    <title lang="zh">手語新聞報道</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221200000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="TVBNews">
+    <title lang="zh">無綫8點一小時新聞 One Hour News at 8</title>
+  </programme>
+  <programme start="20261221210000 +0800" stop="20261221230000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261221230000 +0800" stop="20261222000000 +0800" channel="TVBNews">
+    <title lang="zh">晚間新聞 Late News</title>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222023000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222030000 +0800" channel="TVBNews">
+    <title lang="zh">今日有樓睇</title>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222043000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261222043000 +0800" stop="20261222050000 +0800" channel="TVBNews">
+    <title lang="zh">今日有樓睇</title>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222120000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222130000 +0800" channel="TVBNews">
+    <title lang="zh">午間新聞 Noon News</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222160000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222183000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222190000 +0800" channel="TVBNews">
+    <title lang="zh">手語新聞報道</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222200000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="TVBNews">
+    <title lang="zh">無綫8點一小時新聞 One Hour News at 8</title>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222230000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="TVBNews">
+    <title lang="zh">晚間新聞 Late News</title>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223023000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="TVBNews">
+    <title lang="zh">最強生命線</title>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223043000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261223043000 +0800" stop="20261223050000 +0800" channel="TVBNews">
+    <title lang="zh">最強生命線</title>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223120000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223130000 +0800" channel="TVBNews">
+    <title lang="zh">午間新聞 Noon News</title>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223160000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223183000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261223183000 +0800" stop="20261223190000 +0800" channel="TVBNews">
+    <title lang="zh">手語新聞報道</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TVBNews">
+    <title lang="zh">無綫8點一小時新聞 One Hour News at 8</title>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223230000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TVBNews">
+    <title lang="zh">晚間新聞 Late News</title>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224023000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TVBNews">
+    <title lang="zh">今日有樓睇</title>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224043000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="TVBNews">
+    <title lang="zh">今日有樓睇</title>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224120000 +0800" channel="TVBNews">
+    <title lang="zh">香港早晨</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224130000 +0800" channel="TVBNews">
+    <title lang="zh">午間新聞 Noon News</title>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224160000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224183000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="TVBNews">
+    <title lang="zh">手語新聞報道</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TVBNews">
+    <title lang="zh">無綫8點一小時新聞 One Hour News at 8</title>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224230000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TVBNews">
+    <title lang="zh">晚間新聞 Late News</title>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225023000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TVBNews">
+    <title lang="zh">新聞淘寶</title>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225043000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261225043000 +0800" stop="20261225050000 +0800" channel="TVBNews">
+    <title lang="zh">新聞淘寶</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="TVBNews">
+    <title lang="zh">深宵新聞報道 Overnight News</title>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225090000 +0800" channel="TVBNews">
+    <title lang="zh">香港早晨</title>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225120000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225130000 +0800" channel="TVBNews">
+    <title lang="zh">午間新聞 Noon News</title>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225160000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225183000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TVBNews">
+    <title lang="zh">手語新聞報道</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="TVBNews">
+    <title lang="zh">無綫8點一小時新聞 One Hour News at 8</title>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225230000 +0800" channel="TVBNews">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TVBNews">
+    <title lang="zh">晚間新聞 Late News</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221003000 +0800" channel="TVBJ1">
+    <title lang="zh">旋轉木馬</title>
+  </programme>
+  <programme start="20261221003000 +0800" stop="20261221010000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261221010000 +0800" stop="20261221013000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261221013000 +0800" stop="20261221020000 +0800" channel="TVBJ1">
+    <title lang="zh">媽媽最懂，醫生知真相</title>
+  </programme>
+  <programme start="20261221020000 +0800" stop="20261221023000 +0800" channel="TVBJ1">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261221023000 +0800" stop="20261221030000 +0800" channel="TVBJ1">
+    <title lang="zh">重點記錄</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221040000 +0800" channel="TVBJ1">
+    <title lang="zh">美女與老闆</title>
+  </programme>
+  <programme start="20261221040000 +0800" stop="20261221043000 +0800" channel="TVBJ1">
+    <title lang="zh">恩雨之聲（重播）</title>
+  </programme>
+  <programme start="20261221043000 +0800" stop="20261221050000 +0800" channel="TVBJ1">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221060000 +0800" channel="TVBJ1">
+    <title lang="zh">你並不孤單</title>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221063000 +0800" channel="TVBJ1">
+    <title lang="zh">美食快遞 (重播)</title>
+  </programme>
+  <programme start="20261221063000 +0800" stop="20261221070000 +0800" channel="TVBJ1">
+    <title lang="zh">媽媽最懂，醫生知真相（重播）</title>
+  </programme>
+  <programme start="20261221070000 +0800" stop="20261221073000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261221073000 +0800" stop="20261221080000 +0800" channel="TVBJ1">
+    <title lang="zh">中國觀察 2026</title>
+  </programme>
+  <programme start="20261221080000 +0800" stop="20261221083000 +0800" channel="TVBJ1">
+    <title lang="zh">香港環球新聞檔案</title>
+  </programme>
+  <programme start="20261221083000 +0800" stop="20261221090000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221090000 +0800" stop="20261221093000 +0800" channel="TVBJ1">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261221093000 +0800" stop="20261221103000 +0800" channel="TVBJ1">
+    <title lang="zh">與女神約會 (第二季)</title>
+  </programme>
+  <programme start="20261221103000 +0800" stop="20261221110000 +0800" channel="TVBJ1">
+    <title lang="zh">媽媽最懂，醫生知真相（重播）</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221113000 +0800" channel="TVBJ1">
+    <title lang="zh">缺席的要角</title>
+  </programme>
+  <programme start="20261221113000 +0800" stop="20261221123000 +0800" channel="TVBJ1">
+    <title lang="zh">你並不孤單（重播）</title>
+  </programme>
+  <programme start="20261221123000 +0800" stop="20261221130000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞 (重播)</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221133000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞綜述（重播）</title>
+  </programme>
+  <programme start="20261221133000 +0800" stop="20261221140000 +0800" channel="TVBJ1">
+    <title lang="zh">財經雜誌 (重播)</title>
+  </programme>
+  <programme start="20261221140000 +0800" stop="20261221143000 +0800" channel="TVBJ1">
+    <title lang="zh">旋轉木馬（重播）</title>
+  </programme>
+  <programme start="20261221143000 +0800" stop="20261221150000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261221150000 +0800" stop="20261221153000 +0800" channel="TVBJ1">
+    <title lang="zh">媽媽最懂，醫生知真相（重播）</title>
+  </programme>
+  <programme start="20261221153000 +0800" stop="20261221160000 +0800" channel="TVBJ1">
+    <title lang="zh">中國評論 2026（週日重播）</title>
+  </programme>
+  <programme start="20261221160000 +0800" stop="20261221162500 +0800" channel="TVBJ1">
+    <title lang="zh">常識非尋常（重播）</title>
+  </programme>
+  <programme start="20261221162500 +0800" stop="20261221165000 +0800" channel="TVBJ1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261221165000 +0800" stop="20261221171500 +0800" channel="TVBJ1">
+    <title lang="zh">煮食天下 (重播)</title>
+  </programme>
+  <programme start="20261221171500 +0800" stop="20261221174000 +0800" channel="TVBJ1">
+    <title lang="zh">美食快遞 (重播)</title>
+  </programme>
+  <programme start="20261221174000 +0800" stop="20261221180500 +0800" channel="TVBJ1">
+    <title lang="zh">官方記錄（重播）</title>
+  </programme>
+  <programme start="20261221180500 +0800" stop="20261221183000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界午間新聞（重播）</title>
+  </programme>
+  <programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="TVBJ1">
+    <title lang="zh">旋轉木馬（重播）</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221193000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261221193000 +0800" stop="20261221220000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261221220000 +0800" stop="20261221223000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261221223000 +0800" stop="20261221230000 +0800" channel="TVBJ1">
+    <title lang="zh">情景喜劇（重播）：有營煮婦 (12/2, 16, 23 &amp; 29)</title>
+  </programme>
+  <programme start="20261221230000 +0800" stop="20261221233000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261221233000 +0800" stop="20261222003000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：（重播前一日）復仇太太</title>
+  </programme>
+  <programme start="20261222003000 +0800" stop="20261222010000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222013000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261222013000 +0800" stop="20261222023000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：尚食</title>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222031500 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261222031500 +0800" stop="20261222034500 +0800" channel="TVBJ1">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261222034500 +0800" stop="20261222041500 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261222041500 +0800" stop="20261222051500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261222051500 +0800" stop="20261222054500 +0800" channel="TVBJ1">
+    <title lang="zh">財經雜誌（週日重播）</title>
+  </programme>
+  <programme start="20261222054500 +0800" stop="20261222061500 +0800" channel="TVBJ1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261222061500 +0800" stop="20261222064500 +0800" channel="TVBJ1">
+    <title lang="zh">大盛宴對決</title>
+  </programme>
+  <programme start="20261222064500 +0800" stop="20261222070500 +0800" channel="TVBJ1">
+    <title lang="zh">資訊／特別報導 + 國際新聞檔案</title>
+  </programme>
+  <programme start="20261222070500 +0800" stop="20261222080000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：開心速遞</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222083000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261222083000 +0800" stop="20261222093000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：巾幗梟雄</title>
+  </programme>
+  <programme start="20261222093000 +0800" stop="20261222100000 +0800" channel="TVBJ1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261222100000 +0800" stop="20261222103000 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇：愛‧回家之開心速遞</title>
+  </programme>
+  <programme start="20261222103000 +0800" stop="20261222110000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222120000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222123000 +0800" channel="TVBJ1">
+    <title lang="zh">獎門人對對碰 (重播)</title>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222130000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222132500 +0800" channel="TVBJ1">
+    <title lang="zh">港聞報導 (重播)</title>
+  </programme>
+  <programme start="20261222132500 +0800" stop="20261222135000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261222135000 +0800" stop="20261222144000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：御賜良醫</title>
+  </programme>
+  <programme start="20261222144000 +0800" stop="20261222152000 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261222152000 +0800" stop="20261222153500 +0800" channel="TVBJ1">
+    <title lang="zh">+ 國際新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261222153500 +0800" stop="20261222162500 +0800" channel="TVBJ1">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261222162500 +0800" stop="20261222165000 +0800" channel="TVBJ1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261222165000 +0800" stop="20261222171500 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇 (重播)</title>
+  </programme>
+  <programme start="20261222171500 +0800" stop="20261222180500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：開心速遞</title>
+  </programme>
+  <programme start="20261222180500 +0800" stop="20261222183000 +0800" channel="TVBJ1">
+    <title lang="zh">港聞午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222190000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222193000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261222193000 +0800" stop="20261222220000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222223000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261222223000 +0800" stop="20261222230000 +0800" channel="TVBJ1">
+    <title lang="zh">情景喜劇（重播）：有營煮婦 (12/2, 16, 23 &amp; 29)</title>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261222233000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223003000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：（重播前一日）復仇太太</title>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223010000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223013000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223023000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：尚食</title>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223031500 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261223031500 +0800" stop="20261223034500 +0800" channel="TVBJ1">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261223034500 +0800" stop="20261223041500 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261223041500 +0800" stop="20261223051500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261223051500 +0800" stop="20261223054500 +0800" channel="TVBJ1">
+    <title lang="zh">財經雜誌（週日重播）</title>
+  </programme>
+  <programme start="20261223054500 +0800" stop="20261223061500 +0800" channel="TVBJ1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261223061500 +0800" stop="20261223064500 +0800" channel="TVBJ1">
+    <title lang="zh">大盛宴對決</title>
+  </programme>
+  <programme start="20261223064500 +0800" stop="20261223070500 +0800" channel="TVBJ1">
+    <title lang="zh">資訊／特別報導 + 國際新聞檔案</title>
+  </programme>
+  <programme start="20261223070500 +0800" stop="20261223080000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：開心速遞</title>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223083000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261223083000 +0800" stop="20261223093000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：巾幗梟雄</title>
+  </programme>
+  <programme start="20261223093000 +0800" stop="20261223100000 +0800" channel="TVBJ1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261223100000 +0800" stop="20261223103000 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇：愛‧回家之開心速遞</title>
+  </programme>
+  <programme start="20261223103000 +0800" stop="20261223110000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223120000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223123000 +0800" channel="TVBJ1">
+    <title lang="zh">獎門人對對碰 (重播)</title>
+  </programme>
+  <programme start="20261223123000 +0800" stop="20261223130000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223132500 +0800" channel="TVBJ1">
+    <title lang="zh">港聞報導 (重播)</title>
+  </programme>
+  <programme start="20261223132500 +0800" stop="20261223135000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261223135000 +0800" stop="20261223144000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：御賜良醫</title>
+  </programme>
+  <programme start="20261223144000 +0800" stop="20261223152000 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261223152000 +0800" stop="20261223153500 +0800" channel="TVBJ1">
+    <title lang="zh">+ 國際新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261223153500 +0800" stop="20261223162500 +0800" channel="TVBJ1">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261223162500 +0800" stop="20261223165000 +0800" channel="TVBJ1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261223165000 +0800" stop="20261223171500 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇 (重播)</title>
+  </programme>
+  <programme start="20261223171500 +0800" stop="20261223180500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：開心速遞</title>
+  </programme>
+  <programme start="20261223180500 +0800" stop="20261223183000 +0800" channel="TVBJ1">
+    <title lang="zh">港聞午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261223183000 +0800" stop="20261223190000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223193000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261223193000 +0800" stop="20261223220000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223223000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261223223000 +0800" stop="20261223230000 +0800" channel="TVBJ1">
+    <title lang="zh">情景喜劇（重播）：有營煮婦 (12/2, 16, 23 &amp; 29)</title>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261223233000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261223233000 +0800" stop="20261224003000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：（重播前一日）復仇太太</title>
+  </programme>
+  <programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224013000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261224013000 +0800" stop="20261224023000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：尚食</title>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224031500 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261224031500 +0800" stop="20261224034500 +0800" channel="TVBJ1">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261224034500 +0800" stop="20261224041500 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261224041500 +0800" stop="20261224051500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261224051500 +0800" stop="20261224054500 +0800" channel="TVBJ1">
+    <title lang="zh">財經雜誌（週日重播）</title>
+  </programme>
+  <programme start="20261224054500 +0800" stop="20261224061500 +0800" channel="TVBJ1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261224061500 +0800" stop="20261224064500 +0800" channel="TVBJ1">
+    <title lang="zh">大盛宴對決</title>
+  </programme>
+  <programme start="20261224064500 +0800" stop="20261224070500 +0800" channel="TVBJ1">
+    <title lang="zh">資訊／特別報導 + 國際新聞檔案</title>
+  </programme>
+  <programme start="20261224070500 +0800" stop="20261224080000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：開心速遞</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224083000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261224083000 +0800" stop="20261224093000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：巾幗梟雄</title>
+  </programme>
+  <programme start="20261224093000 +0800" stop="20261224100000 +0800" channel="TVBJ1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224103000 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇：愛‧回家之開心速遞</title>
+  </programme>
+  <programme start="20261224103000 +0800" stop="20261224110000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224120000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224123000 +0800" channel="TVBJ1">
+    <title lang="zh">獎門人對對碰 (重播)</title>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224132500 +0800" channel="TVBJ1">
+    <title lang="zh">港聞報導 (重播)</title>
+  </programme>
+  <programme start="20261224132500 +0800" stop="20261224135000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261224135000 +0800" stop="20261224144000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：御賜良醫</title>
+  </programme>
+  <programme start="20261224144000 +0800" stop="20261224152000 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261224152000 +0800" stop="20261224153500 +0800" channel="TVBJ1">
+    <title lang="zh">+ 國際新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261224153500 +0800" stop="20261224162500 +0800" channel="TVBJ1">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261224162500 +0800" stop="20261224165000 +0800" channel="TVBJ1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261224165000 +0800" stop="20261224171500 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇 (重播)</title>
+  </programme>
+  <programme start="20261224171500 +0800" stop="20261224180500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：開心速遞</title>
+  </programme>
+  <programme start="20261224180500 +0800" stop="20261224183000 +0800" channel="TVBJ1">
+    <title lang="zh">港聞午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224193000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261224193000 +0800" stop="20261224220000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="TVBJ1">
+    <title lang="zh">情景喜劇（重播）：有營煮婦 (12/2, 16, 23 &amp; 29)</title>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261224233000 +0800" stop="20261225003000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：（重播前一日）復仇太太</title>
+  </programme>
+  <programme start="20261225003000 +0800" stop="20261225010000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225013000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225023000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：尚食</title>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225031500 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店</title>
+  </programme>
+  <programme start="20261225031500 +0800" stop="20261225034500 +0800" channel="TVBJ1">
+    <title lang="zh">舉手不打笑臉人</title>
+  </programme>
+  <programme start="20261225034500 +0800" stop="20261225041500 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂新聞</title>
+  </programme>
+  <programme start="20261225041500 +0800" stop="20261225051500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261225051500 +0800" stop="20261225054500 +0800" channel="TVBJ1">
+    <title lang="zh">中國評論 2026（週日重播）</title>
+  </programme>
+  <programme start="20261225054500 +0800" stop="20261225061500 +0800" channel="TVBJ1">
+    <title lang="zh">今日地產</title>
+  </programme>
+  <programme start="20261225061500 +0800" stop="20261225064500 +0800" channel="TVBJ1">
+    <title lang="zh">大盛宴對決</title>
+  </programme>
+  <programme start="20261225064500 +0800" stop="20261225070500 +0800" channel="TVBJ1">
+    <title lang="zh">資訊／特別報導 + 國際新聞檔案</title>
+  </programme>
+  <programme start="20261225070500 +0800" stop="20261225080000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：開心速遞</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225083000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條</title>
+  </programme>
+  <programme start="20261225083000 +0800" stop="20261225093000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：巾幗梟雄</title>
+  </programme>
+  <programme start="20261225093000 +0800" stop="20261225100000 +0800" channel="TVBJ1">
+    <title lang="zh">香港與世界新聞速遞</title>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225103000 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇：愛‧回家之開心速遞</title>
+  </programme>
+  <programme start="20261225103000 +0800" stop="20261225110000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225120000 +0800" channel="TVBJ1">
+    <title lang="zh">翡翠台劇集：盜墓筆記</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TVBJ1">
+    <title lang="zh">獎門人對對碰 (重播)</title>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225130000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225132500 +0800" channel="TVBJ1">
+    <title lang="zh">港聞報導 (重播)</title>
+  </programme>
+  <programme start="20261225132500 +0800" stop="20261225135000 +0800" channel="TVBJ1">
+    <title lang="zh">美加新聞（重播）</title>
+  </programme>
+  <programme start="20261225135000 +0800" stop="20261225144000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：御賜良醫</title>
+  </programme>
+  <programme start="20261225144000 +0800" stop="20261225152000 +0800" channel="TVBJ1">
+    <title lang="zh">大城小店（重播）</title>
+  </programme>
+  <programme start="20261225152000 +0800" stop="20261225153500 +0800" channel="TVBJ1">
+    <title lang="zh">+ 國際新聞檔案 (重播)</title>
+  </programme>
+  <programme start="20261225153500 +0800" stop="20261225162500 +0800" channel="TVBJ1">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261225162500 +0800" stop="20261225165000 +0800" channel="TVBJ1">
+    <title lang="zh">香港世界午間新聞</title>
+  </programme>
+  <programme start="20261225165000 +0800" stop="20261225171500 +0800" channel="TVBJ1">
+    <title lang="zh">處境喜劇 (重播)</title>
+  </programme>
+  <programme start="20261225171500 +0800" stop="20261225180500 +0800" channel="TVBJ1">
+    <title lang="zh">劇集 (重播)：開心速遞</title>
+  </programme>
+  <programme start="20261225180500 +0800" stop="20261225183000 +0800" channel="TVBJ1">
+    <title lang="zh">港聞午間新聞 (重播)</title>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="TVBJ1">
+    <title lang="zh">新聞（重播）</title>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225220000 +0800" channel="TVBJ1">
+    <title lang="zh">香港、世界新聞</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225223000 +0800" channel="TVBJ1">
+    <title lang="zh">娛樂頭條 (重播)</title>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="TVBJ1">
+    <title lang="zh">情景喜劇（重播）：有營煮婦 (12/2, 16, 23 &amp; 29)</title>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="TVBJ1">
+    <title lang="zh">盛宴對決（重播）</title>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226003000 +0800" channel="TVBJ1">
+    <title lang="zh">劇集：（重播前一日）復仇太太</title>
+  </programme>
+  <programme start="20261221000000 +0800" stop="20261221010000 +0800" channel="TVBV">
+    <title lang="zh">劇集：御用閒人</title>
+  </programme>
+  <programme start="20261221010000 +0800" stop="20261221020000 +0800" channel="TVBV">
+    <title lang="zh">劇集：命運的季節</title>
+  </programme>
+  <programme start="20261221020000 +0800" stop="20261221030000 +0800" channel="TVBV">
+    <title lang="zh">劇集：潛行狙擊</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221040000 +0800" channel="TVBV">
+    <title lang="zh">劇集：潛行狙擊</title>
+  </programme>
+  <programme start="20261221040000 +0800" stop="20261221050000 +0800" channel="TVBV">
+    <title lang="zh">週末劇集：愛情來的時候</title>
+  </programme>
+  <programme start="20261221050000 +0800" stop="20261221060000 +0800" channel="TVBV">
+    <title lang="zh">週末劇集：綠色希望</title>
+  </programme>
+  <programme start="20261221060000 +0800" stop="20261221080000 +0800" channel="TVBV">
+    <title lang="zh">星期日劇集：生命之鍋</title>
+  </programme>
+  <programme start="20261221080000 +0800" stop="20261221090000 +0800" channel="TVBV">
+    <title lang="zh">劇集：御用閒人</title>
+  </programme>
+  <programme start="20261221090000 +0800" stop="20261221100000 +0800" channel="TVBV">
+    <title lang="zh">劇集：命運的季節</title>
+  </programme>
+  <programme start="20261221100000 +0800" stop="20261221110000 +0800" channel="TVBV">
+    <title lang="zh">劇集：潛行狙擊</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221120000 +0800" channel="TVBV">
+    <title lang="zh">劇集：潛行狙擊</title>
+  </programme>
+  <programme start="20261221120000 +0800" stop="20261221130000 +0800" channel="TVBV">
+    <title lang="zh">週末劇集：愛情來的時候</title>
+  </programme>
+  <programme start="20261221130000 +0800" stop="20261221140000 +0800" channel="TVBV">
+    <title lang="zh">週末劇集：綠色希望</title>
+  </programme>
+  <programme start="20261221140000 +0800" stop="20261221160000 +0800" channel="TVBV">
+    <title lang="zh">星期日劇集：生命之鍋</title>
+  </programme>
+  <programme start="20261221160000 +0800" stop="20261221170000 +0800" channel="TVBV">
+    <title lang="zh">劇集：御用閒人</title>
+  </programme>
+  <programme start="20261221170000 +0800" stop="20261221180000 +0800" channel="TVBV">
+    <title lang="zh">劇集：命運的季節</title>
+  </programme>
+  <programme start="20261221180000 +0800" stop="20261221190000 +0800" channel="TVBV">
+    <title lang="zh">劇集：潛行狙擊</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221200000 +0800" channel="TVBV">
+    <title lang="zh">劇集：潛行狙擊</title>
+  </programme>
+  <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="TVBV">
+    <title lang="zh">週末劇集：愛情來的時候</title>
+  </programme>
+  <programme start="20261221210000 +0800" stop="20261221220000 +0800" channel="TVBV">
+    <title lang="zh">週末劇集：綠色希望</title>
+  </programme>
+  <programme start="20261221220000 +0800" stop="20261221230000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261221230000 +0800" stop="20261222000000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222010000 +0800" channel="TVBV">
+    <title lang="zh">劇集：再戰明天</title>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222020000 +0800" channel="TVBV">
+    <title lang="zh">劇集：再戰明天</title>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222030000 +0800" channel="TVBV">
+    <title lang="zh">劇集：秘密門</title>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222040000 +0800" channel="TVBV">
+    <title lang="zh">劇集：九江十二坊</title>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222050000 +0800" channel="TVBV">
+    <title lang="zh">劇集：法證先鋒</title>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222060000 +0800" channel="TVBV">
+    <title lang="zh">劇集：真相</title>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222070000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222080000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222090000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261222090000 +0800" stop="20261222100000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261222100000 +0800" stop="20261222110000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222120000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222130000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222140000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222160000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222170000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222180000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222190000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222200000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222220000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222230000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223010000 +0800" channel="TVBV">
+    <title lang="zh">劇集：八卦神探</title>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223020000 +0800" channel="TVBV">
+    <title lang="zh">劇集：八卦神探</title>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223030000 +0800" channel="TVBV">
+    <title lang="zh">劇集：秘密門</title>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223040000 +0800" channel="TVBV">
+    <title lang="zh">劇集：九江十二坊</title>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="TVBV">
+    <title lang="zh">劇集：法證先鋒</title>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223060000 +0800" channel="TVBV">
+    <title lang="zh">劇集：真相</title>
+  </programme>
+  <programme start="20261223060000 +0800" stop="20261223070000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223080000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223090000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261223090000 +0800" stop="20261223100000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261223100000 +0800" stop="20261223110000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223120000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223130000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223140000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223160000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223220000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="TVBV">
+    <title lang="zh">劇集：八卦神探</title>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224020000 +0800" channel="TVBV">
+    <title lang="zh">劇集：八卦神探</title>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224030000 +0800" channel="TVBV">
+    <title lang="zh">劇集：秘密門</title>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224040000 +0800" channel="TVBV">
+    <title lang="zh">劇集：九江十二坊</title>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224050000 +0800" channel="TVBV">
+    <title lang="zh">劇集：法證先鋒</title>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="TVBV">
+    <title lang="zh">劇集：真相</title>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224070000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224080000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224090000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224100000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224110000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224120000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224130000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TVBV">
+    <title lang="zh">劇集：宮心計</title>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TVBV">
+    <title lang="zh">劇集：八卦神探</title>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="TVBV">
+    <title lang="zh">劇集：八卦神探</title>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225030000 +0800" channel="TVBV">
+    <title lang="zh">劇集：秘密門</title>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="TVBV">
+    <title lang="zh">劇集：九江十二坊</title>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TVBV">
+    <title lang="zh">劇集：法證先鋒</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="TVBV">
+    <title lang="zh">劇集：真相</title>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225070000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225100000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225110000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225120000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225130000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225140000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225150000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225160000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）宮心計</title>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225170000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225180000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）再戰明天</title>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225190000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）秘密門</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）九江十二坊</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）法證先鋒</title>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225220000 +0800" channel="TVBV">
+    <title lang="zh">劇集：（重播）真相</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225230000 +0800" channel="TVBV">
+    <title lang="zh">劇集：溏心風暴3</title>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TVBV">
+    <title lang="zh">劇集：溏心風暴3</title>
+  </programme>
+  <programme start="20261220233000 +0800" stop="20261221002000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261221002000 +0800" stop="20261221021000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261221021000 +0800" stop="20261221030000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261221030000 +0800" stop="20261221035000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261221035000 +0800" stop="20261221054000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261221054000 +0800" stop="20261221073000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261221073000 +0800" stop="20261221082000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261221082000 +0800" stop="20261221101000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261221101000 +0800" stop="20261221110000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221115000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261221115000 +0800" stop="20261221134000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261221134000 +0800" stop="20261221153000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261221153000 +0800" stop="20261221162000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261221162000 +0800" stop="20261221181000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261221181000 +0800" stop="20261221190000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261221190000 +0800" stop="20261221195000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261221195000 +0800" stop="20261221214000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261221214000 +0800" stop="20261221233000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261221233000 +0800" stop="20261222002000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261222002000 +0800" stop="20261222021000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261222021000 +0800" stop="20261222030000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222035000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261222035000 +0800" stop="20261222054000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261222054000 +0800" stop="20261222073000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222082000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261222082000 +0800" stop="20261222101000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261222101000 +0800" stop="20261222110000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222115000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261222115000 +0800" stop="20261222134000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261222134000 +0800" stop="20261222153000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261222153000 +0800" stop="20261222162000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261222162000 +0800" stop="20261222181000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261222181000 +0800" stop="20261222190000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222195000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261222195000 +0800" stop="20261222214000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261222214000 +0800" stop="20261222233000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223002000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261223002000 +0800" stop="20261223021000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261223021000 +0800" stop="20261223030000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223035000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261223035000 +0800" stop="20261223054000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261223054000 +0800" stop="20261223073000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261223073000 +0800" stop="20261223082000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261223082000 +0800" stop="20261223101000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261223101000 +0800" stop="20261223110000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223115000 +0800" channel="TVBPearl">
+    <title lang="zh">天龍八部</title>
+  </programme>
+  <programme start="20261223115000 +0800" stop="20261223134000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261223134000 +0800" stop="20261223153000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261223153000 +0800" stop="20261223162000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261223162000 +0800" stop="20261223181000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261223181000 +0800" stop="20261223190000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223195000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261223195000 +0800" stop="20261223214000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261223214000 +0800" stop="20261223233000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261223233000 +0800" stop="20261224002000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261224002000 +0800" stop="20261224021000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261224021000 +0800" stop="20261224030000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224035000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261224035000 +0800" stop="20261224054000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261224054000 +0800" stop="20261224073000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261224073000 +0800" stop="20261224082000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261224082000 +0800" stop="20261224101000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261224101000 +0800" stop="20261224110000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224115000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261224115000 +0800" stop="20261224134000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261224134000 +0800" stop="20261224153000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261224153000 +0800" stop="20261224162000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261224162000 +0800" stop="20261224181000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261224181000 +0800" stop="20261224190000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224195000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261224195000 +0800" stop="20261224214000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261224214000 +0800" stop="20261224233000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261224233000 +0800" stop="20261225002000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261225002000 +0800" stop="20261225021000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261225021000 +0800" stop="20261225030000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225035000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261225035000 +0800" stop="20261225054000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261225054000 +0800" stop="20261225073000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225082000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261225082000 +0800" stop="20261225101000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261225101000 +0800" stop="20261225110000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225115000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261225115000 +0800" stop="20261225134000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261225134000 +0800" stop="20261225153000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225162000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
+  </programme>
+  <programme start="20261225162000 +0800" stop="20261225181000 +0800" channel="TVBPearl">
+    <title lang="zh">倚天屠龍記</title>
+  </programme>
+  <programme start="20261225181000 +0800" stop="20261225190000 +0800" channel="TVBPearl">
+    <title lang="zh">使徒行者：鬥牛</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225195000 +0800" channel="TVBPearl">
+    <title lang="zh">巾幗梟雄</title>
+  </programme>
+  <programme start="20261225195000 +0800" stop="20261225214000 +0800" channel="TVBPearl">
+    <title lang="zh">賞金獵人</title>
+  </programme>
+  <programme start="20261225214000 +0800" stop="20261225233000 +0800" channel="TVBPearl">
+    <title lang="zh">我的如意狼君</title>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226002000 +0800" channel="TVBPearl">
+    <title lang="zh">三國RPG</title>
   </programme>
   <programme start="20261220230000 +0800" stop="20261221013000 +0800" channel="緯來體育台">
     <title lang="zh">2026~27日本職業桌球T-League</title>
