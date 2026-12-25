@@ -4035,19 +4035,25 @@
   <programme start="20261225010100 +0800" stop="20261225020000 +0800" channel="CCTV2">
     <title lang="zh">职场健康课</title>
   </programme>
-  <programme start="20261225020000 +0800" stop="20261225024400 +0800" channel="CCTV2">
+  <programme start="20261225020000 +0800" stop="20261225024600 +0800" channel="CCTV2">
     <title lang="zh">中国经济大讲堂</title>
   </programme>
   <programme start="20261225024400 +0800" stop="20261225030800 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:崂山(3)</title>
   </programme>
+  <programme start="20261225024600 +0800" stop="20261225030800 +0800" channel="CCTV2">
+    <title lang="zh">精品财经纪录:崂山(3)</title>
+  </programme>
   <programme start="20261225030800 +0800" stop="20261225034800 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:大河之北Ⅲ(4)</title>
   </programme>
-  <programme start="20261225034800 +0800" stop="20261225043100 +0800" channel="CCTV2">
+  <programme start="20261225034800 +0800" stop="20261225043200 +0800" channel="CCTV2">
     <title lang="zh">对话</title>
   </programme>
   <programme start="20261225043100 +0800" stop="20261225050000 +0800" channel="CCTV2">
+    <title lang="zh">回家吃饭</title>
+  </programme>
+  <programme start="20261225043200 +0800" stop="20261225050000 +0800" channel="CCTV2">
     <title lang="zh">回家吃饭</title>
   </programme>
   <programme start="20261225050000 +0800" stop="20261225053000 +0800" channel="CCTV2">
@@ -8176,7 +8182,7 @@
     <title lang="zh">寰宇视野(362):寻找日意格(2)</title>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225003100 +0800" channel="CCTV9">
-    <title lang="zh">寰宇视野(362):寻找日意格(2)</title>
+    <title lang="zh">寰宇视野:生存(5)</title>
   </programme>
   <programme start="20261225003100 +0800" stop="20261225012700 +0800" channel="CCTV9">
     <title lang="zh">全景自然(358):动物家族传奇(3)</title>
