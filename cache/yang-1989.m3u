@@ -275,3 +275,31 @@ https://iptv.yang-1989.xyz/tw/ew2f7g.m3u8
 https://iptv.yang-1989.xyz/tw/rm8se2.m3u8
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" group-title="•台灣「Relay」",CINEMAX「Relay」
 https://iptv.yang-1989.xyz/tw/caeqcz.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://iptv.yang-1989.xyz/logo/Eurosport%201.webp" group-title="•體育「Relay」",Eurosport 1「Relay」
+https://iptv.yang-1989.xyz/sprt/77y9ab.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" tvg-logo="https://iptv.yang-1989.xyz/logo/Eurosport%202.webp" group-title="•體育「Relay」",Eurosport 2「Relay」
+https://iptv.yang-1989.xyz/sprt/kw534q.m3u8
+#EXTINF:-1 tvg-id="TNT Sports 1" tvg-name="TNT Sports 1" tvg-logo="https://iptv.yang-1989.xyz/logo/TNT%20Sports%201.webp" group-title="•體育「Relay」",TNT Sport 1「Relay」
+https://iptv.yang-1989.xyz/sprt/6vzc7v.m3u8
+#EXTINF:-1 tvg-id="TNT Sports 2" tvg-name="TNT Sports 2" tvg-logo="https://iptv.yang-1989.xyz/logo/TNT%20Sports%202.webp" group-title="•體育「Relay」",TNT Sport 2「Relay」
+https://iptv.yang-1989.xyz/sprt/zh5ssz.m3u8
+#EXTINF:-1 tvg-id="TNT Sports 3" tvg-name="TNT Sports 3" tvg-logo="https://iptv.yang-1989.xyz/logo/TNT%20Sports%203.webp" group-title="•體育「Relay」",TNT Sport 3「Relay」
+https://iptv.yang-1989.xyz/sprt/j4emje.m3u8
+#EXTINF:-1 tvg-id="TNT Sports 4" tvg-name="TNT Sports 4" tvg-logo="https://iptv.yang-1989.xyz/logo/TNT%20Sports%204.webp" group-title="•體育「Relay」",TNT Sport 4「Relay」
+https://iptv.yang-1989.xyz/sprt/f7q8ma.m3u8
+#EXTINF:-1 tvg-id="TSN 1" tvg-name="TSN 1" tvg-logo="https://iptv.yang-1989.xyz/logo/TSN%201.webp" group-title="•體育「Relay」",TSN 1「Relay」
+https://iptv.yang-1989.xyz/sprt/f92m7g.m3u8
+#EXTINF:-1 tvg-id="TSN 2" tvg-name="TSN 2" tvg-logo="https://iptv.yang-1989.xyz/logo/TSN%202.webp" group-title="•體育「Relay」",TSN 2「Relay」
+https://iptv.yang-1989.xyz/sprt/d4a4s6.m3u8
+#EXTINF:-1 tvg-id="TSN 3" tvg-name="TSN 3" tvg-logo="https://iptv.yang-1989.xyz/logo/TSN%203.webp" group-title="•體育「Relay」",TSN 3「Relay」
+https://iptv.yang-1989.xyz/sprt/pt7asd.m3u8
+#EXTINF:-1 tvg-id="TSN 4" tvg-name="TSN 4" tvg-logo="https://iptv.yang-1989.xyz/logo/TSN%204.webp" group-title="•體育「Relay」",TSN 4「Relay」
+https://iptv.yang-1989.xyz/sprt/7ymumh.m3u8
+#EXTINF:-1 tvg-id="TSN 5" tvg-name="TSN 5" tvg-logo="https://iptv.yang-1989.xyz/logo/TSN%205.webp" group-title="•體育「Relay」",TSN 5「Relay」
+https://iptv.yang-1989.xyz/sprt/trx6rv.m3u8
+#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 1「Relay」
+https://iptv.yang-1989.xyz/sprt/tpf4fm.m3u8
+#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 2「Relay」
+https://iptv.yang-1989.xyz/sprt/5dye7d.m3u8
+#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 3「Relay」
+https://iptv.yang-1989.xyz/sprt/k38gtt.m3u8

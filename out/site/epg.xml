@@ -387,6 +387,30 @@
     <display-name>CINEMAX</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" />
   </channel>
+  <channel id="TSN 1">
+    <display-name>TSN 1</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TSN%201.webp" />
+  </channel>
+  <channel id="TSN 2">
+    <display-name>TSN 2</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TSN%202.webp" />
+  </channel>
+  <channel id="TSN 3">
+    <display-name>TSN 3</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TSN%203.webp" />
+  </channel>
+  <channel id="TSN 4">
+    <display-name>TSN 4</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TSN%204.webp" />
+  </channel>
+  <channel id="TSN 5">
+    <display-name>TSN 5</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TSN%205.webp" />
+  </channel>
+  <channel id="CazéTV">
+    <display-name>CazéTV</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/CazéTV.webp" />
+  </channel>
   <programme start="20261221225000 +0800" stop="20261222001000 +0800" channel="睛彩广场舞">
     <title lang="zh">户外探险</title>
   </programme>
@@ -1216,7 +1240,7 @@
     <title lang="zh">频道宣传</title>
   </programme>
   <programme start="20261225171000 +0800" stop="20261225184500 +0800" channel="睛彩少年">
-    <title lang="zh">2026-2027Jr.NBA广东赛区四强赛</title>
+    <title lang="zh">2026/2027Jr.NBA广东赛区四强赛</title>
   </programme>
   <programme start="20261225184500 +0800" stop="20261225185500 +0800" channel="睛彩少年">
     <title lang="zh">频道宣传</title>
@@ -1329,8 +1353,14 @@
   <programme start="20261226165000 +0800" stop="20261226165500 +0800" channel="睛彩少年">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261226165500 +0800" stop="20261226191000 +0800" channel="睛彩少年">
-    <title lang="zh">极限潮流:短道速滑世巡赛北京站</title>
+  <programme start="20261226165500 +0800" stop="20261226185500 +0800" channel="睛彩少年">
+    <title lang="zh">极限潮流:2026年全国攀岩锦标赛</title>
+  </programme>
+  <programme start="20261226185500 +0800" stop="20261226190000 +0800" channel="睛彩少年">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226220000 +0800" channel="睛彩少年">
+    <title lang="zh">2026乒超联赛总决赛男团半决赛</title>
   </programme>
   <programme start="20261226191000 +0800" stop="20261226191500 +0800" channel="睛彩少年">
     <title lang="zh">频道宣传</title>
@@ -1881,8 +1911,8 @@
   <programme start="20261226170500 +0800" stop="20261226184500 +0800" channel="睛彩竞技">
     <title lang="zh">英超赛场:2026/2027英超第16轮</title>
   </programme>
-  <programme start="20261226184500 +0800" stop="20261226190000 +0800" channel="睛彩竞技">
-    <title lang="zh">频道宣传</title>
+  <programme start="20261226184500 +0800" stop="20261226213000 +0800" channel="睛彩竞技">
+    <title lang="zh">当燃CBA:北京首钢-广东东阳光</title>
   </programme>
   <programme start="20261226190000 +0800" stop="20261226213000 +0800" channel="睛彩竞技">
     <title lang="zh">当燃CBA:北京首钢-广东东阳光</title>
@@ -2247,8 +2277,14 @@
   <programme start="20261225103000 +0800" stop="20261225104000 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261225104000 +0800" stop="20261225134000 +0800" channel="睛彩篮球">
-    <title lang="zh">UFC格斗之夜主赛(295)</title>
+  <programme start="20261225104000 +0800" stop="20261225105000 +0800" channel="睛彩篮球">
+    <title lang="zh">巨星面对面:乒乓篇-沙宾·温特</title>
+  </programme>
+  <programme start="20261225105000 +0800" stop="20261225110000 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225140000 +0800" channel="睛彩篮球">
+    <title lang="zh">国球荣耀:2026乒超联赛总决赛</title>
   </programme>
   <programme start="20261225134000 +0800" stop="20261225135000 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
@@ -2256,7 +2292,16 @@
   <programme start="20261225135000 +0800" stop="20261225144000 +0800" channel="睛彩篮球">
     <title lang="zh">谁羽争锋:BWF世界巡回赛总决赛</title>
   </programme>
+  <programme start="20261225140000 +0800" stop="20261225141000 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261225141000 +0800" stop="20261225144500 +0800" channel="睛彩篮球">
+    <title lang="zh">国球荣耀:乒乓球欧冠1/8决赛</title>
+  </programme>
   <programme start="20261225144000 +0800" stop="20261225145000 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261225144500 +0800" stop="20261225145000 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
   </programme>
   <programme start="20261225145000 +0800" stop="20261225170500 +0800" channel="睛彩篮球">
@@ -2343,8 +2388,20 @@
   <programme start="20261226103000 +0800" stop="20261226103500 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261226103500 +0800" stop="20261226114500 +0800" channel="睛彩篮球">
-    <title lang="zh">国球荣耀:WTT香港总决赛女单决赛</title>
+  <programme start="20261226103500 +0800" stop="20261226104000 +0800" channel="睛彩篮球">
+    <title lang="zh">睛彩AI速报</title>
+  </programme>
+  <programme start="20261226104000 +0800" stop="20261226104500 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261226104500 +0800" stop="20261226105500 +0800" channel="睛彩篮球">
+    <title lang="zh">巨星面对面:乒乓篇-沙宾·温特</title>
+  </programme>
+  <programme start="20261226105500 +0800" stop="20261226110000 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261226110000 +0800" stop="20261226140000 +0800" channel="睛彩篮球">
+    <title lang="zh">国球荣耀:2026乒超联赛总决赛</title>
   </programme>
   <programme start="20261226114500 +0800" stop="20261226115000 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
@@ -2358,7 +2415,16 @@
   <programme start="20261226120000 +0800" stop="20261226144000 +0800" channel="睛彩篮球">
     <title lang="zh">一杆定音:2026斯诺克英锦赛决赛</title>
   </programme>
+  <programme start="20261226140000 +0800" stop="20261226141000 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261226141000 +0800" stop="20261226144500 +0800" channel="睛彩篮球">
+    <title lang="zh">国球荣耀:乒乓球欧冠1/8决赛</title>
+  </programme>
   <programme start="20261226144000 +0800" stop="20261226145000 +0800" channel="睛彩篮球">
+    <title lang="zh">频道宣传</title>
+  </programme>
+  <programme start="20261226144500 +0800" stop="20261226145000 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
   </programme>
   <programme start="20261226145000 +0800" stop="20261226154500 +0800" channel="睛彩篮球">
@@ -3303,13 +3369,19 @@
   <programme start="20261224193955 +0800" stop="20261224200800 +0800" channel="CCTV1">
     <title lang="zh">焦点访谈</title>
   </programme>
-  <programme start="20261224200800 +0800" stop="20261224204500 +0800" channel="CCTV1">
+  <programme start="20261224200800 +0800" stop="20261224205800 +0800" channel="CCTV1">
     <title lang="zh">尺牍情深-习近平书信里的故事</title>
   </programme>
   <programme start="20261224204500 +0800" stop="20261224210230 +0800" channel="CCTV1">
     <title lang="zh">广告</title>
   </programme>
+  <programme start="20261224205800 +0800" stop="20261224210530 +0800" channel="CCTV1">
+    <title lang="zh">广告</title>
+  </programme>
   <programme start="20261224210230 +0800" stop="20261224214500 +0800" channel="CCTV1">
+    <title lang="zh">家在澳门10</title>
+  </programme>
+  <programme start="20261224210530 +0800" stop="20261224214500 +0800" channel="CCTV1">
     <title lang="zh">家在澳门10</title>
   </programme>
   <programme start="20261224214500 +0800" stop="20261224220000 +0800" channel="CCTV1">
@@ -3409,7 +3481,7 @@
     <title lang="zh">生活圈</title>
   </programme>
   <programme start="20261225175930 +0800" stop="20261225185030 +0800" channel="CCTV1">
-    <title lang="zh">专题节目</title>
+    <title lang="zh">中国乡村旅游大会</title>
   </programme>
   <programme start="20261225185030 +0800" stop="20261225190000 +0800" channel="CCTV1">
     <title lang="zh">秘境之眼</title>
@@ -3445,10 +3517,10 @@
     <title lang="zh">纪录片:左宗棠收复新疆5</title>
   </programme>
   <programme start="20261225233755 +0800" stop="20261225235959 +0800" channel="CCTV1">
-    <title lang="zh">三餐四季第三季</title>
+    <title lang="zh">周末一起看电影</title>
   </programme>
   <programme start="20261226000000 +0800" stop="20261226011545 +0800" channel="CCTV1">
-    <title lang="zh">三餐四季第三季</title>
+    <title lang="zh">周末一起看电影</title>
   </programme>
   <programme start="20261226013000 +0800" stop="20261226020200 +0800" channel="CCTV1">
     <title lang="zh">晚间新闻</title>
@@ -4170,11 +4242,17 @@
   <programme start="20261226170200 +0800" stop="20261226173200 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:食面八方(7)</title>
   </programme>
-  <programme start="20261226173200 +0800" stop="20261226175700 +0800" channel="CCTV2">
-    <title lang="zh">无辣不欢(1)</title>
+  <programme start="20261226173200 +0800" stop="20261226180000 +0800" channel="CCTV2">
+    <title lang="zh">精品财经纪录:黄河味道(1)</title>
   </programme>
   <programme start="20261226175700 +0800" stop="20261226183000 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:无辣不欢(5)</title>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226182500 +0800" channel="CCTV2">
+    <title lang="zh">无辣不欢(1)</title>
+  </programme>
+  <programme start="20261226182500 +0800" stop="20261226200000 +0800" channel="CCTV2">
+    <title lang="zh">AI创造力之夜(1)</title>
   </programme>
   <programme start="20261226183000 +0800" stop="20261226200000 +0800" channel="CCTV2">
     <title lang="zh">AI创造力之夜(1)</title>
@@ -4408,7 +4486,7 @@
     <title lang="zh">劲舞开跳吧!(1)</title>
   </programme>
   <programme start="20261224170100 +0800" stop="20261224180500 +0800" channel="CCTV3">
-    <title lang="zh">综艺喜乐汇</title>
+    <title lang="zh">爱笑时光机</title>
   </programme>
   <programme start="20261224180500 +0800" stop="20261224193000 +0800" channel="CCTV3">
     <title lang="zh">开门大吉</title>
@@ -4482,10 +4560,13 @@
   <programme start="20261225112400 +0800" stop="20261225130000 +0800" channel="CCTV3">
     <title lang="zh">开门大吉</title>
   </programme>
-  <programme start="20261225130000 +0800" stop="20261225132400 +0800" channel="CCTV3">
+  <programme start="20261225130000 +0800" stop="20261225132500 +0800" channel="CCTV3">
     <title lang="zh">文化十分</title>
   </programme>
   <programme start="20261225132400 +0800" stop="20261225150500 +0800" channel="CCTV3">
+    <title lang="zh">味你而来拾鲜季(9)</title>
+  </programme>
+  <programme start="20261225132500 +0800" stop="20261225150500 +0800" channel="CCTV3">
     <title lang="zh">味你而来拾鲜季(9)</title>
   </programme>
   <programme start="20261225150500 +0800" stop="20261225152700 +0800" channel="CCTV3">
@@ -5068,7 +5149,7 @@
     <title lang="zh">中国新闻</title>
   </programme>
   <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="CCTV4">
-    <title lang="zh">中国新闻</title>
+    <title lang="zh">国家记忆</title>
   </programme>
   <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="CCTV4">
     <title lang="zh">好好安个家(11)</title>
@@ -5086,7 +5167,7 @@
     <title lang="zh">今日关注</title>
   </programme>
   <programme start="20261225220000 +0800" stop="20261225223000 +0800" channel="CCTV4">
-    <title lang="zh">鲁健访谈</title>
+    <title lang="zh">中国缘</title>
   </programme>
   <programme start="20261225223000 +0800" stop="20261225230400 +0800" channel="CCTV4">
     <title lang="zh">新闻联播</title>
@@ -5197,10 +5278,10 @@
     <title lang="zh">中国文艺:致敬经典</title>
   </programme>
   <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="CCTV4">
-    <title lang="zh">中国新闻</title>
+    <title lang="zh">中国缘</title>
   </programme>
   <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="CCTV4">
-    <title lang="zh">今日亚洲</title>
+    <title lang="zh">中国缘</title>
   </programme>
   <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="CCTV4">
     <title lang="zh">藏不住的好去处(12)</title>
@@ -5215,7 +5296,7 @@
     <title lang="zh">今日关注</title>
   </programme>
   <programme start="20261226220000 +0800" stop="20261226223000 +0800" channel="CCTV4">
-    <title lang="zh">深度国际</title>
+    <title lang="zh">平凡匠心</title>
   </programme>
   <programme start="20261226223000 +0800" stop="20261226230400 +0800" channel="CCTV4">
     <title lang="zh">新闻联播</title>
@@ -5797,16 +5878,25 @@
     <title lang="zh">国际马联场地障碍世界杯伦敦站</title>
   </programme>
   <programme start="20261225163400 +0800" stop="20261225180400 +0800" channel="CCTV5PLUS">
-    <title lang="zh">2026国际足联U17世界杯决赛</title>
-  </programme>
-  <programme start="20261225180400 +0800" stop="20261225193400 +0800" channel="CCTV5PLUS">
     <title lang="zh">CBA:北京控股-青岛崂山啤酒</title>
+  </programme>
+  <programme start="20261225180400 +0800" stop="20261225182900 +0800" channel="CCTV5PLUS">
+    <title lang="zh">短道速滑世界巡回赛韩国首尔站</title>
+  </programme>
+  <programme start="20261225182900 +0800" stop="20261225193000 +0800" channel="CCTV5PLUS">
+    <title lang="zh">华彩2026:CMG体育记忆(4)</title>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225214600 +0800" channel="CCTV5PLUS">
+    <title lang="zh">CBA第18轮:上海久事-山东高速</title>
   </programme>
   <programme start="20261225193400 +0800" stop="20261225203500 +0800" channel="CCTV5PLUS">
     <title lang="zh">华彩2026:CMG体育记忆(4)</title>
   </programme>
   <programme start="20261225203500 +0800" stop="20261225220600 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026/2027赛季斯诺克国际锦标赛</title>
+  </programme>
+  <programme start="20261225214600 +0800" stop="20261225220600 +0800" channel="CCTV5PLUS">
+    <title lang="zh">精彩一刻:蹦床世界杯里乔内站</title>
   </programme>
   <programme start="20261225220600 +0800" stop="20261225230700 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026年世界举重锦标赛</title>
@@ -6861,10 +6951,13 @@
   <programme start="20261224193300 +0800" stop="20261224200300 +0800" channel="CCTV7">
     <title lang="zh">军事报道</title>
   </programme>
-  <programme start="20261224200300 +0800" stop="20261224200900 +0800" channel="CCTV7">
+  <programme start="20261224200300 +0800" stop="20261224201000 +0800" channel="CCTV7">
     <title lang="zh">国防微视频-军歌嘹亮:砺剑海疆</title>
   </programme>
   <programme start="20261224200900 +0800" stop="20261224204300 +0800" channel="CCTV7">
+    <title lang="zh">防务新观察</title>
+  </programme>
+  <programme start="20261224201000 +0800" stop="20261224204300 +0800" channel="CCTV7">
     <title lang="zh">防务新观察</title>
   </programme>
   <programme start="20261224204300 +0800" stop="20261224211600 +0800" channel="CCTV7">
@@ -8034,11 +8127,20 @@
   <programme start="20261224143000 +0800" stop="20261224152800 +0800" channel="CCTV9">
     <title lang="zh">魅力万象(357):动物家族传奇(2)</title>
   </programme>
-  <programme start="20261224152800 +0800" stop="20261224162700 +0800" channel="CCTV9">
+  <programme start="20261224152800 +0800" stop="20261224154500 +0800" channel="CCTV9">
     <title lang="zh">故事中国(313):活出滋味儿(3)</title>
   </programme>
-  <programme start="20261224162700 +0800" stop="20261224172800 +0800" channel="CCTV9">
+  <programme start="20261224154500 +0800" stop="20261224161200 +0800" channel="CCTV9">
+    <title lang="zh">猎杀(19)</title>
+  </programme>
+  <programme start="20261224161200 +0800" stop="20261224162700 +0800" channel="CCTV9">
+    <title lang="zh">走出故宫做「御膳」</title>
+  </programme>
+  <programme start="20261224162700 +0800" stop="20261224165400 +0800" channel="CCTV9">
     <title lang="zh">寰宇视野(361):寻找日意格(1)</title>
+  </programme>
+  <programme start="20261224165400 +0800" stop="20261224172800 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:生存(4)</title>
   </programme>
   <programme start="20261224172800 +0800" stop="20261224182700 +0800" channel="CCTV9">
     <title lang="zh">全景自然(358):动物家族传奇(3)</title>
@@ -8049,14 +8151,20 @@
   <programme start="20261224192700 +0800" stop="20261224200000 +0800" channel="CCTV9">
     <title lang="zh">活力·源:我守敦煌日月长(2)</title>
   </programme>
-  <programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="CCTV9">
+  <programme start="20261224200000 +0800" stop="20261224202700 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(361):大湖生灵(1)</title>
+  </programme>
+  <programme start="20261224202700 +0800" stop="20261224210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(361):大湖生灵(2)</title>
   </programme>
   <programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="CCTV9">
     <title lang="zh">特别呈现(361):大湖生灵(2)</title>
   </programme>
-  <programme start="20261224210000 +0800" stop="20261224220400 +0800" channel="CCTV9">
+  <programme start="20261224210000 +0800" stop="20261224212700 +0800" channel="CCTV9">
     <title lang="zh">寰宇视野(362):寻找日意格(2)</title>
+  </programme>
+  <programme start="20261224212700 +0800" stop="20261224220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:生存(5)</title>
   </programme>
   <programme start="20261224220400 +0800" stop="20261224230600 +0800" channel="CCTV9">
     <title lang="zh">故事中国(314):活出滋味儿(4)</title>
@@ -8086,7 +8194,7 @@
     <title lang="zh">特别呈现(361):大湖生灵(2)</title>
   </programme>
   <programme start="20261225035400 +0800" stop="20261225041100 +0800" channel="CCTV9">
-    <title lang="zh">9视频(358)</title>
+    <title lang="zh">9视频(358):微乎大观(1)</title>
   </programme>
   <programme start="20261225041100 +0800" stop="20261225044600 +0800" channel="CCTV9">
     <title lang="zh">活力·源:我守敦煌日月长(2)</title>
@@ -8104,7 +8212,7 @@
     <title lang="zh">魅力万象(358):动物家族传奇(4)</title>
   </programme>
   <programme start="20261225074300 +0800" stop="20261225075900 +0800" channel="CCTV9">
-    <title lang="zh">9视频(358)</title>
+    <title lang="zh">9视频(358):微乎大观(1)</title>
   </programme>
   <programme start="20261225075900 +0800" stop="20261225083100 +0800" channel="CCTV9">
     <title lang="zh">活力·源:我守敦煌日月长(2)</title>
@@ -10386,8 +10494,11 @@
   <programme start="20261224140500 +0800" stop="20261224153000 +0800" channel="CCTV14">
     <title lang="zh">无敌鹿战队冰封计划Ⅰ</title>
   </programme>
-  <programme start="20261224153000 +0800" stop="20261224170000 +0800" channel="CCTV14">
+  <programme start="20261224153000 +0800" stop="20261224155000 +0800" channel="CCTV14">
     <title lang="zh">加菲猫的幸福生活</title>
+  </programme>
+  <programme start="20261224155000 +0800" stop="20261224170000 +0800" channel="CCTV14">
+    <title lang="zh">丛林救援队</title>
   </programme>
   <programme start="20261224170000 +0800" stop="20261224171500 +0800" channel="CCTV14">
     <title lang="zh">新闻袋袋裤</title>
@@ -10423,10 +10534,10 @@
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
   <programme start="20261225060000 +0800" stop="20261225063500 +0800" channel="CCTV14">
-    <title lang="zh">风车剧场</title>
+    <title lang="zh">玉米人</title>
   </programme>
   <programme start="20261225063500 +0800" stop="20261225071500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">叽哩与咕噜Ⅳ</title>
   </programme>
   <programme start="20261225071500 +0800" stop="20261225080000 +0800" channel="CCTV14">
     <title lang="zh">动感特区</title>
@@ -10438,19 +10549,19 @@
     <title lang="zh">小小智慧树</title>
   </programme>
   <programme start="20261225084500 +0800" stop="20261225120000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊出没之神奇宝物</title>
   </programme>
   <programme start="20261225120000 +0800" stop="20261225133000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">汪汪队立大功</title>
   </programme>
   <programme start="20261225133000 +0800" stop="20261225140500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">嘿,托玛</title>
   </programme>
   <programme start="20261225140500 +0800" stop="20261225153000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">无敌鹿战队冰封计划Ⅰ</title>
   </programme>
   <programme start="20261225153000 +0800" stop="20261225170000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">丛林救援队</title>
   </programme>
   <programme start="20261225170000 +0800" stop="20261225171500 +0800" channel="CCTV14">
     <title lang="zh">新闻袋袋裤</title>
@@ -10462,7 +10573,7 @@
     <title lang="zh">智慧树</title>
   </programme>
   <programme start="20261225183500 +0800" stop="20261225215000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">熊出没之神奇宝物</title>
   </programme>
   <programme start="20261225215000 +0800" stop="20261225223000 +0800" channel="CCTV14">
     <title lang="zh">一起「趣」观赛(72)</title>
@@ -11461,7 +11572,7 @@
     <title lang="zh">乡理乡亲</title>
   </programme>
   <programme start="20261224173130 +0800" stop="20261224180000 +0800" channel="CCTV17">
-    <title lang="zh">谁知盘中餐</title>
+    <title lang="zh">谁知盘中餐-乡野寻鲜</title>
   </programme>
   <programme start="20261224180000 +0800" stop="20261224183630 +0800" channel="CCTV17">
     <title lang="zh">中国三农报道</title>
@@ -12312,20 +12423,32 @@
   <programme start="20261224145000 +0800" stop="20261224153200 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场:璀璨人生16</title>
   </programme>
-  <programme start="20261224145400 +0800" stop="20261224153200 +0800" channel="CCTV17">
+  <programme start="20261224145400 +0800" stop="20261224153400 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场:璀璨人生16</title>
   </programme>
   <programme start="20261224153200 +0800" stop="20261224161800 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影13</title>
   </programme>
+  <programme start="20261224153400 +0800" stop="20261224162200 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:深宫谍影13</title>
+  </programme>
   <programme start="20261224161800 +0800" stop="20261224170400 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:深宫谍影14</title>
+  </programme>
+  <programme start="20261224162200 +0800" stop="20261224170800 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影14</title>
   </programme>
   <programme start="20261224170400 +0800" stop="20261224175500 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影15</title>
   </programme>
-  <programme start="20261224175500 +0800" stop="20261224180000 +0800" channel="CCTV17">
+  <programme start="20261224170800 +0800" stop="20261224174900 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:深宫谍影15</title>
+  </programme>
+  <programme start="20261224174900 +0800" stop="20261224175500 +0800" channel="CCTV17">
     <title lang="zh">国宝时刻第二季</title>
+  </programme>
+  <programme start="20261224175500 +0800" stop="20261224183000 +0800" channel="CCTV17">
+    <title lang="zh">新闻大求真</title>
   </programme>
   <programme start="20261224175600 +0800" stop="20261224183000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
@@ -12333,8 +12456,11 @@
   <programme start="20261224180000 +0800" stop="20261224183000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
   </programme>
-  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="CCTV17">
+  <programme start="20261224183000 +0800" stop="20261224185600 +0800" channel="CCTV17">
     <title lang="zh">湖南新闻联播</title>
+  </programme>
+  <programme start="20261224185600 +0800" stop="20261224190000 +0800" channel="CCTV17">
+    <title lang="zh">卫视气象站</title>
   </programme>
   <programme start="20261224190000 +0800" stop="20261224193000 +0800" channel="CCTV17">
     <title lang="zh">转播中央台新闻联播</title>
@@ -12342,20 +12468,35 @@
   <programme start="20261224193000 +0800" stop="20261224193400 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
-  <programme start="20261224193400 +0800" stop="20261224200700 +0800" channel="CCTV17">
+  <programme start="20261224193400 +0800" stop="20261224200300 +0800" channel="CCTV17">
     <title lang="zh">纪录片:流动未来4</title>
+  </programme>
+  <programme start="20261224200300 +0800" stop="20261224201300 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
   </programme>
   <programme start="20261224200700 +0800" stop="20261224201800 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
+  <programme start="20261224201300 +0800" stop="20261224205800 +0800" channel="CCTV17">
+    <title lang="zh">金鹰独播剧场:古乐风华录37</title>
+  </programme>
   <programme start="20261224201800 +0800" stop="20261224210300 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录37</title>
+  </programme>
+  <programme start="20261224205800 +0800" stop="20261224210800 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
   </programme>
   <programme start="20261224210300 +0800" stop="20261224211000 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
+  <programme start="20261224210800 +0800" stop="20261224215400 +0800" channel="CCTV17">
+    <title lang="zh">金鹰独播剧场:古乐风华录38</title>
+  </programme>
   <programme start="20261224211000 +0800" stop="20261224215600 +0800" channel="CCTV17">
     <title lang="zh">金鹰独播剧场:古乐风华录38</title>
+  </programme>
+  <programme start="20261224215400 +0800" stop="20261224220000 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
   </programme>
   <programme start="20261224215600 +0800" stop="20261224220000 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
@@ -12376,7 +12517,7 @@
     <title lang="zh">声生不息·天涯共此时</title>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225002600 +0800" channel="CCTV17">
-    <title lang="zh">声生不息·天涯共此时</title>
+    <title lang="zh">广告</title>
   </programme>
   <programme start="20261225002600 +0800" stop="20261225020100 +0800" channel="CCTV17">
     <title lang="zh">声生不息·天涯共此时</title>
@@ -12556,22 +12697,22 @@
     <title lang="zh">湖南新闻联播</title>
   </programme>
   <programme start="20261226073500 +0800" stop="20261226080400 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生22</title>
+    <title lang="zh">偶像独播剧场:璀璨人生19</title>
   </programme>
   <programme start="20261226080400 +0800" stop="20261226084400 +0800" channel="CCTV17">
     <title lang="zh">动画片:啦咘啦哆警长大战羚羚羊第二季</title>
   </programme>
   <programme start="20261226084400 +0800" stop="20261226093500 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生23</title>
+    <title lang="zh">偶像独播剧场:璀璨人生20</title>
   </programme>
   <programme start="20261226093500 +0800" stop="20261226103500 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生24</title>
+    <title lang="zh">偶像独播剧场:璀璨人生21</title>
   </programme>
   <programme start="20261226103500 +0800" stop="20261226112000 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生25</title>
+    <title lang="zh">偶像独播剧场:璀璨人生22</title>
   </programme>
   <programme start="20261226112000 +0800" stop="20261226121000 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生26</title>
+    <title lang="zh">偶像独播剧场:璀璨人生23</title>
   </programme>
   <programme start="20261226121000 +0800" stop="20261226123000 +0800" channel="CCTV17">
     <title lang="zh">午间新闻</title>
@@ -12583,13 +12724,13 @@
     <title lang="zh">背后第二季</title>
   </programme>
   <programme start="20261226132400 +0800" stop="20261226141500 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生27</title>
+    <title lang="zh">偶像独播剧场:璀璨人生24</title>
   </programme>
   <programme start="20261226141500 +0800" stop="20261226150300 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生28</title>
+    <title lang="zh">偶像独播剧场:璀璨人生25</title>
   </programme>
   <programme start="20261226150300 +0800" stop="20261226154400 +0800" channel="CCTV17">
-    <title lang="zh">偶像独播剧场:璀璨人生29</title>
+    <title lang="zh">偶像独播剧场:璀璨人生26</title>
   </programme>
   <programme start="20261226154400 +0800" stop="20261226162700 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影19</title>
@@ -12597,10 +12738,16 @@
   <programme start="20261226162700 +0800" stop="20261226170900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影20</title>
   </programme>
-  <programme start="20261226170900 +0800" stop="20261226175800 +0800" channel="CCTV17">
+  <programme start="20261226170900 +0800" stop="20261226175500 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影21</title>
   </programme>
+  <programme start="20261226175500 +0800" stop="20261226180000 +0800" channel="CCTV17">
+    <title lang="zh">国宝时刻第二季</title>
+  </programme>
   <programme start="20261226175800 +0800" stop="20261226183000 +0800" channel="CCTV17">
+    <title lang="zh">首发</title>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="CCTV17">
     <title lang="zh">首发</title>
   </programme>
   <programme start="20261226183000 +0800" stop="20261226185600 +0800" channel="CCTV17">
@@ -12616,18 +12763,24 @@
     <title lang="zh">广告</title>
   </programme>
   <programme start="20261226193500 +0800" stop="20261226200800 +0800" channel="CCTV17">
-    <title lang="zh">纪录片</title>
+    <title lang="zh">纪录片:流动未来6</title>
   </programme>
   <programme start="20261226200800 +0800" stop="20261226201200 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
-  <programme start="20261226201200 +0800" stop="20261226214900 +0800" channel="CCTV17">
+  <programme start="20261226201200 +0800" stop="20261226220000 +0800" channel="CCTV17">
     <title lang="zh">你好，星期六</title>
   </programme>
   <programme start="20261226214900 +0800" stop="20261226234000 +0800" channel="CCTV17">
     <title lang="zh">好好生活</title>
   </programme>
+  <programme start="20261226220000 +0800" stop="20261226235000 +0800" channel="CCTV17">
+    <title lang="zh">好好生活</title>
+  </programme>
   <programme start="20261226234000 +0800" stop="20261226235959 +0800" channel="CCTV17">
+    <title lang="zh">先出发再说</title>
+  </programme>
+  <programme start="20261226235000 +0800" stop="20261226235959 +0800" channel="CCTV17">
     <title lang="zh">先出发再说</title>
   </programme>
   <programme start="20261221225900 +0800" stop="20261222070000 +0800" channel="CCTV8K">
@@ -50988,5 +51141,3454 @@ CHILL CLUB 為你帶來本地流行音樂，細聽港的歌聲。</desc>
   <programme start="20261226220000 +0800" stop="20261227001000 +0800" channel="CINEMAX">
     <title lang="zh">侏羅紀世界-重生</title>
     <desc lang="zh">探險隊出任務，要去取得史前生物的DNA，為全人類研發出救命配方。</desc>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222033000 +0800" channel="TSN 1">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">田納西州中藍隊與App州登山隊在布魯克斯體育場舉行2026年邁爾特海灘碗賽。艾普州立大學以20比13敗給南阿拉巴馬州，並連續兩場獲勝，而田納西州中場則連續三場獲勝。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222033000 +0800" stop="20261222070000 +0800" channel="TSN 1">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">德州山貓隊(7勝5敗)在著名的愛達荷馬鈴薯碗賽中，與西密西根野馬隊(8勝4敗)對決。兩支球隊在最後四場比賽中共取得三場勝利。西密西根大學以28比24落敗至邁阿密，德州州立大學則以37比31敗給猶他州立大學。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222091500 +0800" channel="TSN 1">
+    <title lang="en">Live: NFL Monday Night Countdown</title>
+    <desc lang="en">深入探討週一的比賽以及對週日比賽的評價。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261222091500 +0800" stop="20261222123000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">酋長隊在阿羅黑德球場為愛國者隊舉辦NFL例行賽。堪薩斯城在敗給辛辛那提後以9比4進入比賽，而新英格蘭隊在最後一場出局時以7比6的比分落後明尼蘇達一分。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222140000 +0800" channel="TSN 1">
+    <title lang="en">直播：傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222160000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222163000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222163000 +0800" stop="20261222173000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222173000 +0800" stop="20261222183000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222193000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222193000 +0800" stop="20261222203000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222203000 +0800" stop="20261222213000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222213000 +0800" stop="20261222223000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222223000 +0800" stop="20261222233000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223003000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223013000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223023000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top World Juniors Moments</sub-title>
+    <desc lang="en">2026年南卡羅來納州排名前十至中:世界頂尖青少年時刻。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223040000 +0800" channel="TSN 1">
+    <title lang="en">Live: Peter Schrager的關鍵一天</title>
+    <desc lang="en">彼得·施拉格的每日節目將聚焦於NFL的輪替小組成員，同時還將報導其他主要體育報導。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="TSN 1">
+    <title lang="en">現場直播：NBA Today</title>
+    <desc lang="en">專家分析師對NBA各層面的深入、全面每日報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223070000 +0800" channel="TSN 1">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223093000 +0800" channel="TSN 1">
+    <title lang="en">直播：2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">來自艾伯塔省愛德蒙頓的羅傑斯廣場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223093000 +0800" stop="20261223130000 +0800" channel="TSN 1">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">亞利桑那州太陽魔鬼隊在雷迪安科技獨立盃中迎來華盛頓哈士奇隊。在以42比21敗給亞利桑那州的比分中，亞利桑那州立大學以6比6擊敗華盛頓隊，以33比27擊敗奧勒岡大學，以8比4擊敗華盛頓隊。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223133000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223133000 +0800" stop="20261223140000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Wacky CFL Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E11</episode-num>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223160000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223220000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224020000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="TSN 1">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TSN 1">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224040000 +0800" channel="TSN 1">
+    <title lang="en">Live: Peter Schrager的關鍵一天</title>
+    <desc lang="en">彼得·施拉格的每日節目將聚焦於NFL的輪替小組成員，同時還將報導其他主要體育報導。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224050000 +0800" channel="TSN 1">
+    <title lang="en">現場直播：NBA Today</title>
+    <desc lang="en">專家分析師對NBA各層面的深入、全面每日報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="TSN 1">
+    <title lang="en">NFL Live</title>
+    <desc lang="en">主持人蘿拉·拉特利奇主持了本週一節目，節目成員包括馬庫斯·斯皮爾斯、丹·奧爾洛夫斯基、米娜·基姆斯和亞當·謝夫特。這位「NFL Live」團隊在向球迷提供來自NFL所有最新消息與分析的同時，也為粉絲帶來歡樂。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224063000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top PWHL Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224063000 +0800" stop="20261224070000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224083000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224083000 +0800" stop="20261224090000 +0800" channel="TSN 1">
+    <title lang="en">現場直播：暴龍比賽日</title>
+    <desc lang="en">今晚比賽的評論、統計數據、對手簡介與分析。</desc>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224113000 +0800" channel="TSN 1">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">灰熊隊在聯邦快遞論壇(FedExForum)的NBA例行賽中主場迎戰暴龍隊。孟菲斯隊於11月在多倫多以118比102贏得上一場比賽，灰熊隊則在系列賽最後五場比賽中拿下三場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224113000 +0800" stop="20261224123000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224133000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Bloopers of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E12</episode-num>
+  </programme>
+  <programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 40 Hail Marys</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E16</episode-num>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="TSN 1">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TSN 1">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TSN 1">
+    <title lang="en">NFL比賽日</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">深入探討最新動態;每日動作中的精彩片段;訪談與分析。</desc>
+    <category>Series</category>
+    <episode-num>E54</episode-num>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="TSN 1">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225070000 +0800" channel="TSN 1">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TSN 1">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225091500 +0800" channel="TSN 1">
+    <title lang="en">直播：TNF今夜</title>
+    <desc lang="en">分析今晚的對決以及聯盟周邊的最新消息。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261225091500 +0800" stop="20261225123000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">老鷹隊在林肯金融球場為德州人隊舉辦NFL例行賽。費城隊在最近10場比賽中以4比10落敗，其中休士頓隊以5比9落敗，隨後連續三場落敗。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225133000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225143000 +0800" channel="TSN 1">
+    <title lang="en">為何我們熱愛體育</title>
+    <desc lang="en">體育運動正面層面的討論。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225150000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225153000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225163000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225170000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225173000 +0800" stop="20261225183000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225203000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225203000 +0800" stop="20261225210000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225213000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225223000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="TSN 1">
+    <title lang="en">NFL比賽日</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">深入探討最新動態;每日動作中的精彩片段;訪談與分析。</desc>
+    <category>Series</category>
+    <episode-num>E54</episode-num>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226020000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226050000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">熊隊在士兵球場為 Packers 隊舉辦 NFL 例行賽。芝加哥隊在 11 勝 3 敗，在 NFC 積分榜上以 2 比 2 獲勝，本季早些時候以 31 比 7 擊敗了綠灣隊，球隊迎來了一支 8 勝 6 敗的球隊。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226053000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226083000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">丹佛野馬隊在米里高地的Empower球場舉辦NFL例行賽，由水牛城比爾隊主辦。在聖誕節第16週的比賽中，AFC賽區將迎戰第一和第二名。丹佛隊以11比3戰，水牛城隊則以12比2的戰局進入比賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226120000 +0800" channel="TSN 1">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">西雅圖海鷹隊在盧門球場迎戰洛杉磯公羊隊，參加第16週NFL例行賽。西雅圖隊以9比5獲勝，連續三場獲勝，而公羊隊則在本季末的NFL西區比賽中以8比6擊敗達拉斯。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226150000 +0800" channel="TSN 1">
+    <title lang="en">為何我們熱愛體育</title>
+    <desc lang="en">體育運動正面層面的討論。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226223000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226223000 +0800" stop="20261226230000 +0800" channel="TSN 1">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="TSN 1">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222003000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月20日起。</desc>
+    <category>Sports</category>
+    <episode-num>E14</episode-num>
+  </programme>
+  <programme start="20261222003000 +0800" stop="20261222010000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月20日起。</desc>
+    <category>Sports</category>
+    <episode-num>E14</episode-num>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222013000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Characters in Sports</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E27</episode-num>
+  </programme>
+  <programme start="20261222013000 +0800" stop="20261222020000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top PWHL Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222023000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top World Juniors Moments</sub-title>
+    <desc lang="en">2026年南卡羅來納州排名前十至中:世界頂尖青少年時刻。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222050000 +0800" channel="TSN 2">
+    <title lang="en">2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">第51屆賽事報導，涵蓋來自世界各地的20歲以下冰球隊。來自加拿大亞伯達省紅鹿隊和埃德蒙頓的主辦城市。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222053000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Goals of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261222053000 +0800" stop="20261222060000 +0800" channel="TSN 2">
+    <title lang="en">機車體驗</title>
+    <desc lang="en">戴夫·哈奇與艾蜜莉·羅伯茨在訪談摩托車愛好者、分享辛苦獲獎的技巧與技巧、查看最新自行車，以及前往北美地區一些最佳騎乘地點時，分享了他們對這項運動的熱情。</desc>
+    <category>Motorcycle</category>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222063000 +0800" channel="TSN 2">
+    <title lang="en">加拿大超級摩托車錦標賽</title>
+    <desc lang="en">來自新斯科細亞省米爾村的大西洋賽車公園。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222063000 +0800" stop="20261222070000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222073000 +0800" channel="TSN 2">
+    <title lang="en">打破藩籬</title>
+    <sub-title lang="en">The 3 Nolans</sub-title>
+    <desc lang="en">泰德·諾蘭和他的兒子布蘭登和喬丹的故事。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222080000 +0800" channel="TSN 2">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222103000 +0800" channel="TSN 2">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">騎士隊在火箭競技場的NBA例行賽中主場迎戰尼克隊。本系列賽三場比賽中，紐約隊已贏得兩場勝利，其中包括上個月在麥迪遜花園廣場以121比102獲勝。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222103000 +0800" stop="20261222110000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 40 Trick Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E10</episode-num>
+  </programme>
+  <programme start="20261222110000 +0800" stop="20261222113000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Overtime Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E14</episode-num>
+  </programme>
+  <programme start="20261222113000 +0800" stop="20261222120000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 CHL Goals</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222130000 +0800" channel="TSN 2">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222133000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222133000 +0800" stop="20261222140000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222143000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222143000 +0800" stop="20261222150000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222153000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222153000 +0800" stop="20261222160000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222163000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222163000 +0800" stop="20261222170000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222173000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222173000 +0800" stop="20261222180000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222183000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222190000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222193000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222193000 +0800" stop="20261222200000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222203000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222203000 +0800" stop="20261222210000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222213000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222213000 +0800" stop="20261222220000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222223000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222223000 +0800" stop="20261222230000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261222233000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223000000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223003000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223010000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223013000 +0800" channel="TSN 2">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">Eastern Final: Blue Bombers vs. Alouettes</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E3</episode-num>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223020000 +0800" channel="TSN 2">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">Western Final: Lions vs. Elks</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E4</episode-num>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="TSN 2">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="TSN 2">
+    <title lang="en">加拿大超級摩托車錦標賽</title>
+    <desc lang="en">來自新斯科細亞省米爾村的大西洋賽車公園。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223033000 +0800" channel="TSN 2">
+    <title lang="en">機車體驗</title>
+    <desc lang="en">戴夫·哈奇與艾蜜莉·羅伯茨在訪談摩托車愛好者、分享辛苦獲獎的技巧與技巧、查看最新自行車，以及前往北美地區一些最佳騎乘地點時，分享了他們對這項運動的熱情。</desc>
+    <category>Motorcycle</category>
+  </programme>
+  <programme start="20261223033000 +0800" stop="20261223040000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Best Individual Performances</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E28</episode-num>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223043000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Characters in Sports</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E27</episode-num>
+  </programme>
+  <programme start="20261223043000 +0800" stop="20261223050000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Goals of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223053000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Controversial Plays</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E24</episode-num>
+  </programme>
+  <programme start="20261223053000 +0800" stop="20261223060000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Bloopers of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E12</episode-num>
+  </programme>
+  <programme start="20261223060000 +0800" stop="20261223063000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Defensive Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261223063000 +0800" stop="20261223070000 +0800" channel="TSN 2">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223080000 +0800" channel="TSN 2">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223103000 +0800" channel="TSN 2">
+    <title lang="en">直播：NHL冰球</title>
+    <desc lang="en">藍衣隊在國家體育場迎戰全國冰球聯盟(NHL)的例行賽，主場迎戰加拿大人隊。蒙特婁隊在東區以18勝12敗7和第六名，幾天前在同一場冰場以5比2擊敗哥倫布隊。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223103000 +0800" stop="20261223110000 +0800" channel="TSN 2">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223110000 +0800" stop="20261223113000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 40 Trick Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E10</episode-num>
+  </programme>
+  <programme start="20261223113000 +0800" stop="20261223120000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 10 Women's World Hockey Championship Games</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261223120000 +0800" stop="20261223123000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Overtime Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E14</episode-num>
+  </programme>
+  <programme start="20261223123000 +0800" stop="20261223130000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Rivalries in Sports</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E16</episode-num>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223153000 +0800" channel="TSN 2">
+    <title lang="en">2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">第51屆賽事報導，涵蓋來自世界各地的20歲以下冰球隊。來自加拿大亞伯達省紅鹿隊和埃德蒙頓的主辦城市。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223153000 +0800" stop="20261223180000 +0800" channel="TSN 2">
+    <title lang="en">2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">第51屆賽事報導，涵蓋來自世界各地的20歲以下冰球隊。來自加拿大亞伯達省紅鹿隊和埃德蒙頓的主辦城市。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223203000 +0800" channel="TSN 2">
+    <title lang="en">2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">第51屆賽事報導，涵蓋來自世界各地的20歲以下冰球隊。來自加拿大亞伯達省紅鹿隊和埃德蒙頓的主辦城市。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223203000 +0800" stop="20261223230000 +0800" channel="TSN 2">
+    <title lang="en">2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">第51屆賽事報導，涵蓋來自世界各地的20歲以下冰球隊。來自加拿大亞伯達省紅鹿隊和埃德蒙頓的主辦城市。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224013000 +0800" channel="TSN 2">
+    <title lang="en">2027年IIHF世界青年冰球錦標賽</title>
+    <desc lang="en">來自艾伯塔省愛德蒙頓的羅傑斯廣場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224013000 +0800" stop="20261224020000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Curling Shots</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E11</episode-num>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Best and Worst Celebrations</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Comebacks of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E18</episode-num>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Mascot Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E14</episode-num>
+  </programme>
+  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top World Juniors Moments</sub-title>
+    <desc lang="en">2026年南卡羅來納州排名前十至中:世界頂尖青少年時刻。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 40 Wild and Wacky Finishes</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E8</episode-num>
+  </programme>
+  <programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Defensive Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224053000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Bloopers of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E12</episode-num>
+  </programme>
+  <programme start="20261224053000 +0800" stop="20261224060000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224070000 +0800" channel="TSN 2">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224073000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Characters in Sports</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E27</episode-num>
+  </programme>
+  <programme start="20261224073000 +0800" stop="20261224080000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Best Individual Performances</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E28</episode-num>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224083000 +0800" channel="TSN 2">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224083000 +0800" stop="20261224090000 +0800" channel="TSN 2">
+    <title lang="en">NFL比賽日</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">深入探討最新動態;每日動作中的精彩片段;訪談與分析。</desc>
+    <category>Series</category>
+    <episode-num>E54</episode-num>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224110000 +0800" channel="TSN 2">
+    <title lang="en">直播：全精英摔角：首發陣容</title>
+    <sub-title lang="en">Holiday Bash 2026</sub-title>
+    <desc lang="en">所有精英摔角運動持續為主流摔角注入新的精神、新鮮感與活力，並擁有眾多多元男女摔角選手的世界級摔角陣容。</desc>
+    <category>Series</category>
+    <episode-num>S8 E51</episode-num>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224113000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Controversial Plays</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E24</episode-num>
+  </programme>
+  <programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224130000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 100 Catches of All-Time</sub-title>
+    <desc lang="en">具備前 100 名的漁獲量。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Overdrive Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E11</episode-num>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224160000 +0800" channel="TSN 2">
+    <title lang="en">全精英摔角：首發陣容</title>
+    <sub-title lang="en">Holiday Bash 2026</sub-title>
+    <desc lang="en">皇家賭場戰役的最後一戰選手將與尼克·韋恩在三場對決中對決沃德洛和竹下康蘇克;繼週六在世界賽區舉行的階梯賽後，AEW世界錦標賽已不再空缺。</desc>
+    <category>Series</category>
+    <episode-num>S8 E51</episode-num>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224183000 +0800" channel="TSN 2">
+    <title lang="en">NBA 籃球</title>
+    <desc lang="en">灰熊隊在聯邦快遞論壇(FedExForum)的NBA例行賽中主場迎戰暴龍隊。孟菲斯隊於11月在多倫多以118比102贏得上一場比賽，灰熊隊則在系列賽最後五場比賽中拿下三場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224193000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224193000 +0800" stop="20261224200000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224213000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224213000 +0800" stop="20261224220000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="TSN 2">
+    <title lang="en">TSN 暴龍30分鐘精華</title>
+    <desc lang="en">自2026年12月23日起。</desc>
+    <category>Sports</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261225003000 +0800" stop="20261225030000 +0800" channel="TSN 2">
+    <title lang="en">NBA 籃球</title>
+    <desc lang="en">灰熊隊在聯邦快遞論壇(FedExForum)的NBA例行賽中主場迎戰暴龍隊。孟菲斯隊於11月在多倫多以118比102贏得上一場比賽，灰熊隊則在系列賽最後五場比賽中拿下三場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="TSN 2">
+    <title lang="en">Live: Peter Schrager的關鍵一天</title>
+    <desc lang="en">彼得·施拉格的每日節目將聚焦於NFL的輪替小組成員，同時還將報導其他主要體育報導。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225070000 +0800" channel="TSN 2">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">懷俄明牛仔隊(7勝5敗)在新墨西哥州碗賽的大學體育場迎戰杜蘭綠浪(6勝6敗)。懷俄明大學在兩場比賽中以10比10敗給康乃狄克大學後，以17比10落敗，而圖蘭則在以34比24敗給南佛羅里達的客場後，進入比賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225073000 +0800" channel="TSN 2">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225080000 +0800" channel="TSN 2">
+    <title lang="en">NFL比賽日</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">深入探討最新動態;每日動作中的精彩片段;訪談與分析。</desc>
+    <category>Series</category>
+    <episode-num>E54</episode-num>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225113000 +0800" channel="TSN 2">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">UNLV叛軍與聖地牙哥州立大學阿茲特克足球隊在克拉倫斯T.C.正朝體育綜合場舉行的「喜來登夏威夷碗」比賽中對決。UNLV將連續三場獲勝，而聖地牙哥州立大學則企圖打破兩場破敗的局面。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225113000 +0800" stop="20261225120000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225133000 +0800" channel="TSN 2">
+    <title lang="en">為何我們熱愛體育</title>
+    <desc lang="en">體育運動正面層面的討論。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">January Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E3</episode-num>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">February Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E7</episode-num>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225150000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">March Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E10</episode-num>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225153000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">April Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E13</episode-num>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225160000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">May Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225163000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">June Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E19</episode-num>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225170000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">July Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E21</episode-num>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">August Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E23</episode-num>
+  </programme>
+  <programme start="20261225173000 +0800" stop="20261225180000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">September Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E26</episode-num>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225183000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">October Plays of the Month</sub-title>
+    <desc lang="en">主持人介紹了2026年10月的頂尖體育時刻。</desc>
+    <category>Series</category>
+    <episode-num>E29</episode-num>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225220000 +0800" channel="TSN 2">
+    <title lang="en">Grey Cup 回顧</title>
+    <sub-title lang="en">2026: Montreal Alouettes vs. Edmonton Elks</sub-title>
+    <desc lang="en">第113屆灰盃錦標賽。自2026年11月15日起。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261226010000 +0800" channel="TSN 2">
+    <title lang="en">冰壺</title>
+    <desc lang="en">2026年2月1日。</desc>
+    <category>Sports</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226040000 +0800" channel="TSN 2">
+    <title lang="en">冰壺</title>
+    <sub-title lang="en">2026: Montana's Brier, Alberta vs. Manitoba</sub-title>
+    <desc lang="en">決賽，自2026年3月8日起。</desc>
+    <category>Series</category>
+    <episode-num>E8</episode-num>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226070000 +0800" channel="TSN 2">
+    <title lang="en">2026年國際足協世界盃</title>
+    <desc lang="en">阿根廷在紐約新澤西體育場舉行的國際足總世界盃決賽中對陣西班牙。西班牙以2比0的戰局擊敗法國，晉級決賽。里奧內爾·梅西助攻阿根廷以2比1戰勝英格蘭的致勝進球。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226080000 +0800" channel="TSN 2">
+    <title lang="en">楓葉職業摔角大亂鬥</title>
+    <sub-title lang="en">Northern Rising: Adam Copeland vs. Steve Maclin</sub-title>
+    <desc lang="en">亞當·科普蘭在與史蒂夫·麥克林的主賽事中，在楓葉花園完成了終身夢想，摔跤。</desc>
+    <category>Series</category>
+    <episode-num>E15</episode-num>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226090000 +0800" channel="TSN 2">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226113000 +0800" channel="TSN 2">
+    <title lang="en">冰球</title>
+    <desc lang="en">金質獎章。</desc>
+    <category>Sports</category>
+    <episode-num>E86</episode-num>
+  </programme>
+  <programme start="20261226113000 +0800" stop="20261226140000 +0800" channel="TSN 2">
+    <title lang="en">冰球</title>
+    <desc lang="en">金牌遊戲。</desc>
+    <category>Sports</category>
+    <episode-num>E29</episode-num>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226170000 +0800" channel="TSN 2">
+    <title lang="en">冰球</title>
+    <desc lang="en">2015年1月5日的金牌比賽。</desc>
+    <category>Sports</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226193000 +0800" channel="TSN 2">
+    <title lang="en">冰球</title>
+    <desc lang="en">金牌遊戲。自2020年1月5日起。</desc>
+    <category>Sports</category>
+    <episode-num>E1235</episode-num>
+  </programme>
+  <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="TSN 2">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top World Juniors Moments</sub-title>
+    <desc lang="en">2026年南卡羅來納州排名前十至中:世界頂尖青少年時刻。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226223000 +0800" channel="TSN 2">
+    <title lang="en">加拿大隊回顧</title>
+    <desc lang="en">加拿大隊的復古曲棍球比賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226223000 +0800" stop="20261227010000 +0800" channel="TSN 2">
+    <title lang="en">加拿大隊回顧</title>
+    <desc lang="en">準決賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261221233000 +0800" stop="20261222003000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222003000 +0800" stop="20261222013000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222013000 +0800" stop="20261222023000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222030000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222040000 +0800" channel="TSN 3">
+    <title lang="en">Live: Peter Schrager的關鍵一天</title>
+    <desc lang="en">彼得·施拉格的每日節目將聚焦於NFL的輪替小組成員，同時還將報導其他主要體育報導。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222060000 +0800" channel="TSN 3">
+    <title lang="en">NFL Live</title>
+    <desc lang="en">主持人蘿拉·拉特利奇主持了本週一節目，節目成員包括馬庫斯·斯皮爾斯、丹·奧爾洛夫斯基、米娜·基姆斯和亞當·謝夫特。這位「NFL Live」團隊在向球迷提供來自NFL所有最新消息與分析的同時，也為粉絲帶來歡樂。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222070000 +0800" channel="TSN 3">
+    <title lang="en">大學美式足球</title>
+    <desc lang="en">德州山貓隊(7勝5敗)在著名的愛達荷馬鈴薯碗賽中，與西密西根野馬隊(8勝4敗)對決。兩支球隊在最後四場比賽中共取得三場勝利。西密西根大學以28比24落敗至邁阿密，德州州立大學則以37比31敗給猶他州立大學。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222091500 +0800" channel="TSN 3">
+    <title lang="en">Live: NFL Monday Night Countdown</title>
+    <desc lang="en">深入探討週一的比賽以及對週日比賽的評價。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261222091500 +0800" stop="20261222123000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">酋長隊在阿羅黑德球場為愛國者隊舉辦NFL例行賽。堪薩斯城在敗給辛辛那提後以9比4進入比賽，而新英格蘭隊在最後一場出局時以7比6的比分落後明尼蘇達一分。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222140000 +0800" channel="TSN 3">
+    <title lang="en">直播：傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222160000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222163000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222163000 +0800" stop="20261222173000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222173000 +0800" stop="20261222183000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222193000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222193000 +0800" stop="20261222203000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222203000 +0800" stop="20261222213000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222213000 +0800" stop="20261222223000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222223000 +0800" stop="20261222233000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222233000 +0800" stop="20261223003000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223003000 +0800" stop="20261223013000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223020000 +0800" channel="TSN 3">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223030000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top World Juniors Moments</sub-title>
+    <desc lang="en">2026年南卡羅來納州排名前十至中:世界頂尖青少年時刻。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223040000 +0800" channel="TSN 3">
+    <title lang="en">Live: Peter Schrager的關鍵一天</title>
+    <desc lang="en">彼得·施拉格的每日節目將聚焦於NFL的輪替小組成員，同時還將報導其他主要體育報導。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="TSN 3">
+    <title lang="en">現場直播：NBA Today</title>
+    <desc lang="en">專家分析師對NBA各層面的深入、全面每日報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223060000 +0800" channel="TSN 3">
+    <title lang="en">NFL Live</title>
+    <desc lang="en">主持人蘿拉·拉特利奇主持了本週一節目，節目成員包括馬庫斯·斯皮爾斯、丹·奧爾洛夫斯基、米娜·基姆斯和亞當·謝夫特。這位「NFL Live」團隊在向球迷提供來自NFL所有最新消息與分析的同時，也為粉絲帶來歡樂。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261223060000 +0800" stop="20261223063000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Wacky CFL Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E11</episode-num>
+  </programme>
+  <programme start="20261223063000 +0800" stop="20261223070000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 10 Grey Cup Games</sub-title>
+    <desc lang="en">2025年南卡羅普十大灰杯賽事。</desc>
+    <category>Series</category>
+    <episode-num>E13</episode-num>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223083000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223083000 +0800" stop="20261223090000 +0800" channel="TSN 3">
+    <title lang="en">直播：溫尼伯噴射機賽前報導</title>
+    <desc lang="en">溫尼伯噴射機隊賽前報導。</desc>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261223090000 +0800" stop="20261223113000 +0800" channel="TSN 3">
+    <title lang="en">直播：NHL冰球</title>
+    <desc lang="en">納許維爾掠奪者隊在布里奇斯通體育館迎戰溫尼伯噴射機隊，參加NHL例行賽。溫尼伯隊在過去五場中，曾贏得中區勁敵之間的三場，但納許維爾隊最近以4比3的比分出賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223113000 +0800" stop="20261223123000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223123000 +0800" stop="20261223133000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223133000 +0800" stop="20261223140000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Wacky CFL Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E11</episode-num>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223160000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223220000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224020000 +0800" channel="TSN 3">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="TSN 3">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TSN 3">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224063000 +0800" channel="TSN 3">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">路易斯安那州拉金·卡瓊斯(9勝3敗)在AWM新奧爾良碗賽中，於凱撒超級巨蛋球場迎戰傑克森維爾州立大學Gamecocks(10勝3敗)。路易斯安那大學在蘭克森溫菲爾德球場已連續贏得四場勝利，而傑克森維爾州立大學則已連續三場獲勝。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224063000 +0800" stop="20261224100000 +0800" channel="TSN 3">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">UTSA Roadrunners(11勝2敗)在洛克希德·馬丁武裝部隊碗場的Amon G. Carter體育場迎戰空軍獵鷹隊(9勝3敗)。UTSA與歐文·麥考恩連續四場獲勝，而空軍則在以42比19的戰績敗給新墨西哥州後進入。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224133000 +0800" channel="TSN 3">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">自由火焰隊(11勝2敗)在弗里斯科碗球場的福特中心迎戰新墨西哥州洛博斯隊(11勝2敗)。自由隊在德肖恩·珀迪以20比17敗給傑克遜維爾州立大學後，與迪肖恩·珀迪對決，而新墨西哥州則與基弗·西布利連續三連勝。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Best Individual Performances</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E28</episode-num>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TSN 3">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225013000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Plays of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E30</episode-num>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225020000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">CFL Games of the Year</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E31</episode-num>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TSN 3">
+    <title lang="en">盧克·威爾森的電影不說謊</title>
+    <desc lang="en">由前NFL球員暨現任TSN分析師盧克·威爾森主持。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TSN 3">
+    <title lang="en">NFL比賽日</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">深入探討最新動態;每日動作中的精彩片段;訪談與分析。</desc>
+    <category>Series</category>
+    <episode-num>E54</episode-num>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="TSN 3">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TSN 3">
+    <title lang="en">現場直播：NBA Today</title>
+    <sub-title lang="en">Christmas Special</sub-title>
+    <desc lang="en">獲得來自NBA專家和協會各個角落內部人士的深入、全面報導與熱烈關注。</desc>
+    <category>Series</category>
+    <episode-num>S6</episode-num>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225070000 +0800" channel="TSN 3">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TSN 3">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225091500 +0800" channel="TSN 3">
+    <title lang="en">直播：TNF今夜</title>
+    <desc lang="en">分析今晚的對決以及聯盟周邊的最新消息。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261225091500 +0800" stop="20261225123000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">老鷹隊在林肯金融球場為德州人隊舉辦NFL例行賽。費城隊在最近10場比賽中以4比10落敗，其中休士頓隊以5比9落敗，隨後連續三場落敗。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225133000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225143000 +0800" channel="TSN 3">
+    <title lang="en">為何我們熱愛體育</title>
+    <desc lang="en">體育運動正面層面的討論。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225150000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225153000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225163000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225170000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225173000 +0800" stop="20261225183000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225203000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225203000 +0800" stop="20261225210000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225213000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225223000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="TSN 3">
+    <title lang="en">NFL比賽日</title>
+    <sub-title lang="en">Week 15</sub-title>
+    <desc lang="en">深入探討最新動態;每日動作中的精彩片段;訪談與分析。</desc>
+    <category>Series</category>
+    <episode-num>E54</episode-num>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226020000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226050000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">熊隊在士兵球場為 Packers 隊舉辦 NFL 例行賽。芝加哥隊在 11 勝 3 敗，在 NFC 積分榜上以 2 比 2 獲勝，本季早些時候以 31 比 7 擊敗了綠灣隊，球隊迎來了一支 8 勝 6 敗的球隊。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226053000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226083000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">丹佛野馬隊在米里高地的Empower球場舉辦NFL例行賽，由水牛城比爾隊主辦。在聖誕節第16週的比賽中，AFC賽區將迎戰第一和第二名。丹佛隊以11比3戰，水牛城隊則以12比2的戰局進入比賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226120000 +0800" channel="TSN 3">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">西雅圖海鷹隊在盧門球場迎戰洛杉磯公羊隊，參加第16週NFL例行賽。西雅圖隊以9比5獲勝，連續三場獲勝，而公羊隊則在本季末的NFL西區比賽中以8比6擊敗達拉斯。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="TSN 3">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226150000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226170000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226213000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226213000 +0800" stop="20261226220000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="TSN 3">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261226233000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="TSN 3">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222010000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222020000 +0800" channel="TSN 4">
+    <title lang="en">First Take</title>
+    <desc lang="en">史蒂芬·A·史密斯主持本週日上午的體育辯論節目。史密斯為他的專家提供當天熱門體育話題和雷達下新聞的專題報導。這些節目經常與資深分析師以及體育與娛樂領域的頂尖嘉賓一同參與。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222030000 +0800" channel="TSN 4">
+    <title lang="en">First Take</title>
+    <desc lang="en">史蒂芬·A·史密斯主持本週日上午的體育辯論節目。史密斯為他的專家提供當天熱門體育話題和雷達下新聞的專題報導。這些節目經常與資深分析師以及體育與娛樂領域的頂尖嘉賓一同參與。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222033000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Bloopers of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E12</episode-num>
+  </programme>
+  <programme start="20261222033000 +0800" stop="20261222040000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Defensive Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222050000 +0800" channel="TSN 4">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222070000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222083000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222083000 +0800" stop="20261222091500 +0800" channel="TSN 4">
+    <title lang="en">Live: NFL Monday Night Countdown</title>
+    <desc lang="en">深入探討週一的比賽以及對週日比賽的評價。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261222091500 +0800" stop="20261222123000 +0800" channel="TSN 4">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">酋長隊在阿羅黑德球場為愛國者隊舉辦NFL例行賽。堪薩斯城在敗給辛辛那提後以9比4進入比賽，而新英格蘭隊在最後一場出局時以7比6的比分落後明尼蘇達一分。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222140000 +0800" channel="TSN 4">
+    <title lang="en">直播：傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222160000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222170000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222180000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222190000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222200000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222220000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222230000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223010000 +0800" channel="TSN 4">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223030000 +0800" channel="TSN 4">
+    <title lang="en">First Take</title>
+    <desc lang="en">史蒂芬·A·史密斯主持本週日上午的體育辯論節目。史密斯為他的專家提供當天熱門體育話題和雷達下新聞的專題報導。這些節目經常與資深分析師以及體育與娛樂領域的頂尖嘉賓一同參與。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223030000 +0800" stop="20261223040000 +0800" channel="TSN 4">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261223040000 +0800" stop="20261223050000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA Today</title>
+    <desc lang="en">專家分析師對NBA各層面的深入、全面每日報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223050000 +0800" stop="20261223070000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223070000 +0800" stop="20261223083000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223083000 +0800" stop="20261223090000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261223090000 +0800" stop="20261223113000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">底特律活塞隊在NBA例行賽中於佩康中心對陣奧克拉荷馬城雷霆隊。奧克拉荷馬城隊在過去四場交手中，共贏得三場，其中包括今年三月主場以114比110的加時賽勝利。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223113000 +0800" stop="20261223140000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">金州勇士隊在大通中心迎戰達拉斯小牛隊，參加NBA比賽。達拉斯隊在11月以116比94贏得上一屆比賽，但金州隊在這場競爭中僅贏得了最近五場比賽中的三場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223160000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223220000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224030000 +0800" channel="TSN 4">
+    <title lang="en">First Take</title>
+    <desc lang="en">史蒂芬·A·史密斯主持本週日上午的體育辯論節目。史密斯為他的專家提供當天熱門體育話題和雷達下新聞的專題報導。這些節目經常與資深分析師以及體育與娛樂領域的頂尖嘉賓一同參與。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="TSN 4">
+    <title lang="en">加拿大超級摩托車錦標賽</title>
+    <desc lang="en">來自新斯科細亞省米爾村的大西洋賽車公園。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="TSN 4">
+    <title lang="en">機車體驗</title>
+    <desc lang="en">戴夫·哈奇與艾蜜莉·羅伯茨在訪談摩托車愛好者、分享辛苦獲獎的技巧與技巧、查看最新自行車，以及前往北美地區一些最佳騎乘地點時，分享了他們對這項運動的熱情。</desc>
+    <category>Motorcycle</category>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224050000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA Today</title>
+    <desc lang="en">專家分析師對NBA各層面的深入、全面每日報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224070000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224083000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224083000 +0800" stop="20261224090000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：暴龍比賽日</title>
+    <desc lang="en">今晚比賽的評論、統計數據、對手簡介與分析。</desc>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224113000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">灰熊隊在聯邦快遞論壇(FedExForum)的NBA例行賽中主場迎戰暴龍隊。孟菲斯隊於11月在多倫多以118比102贏得上一場比賽，灰熊隊則在系列賽最後五場比賽中拿下三場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224113000 +0800" stop="20261224123000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224133000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Bloopers of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E12</episode-num>
+  </programme>
+  <programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 40 Hail Marys</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E16</episode-num>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TSN 4">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225030000 +0800" channel="TSN 4">
+    <title lang="en">First Take</title>
+    <desc lang="en">史蒂芬·A·史密斯主持本週日上午的體育辯論節目。史密斯為他的專家提供當天熱門體育話題和雷達下新聞的專題報導。這些節目經常與資深分析師以及體育與娛樂領域的頂尖嘉賓一同參與。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="TSN 4">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225070000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TSN 4">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225091500 +0800" channel="TSN 4">
+    <title lang="en">直播：TNF今夜</title>
+    <desc lang="en">分析今晚的對決以及聯盟周邊的最新消息。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261225091500 +0800" stop="20261225123000 +0800" channel="TSN 4">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">老鷹隊在林肯金融球場為德州人隊舉辦NFL例行賽。費城隊在最近10場比賽中以4比10落敗，其中休士頓隊以5比9落敗，隨後連續三場落敗。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225133000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225153000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225160000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225163000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225173000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225173000 +0800" stop="20261225180000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225183000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225193000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225203000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225203000 +0800" stop="20261225213000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225220000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225223000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="TSN 4">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TSN 4">
+    <title lang="en">直播：First Take</title>
+    <desc lang="en">史蒂芬·A·史密斯主持本週日上午的體育辯論節目。史密斯為他的專家提供當天熱門體育話題和雷達下新聞的專題報導。這些節目經常與資深分析師以及體育與娛樂領域的頂尖嘉賓一同參與。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="TSN 4">
+    <title lang="en">直播：NBA揭幕戰</title>
+    <desc lang="en">主持人厄尼·強森與分析師沙奎爾·歐尼爾、查爾斯·巴克利和肯尼·史密斯，為觀眾做好了NBA比賽的準備，讓觀眾能在週三晚上的雙頭球比賽(以及其他精選電視轉播)前進行。客座分析師也會不時亮相。</desc>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226033000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">紐約尼克隊在麥迪遜廣場花園舉行的NBA例行賽中，主場迎戰聖安東尼奧馬刺隊。在尼克隊在NBA總冠軍賽擊敗熱刺隊數個月後，雙方在聖誕節當天再次在MSG交手。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226033000 +0800" stop="20261226060000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">波士頓塞爾提克隊在T·T·T·T·加德球場迎戰邁阿密熱火隊，參加NBA例行賽。波士頓已連續四次對陣邁阿密的比賽獲勝，其中包括4月以147比129獲勝，熱火隊在聖誕節當天抵達，希望結束比賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226083000 +0800" channel="TSN 4">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">湖人隊在 crypto.com Arena 主辦 76 人隊，參加 NBA 例行賽。洛杉磯隊在過去五場交手中贏得了四場，其中包括今年二月在本場舉行的 119 勝 115 敗的決勝。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="TSN 4">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226120000 +0800" channel="TSN 4">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">西雅圖海鷹隊在盧門球場迎戰洛杉磯公羊隊，參加第16週NFL例行賽。西雅圖隊以9比5獲勝，連續三場獲勝，而公羊隊則在本季末的NFL西區比賽中以8比6擊敗達拉斯。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226150000 +0800" channel="TSN 4">
+    <title lang="en">為何我們熱愛體育</title>
+    <desc lang="en">體育運動正面層面的討論。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226223000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226223000 +0800" stop="20261226230000 +0800" channel="TSN 4">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="TSN 4">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222010000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222013000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261222013000 +0800" stop="20261222020000 +0800" channel="TSN 5">
+    <title lang="en">機車體驗</title>
+    <desc lang="en">戴夫·哈奇與艾蜜莉·羅伯茨在訪談摩托車愛好者、分享辛苦獲獎的技巧與技巧、查看最新自行車，以及前往北美地區一些最佳騎乘地點時，分享了他們對這項運動的熱情。</desc>
+    <category>Motorcycle</category>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222023000 +0800" channel="TSN 5">
+    <title lang="en">加拿大超級摩托車錦標賽</title>
+    <desc lang="en">來自新斯科細亞省米爾村的大西洋賽車公園。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222030000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Moments of the FIFA World Cup</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E20</episode-num>
+  </programme>
+  <programme start="20261222030000 +0800" stop="20261222033000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Bloopers of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E12</episode-num>
+  </programme>
+  <programme start="20261222033000 +0800" stop="20261222040000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Defensive Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222050000 +0800" channel="TSN 5">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222070000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222083000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222083000 +0800" stop="20261222091500 +0800" channel="TSN 5">
+    <title lang="en">Live: NFL Monday Night Countdown</title>
+    <desc lang="en">深入探討週一的比賽以及對週日比賽的評價。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261222091500 +0800" stop="20261222123000 +0800" channel="TSN 5">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">酋長隊在阿羅黑德球場為愛國者隊舉辦NFL例行賽。堪薩斯城在敗給辛辛那提後以9比4進入比賽，而新英格蘭隊在最後一場出局時以7比6的比分落後明尼蘇達一分。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222140000 +0800" channel="TSN 5">
+    <title lang="en">直播：傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222140000 +0800" stop="20261222150000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222160000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261222160000 +0800" stop="20261222170000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222180000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222190000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222200000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222210000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222210000 +0800" stop="20261222220000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222220000 +0800" stop="20261222230000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261222230000 +0800" stop="20261223000000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223000000 +0800" stop="20261223010000 +0800" channel="TSN 5">
+    <title lang="en">傑・翁賴特體育中心</title>
+    <desc lang="en">最新的配樂與精彩片段，主持人傑伊·歐瑞特。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261223010000 +0800" stop="20261223013000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Coaches Gone Wild</sub-title>
+    <desc lang="en">2024年南卡羅萊納州十大十大最佳教練:教練瘋狂奔馳。</desc>
+    <category>Series</category>
+    <episode-num>E3</episode-num>
+  </programme>
+  <programme start="20261223013000 +0800" stop="20261223020000 +0800" channel="TSN 5">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261223020000 +0800" stop="20261223023000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261223023000 +0800" stop="20261223060000 +0800" channel="TSN 5">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">邁阿密紅鷹隊在波多黎各巴亞蒙的胡安·拉蒙·盧布里埃爾體育場對上德拉瓦州戰鬥藍雞隊。美國理馬隊的角逐邁阿密隊，在首屆波多黎各盃季後賽中，對陣美國德拉瓦隊的C-USA球隊，戰績為8勝4敗。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223060000 +0800" stop="20261223093000 +0800" channel="TSN 5">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">喬治亞南方老鷹隊(9勝4敗)在史塔格納治癒碗賽場的阿克里瑟彈跳屋球場與托萊多火箭隊(11勝2敗)交戰。這是兩隊首次交火，由阿達提·達布斯率領托萊多，麥克斯·強森擔任喬治亞南方隊主播。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223093000 +0800" stop="20261223130000 +0800" channel="TSN 5">
+    <title lang="en">直播：大學美式足球</title>
+    <desc lang="en">亞利桑那州太陽魔鬼隊在雷迪安科技獨立盃中迎來華盛頓哈士奇隊。在以42比21敗給亞利桑那州的比分中，亞利桑那州立大學以6比6擊敗華盛頓隊，以33比27擊敗奧勒岡大學，以8比4擊敗華盛頓隊。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261223130000 +0800" stop="20261223133000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223133000 +0800" stop="20261223140000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Tennis Shots of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E4</episode-num>
+  </programme>
+  <programme start="20261223140000 +0800" stop="20261223150000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223150000 +0800" stop="20261223160000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223160000 +0800" stop="20261223170000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223170000 +0800" stop="20261223180000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223180000 +0800" stop="20261223190000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223190000 +0800" stop="20261223200000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223210000 +0800" stop="20261223220000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223220000 +0800" stop="20261223230000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261223230000 +0800" stop="20261224000000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224010000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224020000 +0800" channel="TSN 5">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Fan Moments</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E13</episode-num>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Saves of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E17</episode-num>
+  </programme>
+  <programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="TSN 5">
+    <title lang="en">加拿大超級摩托車錦標賽</title>
+    <desc lang="en">來自新斯科細亞省米爾村的大西洋賽車公園。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="TSN 5">
+    <title lang="en">機車體驗</title>
+    <desc lang="en">戴夫·哈奇與艾蜜莉·羅伯茨在訪談摩托車愛好者、分享辛苦獲獎的技巧與技巧、查看最新自行車，以及前往北美地區一些最佳騎乘地點時，分享了他們對這項運動的熱情。</desc>
+    <category>Motorcycle</category>
+  </programme>
+  <programme start="20261224040000 +0800" stop="20261224050000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：NBA Today</title>
+    <desc lang="en">專家分析師對NBA各層面的深入、全面每日報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224050000 +0800" stop="20261224070000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224080000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224103000 +0800" channel="TSN 5">
+    <title lang="en">直播：PWHL 女子冰球</title>
+    <desc lang="en">來自安大略省卡納塔的加拿大輪胎中心。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224103000 +0800" stop="20261224110000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224113000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">灰熊隊在聯邦快遞論壇(FedExForum)的NBA例行賽中主場迎戰暴龍隊。孟菲斯隊於11月在多倫多以118比102贏得上一場比賽，灰熊隊則在系列賽最後五場比賽中拿下三場。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261224113000 +0800" stop="20261224123000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 10 Women's World Hockey Championship Games</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224133000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top 50 Defensive Plays of All-Time</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E9</episode-num>
+  </programme>
+  <programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Best Individual Performances</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E28</episode-num>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TSN 5">
+    <title lang="en">體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225013000 +0800" channel="TSN 5">
+    <title lang="en">STIHL Timbersports</title>
+    <sub-title lang="en">2025 World Championship: Men's Individual</sub-title>
+    <desc lang="en">展示全球頂尖的伐木工人，在六項賽事中相互競爭。</desc>
+    <category>Series</category>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225020000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TSN 5">
+    <title lang="en">機車體驗</title>
+    <desc lang="en">戴夫·哈奇與艾蜜莉·羅伯茨在訪談摩托車愛好者、分享辛苦獲獎的技巧與技巧、查看最新自行車，以及前往北美地區一些最佳騎乘地點時，分享了他們對這項運動的熱情。</desc>
+    <category>Motorcycle</category>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TSN 5">
+    <title lang="en">加拿大超級摩托車錦標賽</title>
+    <desc lang="en">來自新斯科細亞省米爾村的大西洋賽車公園。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="TSN 5">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：NBA Today</title>
+    <sub-title lang="en">Christmas Special</sub-title>
+    <desc lang="en">獲得來自NBA專家和協會各個角落內部人士的深入、全面報導與熱烈關注。</desc>
+    <category>Series</category>
+    <episode-num>S6</episode-num>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225070000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：OverDrive</title>
+    <desc lang="en">專家分析當天最重要的體育報導。</desc>
+    <category>Sports talk</category>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TSN 5">
+    <title lang="en">直播：體育中心</title>
+    <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225091500 +0800" channel="TSN 5">
+    <title lang="en">直播：TNF今夜</title>
+    <desc lang="en">分析今晚的對決以及聯盟周邊的最新消息。</desc>
+    <category>Football</category>
+  </programme>
+  <programme start="20261225091500 +0800" stop="20261225123000 +0800" channel="TSN 5">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">老鷹隊在林肯金融球場為德州人隊舉辦NFL例行賽。費城隊在最近10場比賽中以4比10落敗，其中休士頓隊以5比9落敗，隨後連續三場落敗。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225133000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225153000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225160000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225163000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225173000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225173000 +0800" stop="20261225180000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225183000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225193000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225203000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225203000 +0800" stop="20261225213000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225220000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225223000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="TSN 5">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TSN 5">
+    <title lang="en">加拿大高爾夫談話</title>
+    <sub-title lang="en">Year in Review</sub-title>
+    <desc lang="en">TSN的馬克·澤奇諾與鮑勃·威克斯談論高爾夫世界的新聞。</desc>
+    <category>Series</category>
+    <episode-num>E6</episode-num>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="TSN 5">
+    <title lang="en">為何我們熱愛體育</title>
+    <desc lang="en">體育運動正面層面的討論。</desc>
+    <category>Series</category>
+    <episode-num>E1</episode-num>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226033000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">紐約尼克隊在麥迪遜廣場花園舉行的NBA例行賽中，主場迎戰聖安東尼奧馬刺隊。在尼克隊在NBA總冠軍賽擊敗熱刺隊數個月後，雙方在聖誕節當天再次在MSG交手。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226033000 +0800" stop="20261226060000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">波士頓塞爾提克隊在T·T·T·T·加德球場迎戰邁阿密熱火隊，參加NBA例行賽。波士頓已連續四次對陣邁阿密的比賽獲勝，其中包括4月以147比129獲勝，熱火隊在聖誕節當天抵達，希望結束比賽。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226083000 +0800" channel="TSN 5">
+    <title lang="en">現場直播：NBA 籃球賽</title>
+    <desc lang="en">湖人隊在 crypto.com Arena 主辦 76 人隊，參加 NBA 例行賽。洛杉磯隊在過去五場交手中贏得了四場，其中包括今年二月在本場舉行的 119 勝 115 敗的決勝。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="TSN 5">
+    <title lang="en">直播：NFL聖誕節賽前報導</title>
+    <desc lang="en">NFL 美式足球賽賽前報導。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226120000 +0800" channel="TSN 5">
+    <title lang="en">直播：NFL美式足球</title>
+    <desc lang="en">西雅圖海鷹隊在盧門球場迎戰洛杉磯公羊隊，參加第16週NFL例行賽。西雅圖隊以9比5獲勝，連續三場獲勝，而公羊隊則在本季末的NFL西區比賽中以8比6擊敗達拉斯。</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="TSN 5">
+    <title lang="en">30分鐘CFL季後賽精華</title>
+    <sub-title lang="en">2026 Grey Cup</sub-title>
+    <desc lang="en">CFL季後賽比賽的重播縮短。</desc>
+    <category>Series</category>
+    <episode-num>E5</episode-num>
+  </programme>
+  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">November Plays of the Month</sub-title>
+    <desc lang="en">體育界最優秀與最差的。</desc>
+    <category>Series</category>
+    <episode-num>E32</episode-num>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226150000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226170000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226213000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226213000 +0800" stop="20261226220000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="TSN 5">
+    <title lang="en">IIHF世界青年冰球錦標賽預告節目</title>
+    <desc lang="en">展望即將在紅鹿隊和艾伯塔省埃德蒙頓舉行的國際冰球總會世界青年錦標賽。</desc>
+    <category>Special</category>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261226233000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Plays of the Year</sub-title>
+    <desc lang="en">2026年的頂尖比賽。</desc>
+    <category>Series</category>
+    <episode-num>E35</episode-num>
+  </programme>
+  <programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="TSN 5">
+    <title lang="en">SC</title>
+    <sub-title lang="en">Top Games of the Year</sub-title>
+    <desc lang="en">2026年最佳遊戲。</desc>
+    <category>Series</category>
+    <episode-num>E34</episode-num>
   </programme>
   </tv>
