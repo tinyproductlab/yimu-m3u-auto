@@ -845,11 +845,11 @@ https://iptv.yang-1989.xyz/hk/ytgwmt.m3u8
 https://iptv.yang-1989.xyz/hk/dbdrxy.m3u8
 #EXTINF:-1 tvg-id="鳳凰衛視香港台" tvg-name="鳳凰衛視香港台" tvg-logo="https://iptv.yang-1989.xyz/logo/凤凰香港台.webp" group-title="•香港「Relay」",鳳凰衛視·香港「72小时回看」
 https://iptv.yang-1989.xyz/hk/6ey7j9.m3u8
-#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 1「Relay」
+#EXTINF:-1 tvg-id="CAZETV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 1「Relay」
 https://iptv.yang-1989.xyz/sprt/2zh9dc.m3u8
-#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 2「Relay」
+#EXTINF:-1 tvg-id="CAZETV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 2「Relay」
 https://iptv.yang-1989.xyz/sprt/4kb6qw.m3u8
-#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 3「Relay」
+#EXTINF:-1 tvg-id="CAZETV" tvg-name="CazéTV" tvg-logo="https://iptv.yang-1989.xyz/logo/CazéTV.webp" group-title="•體育「Relay」",CazéTV 3「Relay」
 https://iptv.yang-1989.xyz/sprt/jj9fq5.m3u8
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" tvg-logo="https://iptv.yang-1989.xyz/logo/Eurosport%201.webp" group-title="•體育「Relay」",Eurosport 1「Relay」
 https://iptv.yang-1989.xyz/sprt/zpz75x.m3u8

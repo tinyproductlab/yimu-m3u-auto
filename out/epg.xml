@@ -431,7 +431,7 @@
     <display-name>TSN 5</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/TSN%205.webp" />
   </channel>
-  <channel id="CazéTV">
+  <channel id="CAZETV">
     <display-name>CazéTV</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/CazéTV.webp" />
   </channel>
@@ -4162,10 +4162,13 @@
   <programme start="20261226004200 +0800" stop="20261226014200 +0800" channel="CCTV2">
     <title lang="zh">一槌定音</title>
   </programme>
-  <programme start="20261226014200 +0800" stop="20261226022600 +0800" channel="CCTV2">
+  <programme start="20261226014200 +0800" stop="20261226022700 +0800" channel="CCTV2">
     <title lang="zh">对话</title>
   </programme>
   <programme start="20261226022600 +0800" stop="20261226025000 +0800" channel="CCTV2">
+    <title lang="zh">精品财经纪录:崂山(4)</title>
+  </programme>
+  <programme start="20261226022700 +0800" stop="20261226025000 +0800" channel="CCTV2">
     <title lang="zh">精品财经纪录:崂山(4)</title>
   </programme>
   <programme start="20261226025000 +0800" stop="20261226025400 +0800" channel="CCTV2">
@@ -4183,10 +4186,13 @@
   <programme start="20261226043300 +0800" stop="20261226050100 +0800" channel="CCTV2">
     <title lang="zh">回家吃饭</title>
   </programme>
-  <programme start="20261226050100 +0800" stop="20261226053200 +0800" channel="CCTV2">
+  <programme start="20261226050100 +0800" stop="20261226053300 +0800" channel="CCTV2">
     <title lang="zh">消费新主张</title>
   </programme>
   <programme start="20261226053200 +0800" stop="20261226055700 +0800" channel="CCTV2">
+    <title lang="zh">解码财经</title>
+  </programme>
+  <programme start="20261226053300 +0800" stop="20261226055700 +0800" channel="CCTV2">
     <title lang="zh">解码财经</title>
   </programme>
   <programme start="20261226055700 +0800" stop="20261226055800 +0800" channel="CCTV2">
@@ -55030,7 +55036,7 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
     <episode-num>E32</episode-num>
   </programme>
   <programme start="20261225190000 +0800" stop="20261225220000 +0800" channel="TSN 2">
-    <title lang="en">Grey Cup 回顧</title>
+    <title lang="en">格雷盃回顧</title>
     <sub-title lang="en">2026: Montreal Alouettes vs. Edmonton Elks</sub-title>
     <desc lang="en">第113屆灰盃錦標賽。自2026年11月15日起。</desc>
     <category>Series</category>
@@ -57184,5 +57190,26 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
     <title lang="en">體育中心</title>
     <desc lang="en">TSN的旗艦節目提供來自體育界的新聞、亮點、分析與訪談。</desc>
     <category>News</category>
+  </programme>
+  <programme start="20261226110000 +0800" stop="20261226170000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226230000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227050000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227110000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
+  </programme>
+  <programme start="20261227110000 +0800" stop="20261227170000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227230000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
+  </programme>
+  <programme start="20261227230000 +0800" stop="20261228020000 +0800" channel="CAZETV">
+    <title lang="zh">CazéTV · 节目待公布</title>
   </programme>
   </tv>
