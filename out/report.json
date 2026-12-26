@@ -21,11 +21,11 @@
       "degraded_cache": false
     }
   },
-  "generated_at": "2026-12-26 13:14:34 UTC",
+  "generated_at": "2026-12-26 21:55:24 UTC",
   "deduped": 1295,
   "final": 1295,
   "epg": {
     "channels": 109,
-    "programmes": 16705
+    "programmes": 16905
   }
 }
