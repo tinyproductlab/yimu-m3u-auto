@@ -387,6 +387,30 @@
     <display-name>CINEMAX</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/CINEMAX.webp" />
   </channel>
+  <channel id="Eurosport 1">
+    <display-name>Eurosport 1</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/Eurosport%201.webp" />
+  </channel>
+  <channel id="Eurosport 2">
+    <display-name>Eurosport 2</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/Eurosport%202.webp" />
+  </channel>
+  <channel id="TNT Sports 1">
+    <display-name>TNT Sports 1</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TNT%20Sports%201.webp" />
+  </channel>
+  <channel id="TNT Sports 2">
+    <display-name>TNT Sports 2</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TNT%20Sports%202.webp" />
+  </channel>
+  <channel id="TNT Sports 3">
+    <display-name>TNT Sports 3</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TNT%20Sports%203.webp" />
+  </channel>
+  <channel id="TNT Sports 4">
+    <display-name>TNT Sports 4</display-name>
+    <icon src="https://iptv.yang-1989.xyz/logo/TNT%20Sports%204.webp" />
+  </channel>
   <channel id="TSN 1">
     <display-name>TSN 1</display-name>
     <icon src="https://iptv.yang-1989.xyz/logo/TSN%201.webp" />
@@ -822,7 +846,7 @@
   <programme start="20261227223500 +0800" stop="20261227225000 +0800" channel="睛彩广场舞">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261227225000 +0800" stop="20261228000000 +0800" channel="睛彩广场舞">
+  <programme start="20261227225000 +0800" stop="20261228001000 +0800" channel="睛彩广场舞">
     <title lang="zh">户外探险</title>
   </programme>
   <programme start="20261223000000 +0800" stop="20261223000100 +0800" channel="睛彩少年">
@@ -1362,7 +1386,7 @@
   <programme start="20261227230000 +0800" stop="20261227231000 +0800" channel="睛彩少年">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261227231000 +0800" stop="20261228000100 +0800" channel="睛彩少年">
+  <programme start="20261227231000 +0800" stop="20261228000000 +0800" channel="睛彩少年">
     <title lang="zh">青少年健身课</title>
   </programme>
   <programme start="20261222232000 +0800" stop="20261223010000 +0800" channel="睛彩竞技">
@@ -1896,7 +1920,7 @@
   <programme start="20261227212500 +0800" stop="20261227213000 +0800" channel="睛彩竞技">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261227213000 +0800" stop="20261228000000 +0800" channel="睛彩竞技">
+  <programme start="20261227213000 +0800" stop="20261228001000 +0800" channel="睛彩竞技">
     <title lang="zh">英超赛场:2026/2027英超第17轮</title>
   </programme>
   <programme start="20261223000000 +0800" stop="20261223001000 +0800" channel="睛彩篮球">
@@ -2409,7 +2433,7 @@
   <programme start="20261227213500 +0800" stop="20261227214500 +0800" channel="睛彩篮球">
     <title lang="zh">频道宣传</title>
   </programme>
-  <programme start="20261227214500 +0800" stop="20261228001000 +0800" channel="睛彩篮球">
+  <programme start="20261227214500 +0800" stop="20261228000000 +0800" channel="睛彩篮球">
     <title lang="zh">小众项目</title>
   </programme>
   <programme start="20261223000500 +0800" stop="20261223020500 +0800" channel="咪咕体育">
@@ -3430,7 +3454,7 @@
   <programme start="20261225193955 +0800" stop="20261225200800 +0800" channel="CCTV1">
     <title lang="zh">焦点访谈</title>
   </programme>
-  <programme start="20261225200800 +0800" stop="20261225204500 +0800" channel="CCTV1">
+  <programme start="20261225200800 +0800" stop="20261225210400 +0800" channel="CCTV1">
     <title lang="zh">尺牍情深-习近平书信里的故事</title>
   </programme>
   <programme start="20261225204500 +0800" stop="20261225210400 +0800" channel="CCTV1">
@@ -4598,7 +4622,7 @@
     <title lang="zh">全民畅舞(35)</title>
   </programme>
   <programme start="20261225170100 +0800" stop="20261225180400 +0800" channel="CCTV3">
-    <title lang="zh">综艺喜乐汇</title>
+    <title lang="zh">爱笑时光机</title>
   </programme>
   <programme start="20261225180400 +0800" stop="20261225193000 +0800" channel="CCTV3">
     <title lang="zh">越战越勇</title>
@@ -4639,8 +4663,11 @@
   <programme start="20261226061400 +0800" stop="20261226063500 +0800" channel="CCTV3">
     <title lang="zh">文化十分</title>
   </programme>
-  <programme start="20261226063500 +0800" stop="20261226074400 +0800" channel="CCTV3">
+  <programme start="20261226063500 +0800" stop="20261226074200 +0800" channel="CCTV3">
     <title lang="zh">跟着春晚游中国宜宾篇(3)</title>
+  </programme>
+  <programme start="20261226074200 +0800" stop="20261226095500 +0800" channel="CCTV3">
+    <title lang="zh">中国唱将</title>
   </programme>
   <programme start="20261226074400 +0800" stop="20261226095500 +0800" channel="CCTV3">
     <title lang="zh">中国唱将</title>
@@ -4660,20 +4687,32 @@
   <programme start="20261226160700 +0800" stop="20261226171200 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
-  <programme start="20261226171200 +0800" stop="20261226184800 +0800" channel="CCTV3">
+  <programme start="20261226171200 +0800" stop="20261226184600 +0800" channel="CCTV3">
     <title lang="zh">越战越勇</title>
+  </programme>
+  <programme start="20261226184600 +0800" stop="20261226193000 +0800" channel="CCTV3">
+    <title lang="zh">诗酒又一春(6)</title>
   </programme>
   <programme start="20261226184800 +0800" stop="20261226193000 +0800" channel="CCTV3">
     <title lang="zh">诗酒又一春(6)</title>
   </programme>
-  <programme start="20261226193000 +0800" stop="20261226205800 +0800" channel="CCTV3">
+  <programme start="20261226193000 +0800" stop="20261226205400 +0800" channel="CCTV3">
     <title lang="zh">开门迎春晚</title>
+  </programme>
+  <programme start="20261226205400 +0800" stop="20261226223100 +0800" channel="CCTV3">
+    <title lang="zh">笑有新生</title>
   </programme>
   <programme start="20261226205800 +0800" stop="20261226224000 +0800" channel="CCTV3">
     <title lang="zh">笑有新生</title>
   </programme>
+  <programme start="20261226223100 +0800" stop="20261226230900 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇:多彩少年(8)</title>
+  </programme>
   <programme start="20261226224000 +0800" stop="20261226231700 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇:多彩少年(8)</title>
+  </programme>
+  <programme start="20261226230900 +0800" stop="20261226235500 +0800" channel="CCTV3">
+    <title lang="zh">大河之水(19)</title>
   </programme>
   <programme start="20261226231700 +0800" stop="20261226231800 +0800" channel="CCTV3">
     <title lang="zh">笑有新生</title>
@@ -4681,26 +4720,47 @@
   <programme start="20261226231800 +0800" stop="20261226235959 +0800" channel="CCTV3">
     <title lang="zh">大河之水(19)</title>
   </programme>
-  <programme start="20261227000000 +0800" stop="20261227000400 +0800" channel="CCTV3">
-    <title lang="zh">大河之水(19)</title>
+  <programme start="20261226235500 +0800" stop="20261226235959 +0800" channel="CCTV3">
+    <title lang="zh">大河之水(20)</title>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227004100 +0800" channel="CCTV3">
+    <title lang="zh">大河之水(20)</title>
   </programme>
   <programme start="20261227000400 +0800" stop="20261227005000 +0800" channel="CCTV3">
     <title lang="zh">大河之水(20)</title>
   </programme>
+  <programme start="20261227004100 +0800" stop="20261227012700 +0800" channel="CCTV3">
+    <title lang="zh">大河之水(21)</title>
+  </programme>
   <programme start="20261227005000 +0800" stop="20261227013600 +0800" channel="CCTV3">
     <title lang="zh">大河之水(21)</title>
   </programme>
+  <programme start="20261227012700 +0800" stop="20261227021700 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇</title>
+  </programme>
   <programme start="20261227013600 +0800" stop="20261227022600 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇</title>
+  </programme>
+  <programme start="20261227021700 +0800" stop="20261227030700 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
   <programme start="20261227022600 +0800" stop="20261227031600 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇</title>
   </programme>
+  <programme start="20261227030700 +0800" stop="20261227042400 +0800" channel="CCTV3">
+    <title lang="zh">全民畅舞(20)</title>
+  </programme>
   <programme start="20261227031600 +0800" stop="20261227043300 +0800" channel="CCTV3">
     <title lang="zh">全民畅舞(20)</title>
   </programme>
+  <programme start="20261227042400 +0800" stop="20261227051800 +0800" channel="CCTV3">
+    <title lang="zh">远山之约蜀山篇(2)</title>
+  </programme>
   <programme start="20261227043300 +0800" stop="20261227053400 +0800" channel="CCTV3">
     <title lang="zh">国音正青春(4)</title>
+  </programme>
+  <programme start="20261227051800 +0800" stop="20261227064400 +0800" channel="CCTV3">
+    <title lang="zh">CMG冬日歌会:湖南双牌站</title>
   </programme>
   <programme start="20261227053400 +0800" stop="20261227063500 +0800" channel="CCTV3">
     <title lang="zh">中国唱将:落地遴选(2)</title>
@@ -4708,16 +4768,31 @@
   <programme start="20261227063500 +0800" stop="20261227071100 +0800" channel="CCTV3">
     <title lang="zh">综艺喜乐汇:多彩少年(12)</title>
   </programme>
+  <programme start="20261227064400 +0800" stop="20261227072000 +0800" channel="CCTV3">
+    <title lang="zh">综艺喜乐汇:多彩少年(12)</title>
+  </programme>
   <programme start="20261227071100 +0800" stop="20261227082400 +0800" channel="CCTV3">
+    <title lang="zh">新花路放-最美的心愿之旅(12)</title>
+  </programme>
+  <programme start="20261227072000 +0800" stop="20261227083300 +0800" channel="CCTV3">
     <title lang="zh">新花路放-最美的心愿之旅(12)</title>
   </programme>
   <programme start="20261227082400 +0800" stop="20261227095200 +0800" channel="CCTV3">
     <title lang="zh">越战越勇</title>
   </programme>
+  <programme start="20261227083300 +0800" stop="20261227100100 +0800" channel="CCTV3">
+    <title lang="zh">越战越勇</title>
+  </programme>
   <programme start="20261227095200 +0800" stop="20261227113500 +0800" channel="CCTV3">
     <title lang="zh">笑有新生</title>
   </programme>
+  <programme start="20261227100100 +0800" stop="20261227113900 +0800" channel="CCTV3">
+    <title lang="zh">笑有新生</title>
+  </programme>
   <programme start="20261227113500 +0800" stop="20261227131200 +0800" channel="CCTV3">
+    <title lang="zh">开门迎春晚</title>
+  </programme>
+  <programme start="20261227113900 +0800" stop="20261227131200 +0800" channel="CCTV3">
     <title lang="zh">开门迎春晚</title>
   </programme>
   <programme start="20261227131200 +0800" stop="20261227152600 +0800" channel="CCTV3">
@@ -4738,13 +4813,19 @@
   <programme start="20261227205500 +0800" stop="20261227222100 +0800" channel="CCTV3">
     <title lang="zh">此生要去的100个地方Ⅱ(9)</title>
   </programme>
-  <programme start="20261227222100 +0800" stop="20261227230300 +0800" channel="CCTV3">
-    <title lang="zh">诗酒又一春(6)</title>
+  <programme start="20261227222100 +0800" stop="20261227230500 +0800" channel="CCTV3">
+    <title lang="zh">诗酒又一春(4)</title>
   </programme>
   <programme start="20261227230300 +0800" stop="20261227234900 +0800" channel="CCTV3">
     <title lang="zh">大河之水(22)</title>
   </programme>
+  <programme start="20261227230500 +0800" stop="20261227235100 +0800" channel="CCTV3">
+    <title lang="zh">大河之水(22)</title>
+  </programme>
   <programme start="20261227234900 +0800" stop="20261227235959 +0800" channel="CCTV3">
+    <title lang="zh">大河之水(23)</title>
+  </programme>
+  <programme start="20261227235100 +0800" stop="20261227235959 +0800" channel="CCTV3">
     <title lang="zh">大河之水(23)</title>
   </programme>
   <programme start="20261223000000 +0800" stop="20261223003600 +0800" channel="CCTV4">
@@ -5222,22 +5303,40 @@
     <title lang="zh">中国新闻</title>
   </programme>
   <programme start="20261226130400 +0800" stop="20261226133400 +0800" channel="CCTV4">
-    <title lang="zh">华人故事</title>
+    <title lang="zh">藏不住的好去处(1)</title>
   </programme>
-  <programme start="20261226133400 +0800" stop="20261226142100 +0800" channel="CCTV4">
+  <programme start="20261226133400 +0800" stop="20261226140600 +0800" channel="CCTV4">
+    <title lang="zh">藏不住的好去处(2)</title>
+  </programme>
+  <programme start="20261226140600 +0800" stop="20261226145200 +0800" channel="CCTV4">
     <title lang="zh">滹沱儿女(25)</title>
   </programme>
   <programme start="20261226142100 +0800" stop="20261226150700 +0800" channel="CCTV4">
     <title lang="zh">滹沱儿女(26)</title>
   </programme>
+  <programme start="20261226145200 +0800" stop="20261226153900 +0800" channel="CCTV4">
+    <title lang="zh">滹沱儿女(26)</title>
+  </programme>
   <programme start="20261226150700 +0800" stop="20261226155600 +0800" channel="CCTV4">
+    <title lang="zh">滹沱儿女(27)</title>
+  </programme>
+  <programme start="20261226153900 +0800" stop="20261226162800 +0800" channel="CCTV4">
     <title lang="zh">滹沱儿女(27)</title>
   </programme>
   <programme start="20261226155600 +0800" stop="20261226164200 +0800" channel="CCTV4">
     <title lang="zh">滹沱儿女(28)</title>
   </programme>
+  <programme start="20261226162800 +0800" stop="20261226165700 +0800" channel="CCTV4">
+    <title lang="zh">华人故事</title>
+  </programme>
   <programme start="20261226164200 +0800" stop="20261226173000 +0800" channel="CCTV4">
     <title lang="zh">铁道风云(1)</title>
+  </programme>
+  <programme start="20261226165700 +0800" stop="20261226171300 +0800" channel="CCTV4">
+    <title lang="zh">平凡匠心</title>
+  </programme>
+  <programme start="20261226171300 +0800" stop="20261226180000 +0800" channel="CCTV4">
+    <title lang="zh">中国美食大会Ⅲ(1)</title>
   </programme>
   <programme start="20261226173000 +0800" stop="20261226174400 +0800" channel="CCTV4">
     <title lang="zh">平凡匠心</title>
@@ -5362,20 +5461,35 @@
   <programme start="20261227120000 +0800" stop="20261227130400 +0800" channel="CCTV4">
     <title lang="zh">中国新闻</title>
   </programme>
-  <programme start="20261227130400 +0800" stop="20261227133200 +0800" channel="CCTV4">
-    <title lang="zh">中国缘</title>
+  <programme start="20261227130400 +0800" stop="20261227133400 +0800" channel="CCTV4">
+    <title lang="zh">藏不住的好去处(3)</title>
   </programme>
   <programme start="20261227133200 +0800" stop="20261227142000 +0800" channel="CCTV4">
     <title lang="zh">铁道风云(2)</title>
   </programme>
+  <programme start="20261227133400 +0800" stop="20261227140600 +0800" channel="CCTV4">
+    <title lang="zh">藏不住的好去处(4)</title>
+  </programme>
+  <programme start="20261227140600 +0800" stop="20261227145400 +0800" channel="CCTV4">
+    <title lang="zh">滹沱儿女(28)</title>
+  </programme>
   <programme start="20261227142000 +0800" stop="20261227150800 +0800" channel="CCTV4">
     <title lang="zh">铁道风云(3)</title>
+  </programme>
+  <programme start="20261227145400 +0800" stop="20261227154200 +0800" channel="CCTV4">
+    <title lang="zh">铁道风云(1)</title>
   </programme>
   <programme start="20261227150800 +0800" stop="20261227155500 +0800" channel="CCTV4">
     <title lang="zh">铁道风云(4)</title>
   </programme>
+  <programme start="20261227154200 +0800" stop="20261227163000 +0800" channel="CCTV4">
+    <title lang="zh">铁道风云(2)</title>
+  </programme>
   <programme start="20261227155500 +0800" stop="20261227164200 +0800" channel="CCTV4">
     <title lang="zh">铁道风云(5)</title>
+  </programme>
+  <programme start="20261227163000 +0800" stop="20261227170000 +0800" channel="CCTV4">
+    <title lang="zh">中国缘</title>
   </programme>
   <programme start="20261227164200 +0800" stop="20261227170000 +0800" channel="CCTV4">
     <title lang="zh">平凡匠心</title>
@@ -5926,14 +6040,14 @@
   <programme start="20261225180400 +0800" stop="20261225182900 +0800" channel="CCTV5PLUS">
     <title lang="zh">短道速滑世界巡回赛韩国首尔站</title>
   </programme>
-  <programme start="20261225182900 +0800" stop="20261225193000 +0800" channel="CCTV5PLUS">
+  <programme start="20261225182900 +0800" stop="20261225193400 +0800" channel="CCTV5PLUS">
     <title lang="zh">华彩2026:CMG体育记忆(4)</title>
   </programme>
   <programme start="20261225193000 +0800" stop="20261225214600 +0800" channel="CCTV5PLUS">
     <title lang="zh">CBA第18轮:上海久事-山东高速</title>
   </programme>
-  <programme start="20261225193400 +0800" stop="20261225203500 +0800" channel="CCTV5PLUS">
-    <title lang="zh">华彩2026:CMG体育记忆(4)</title>
+  <programme start="20261225193400 +0800" stop="20261225214600 +0800" channel="CCTV5PLUS">
+    <title lang="zh">CBA第18轮:上海久事-山东高速</title>
   </programme>
   <programme start="20261225203500 +0800" stop="20261225220600 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026/2027赛季斯诺克国际锦标赛</title>
@@ -6046,17 +6160,29 @@
   <programme start="20261227123100 +0800" stop="20261227140200 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026年ATP年终总决赛决赛</title>
   </programme>
-  <programme start="20261227140200 +0800" stop="20261227143200 +0800" channel="CCTV5PLUS">
+  <programme start="20261227140200 +0800" stop="20261227143000 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026国际篮联三人篮球世界巡回赛</title>
+  </programme>
+  <programme start="20261227143000 +0800" stop="20261227153000 +0800" channel="CCTV5PLUS">
+    <title lang="zh">中国台球俱乐部职业联赛总决赛</title>
   </programme>
   <programme start="20261227143200 +0800" stop="20261227153300 +0800" channel="CCTV5PLUS">
     <title lang="zh">短道速滑世界巡回赛韩国首尔站</title>
   </programme>
+  <programme start="20261227153000 +0800" stop="20261227163000 +0800" channel="CCTV5PLUS">
+    <title lang="zh">中国台球俱乐部职业联赛总决赛</title>
+  </programme>
   <programme start="20261227153300 +0800" stop="20261227163400 +0800" channel="CCTV5PLUS">
     <title lang="zh">2026年世界羽联世界巡回赛总决赛</title>
   </programme>
+  <programme start="20261227163000 +0800" stop="20261227170500 +0800" channel="CCTV5PLUS">
+    <title lang="zh">中国台球俱乐部职业联赛总决赛</title>
+  </programme>
   <programme start="20261227163400 +0800" stop="20261227180500 +0800" channel="CCTV5PLUS">
     <title lang="zh">花样滑冰大奖赛总决赛双人滑</title>
+  </programme>
+  <programme start="20261227170500 +0800" stop="20261227180500 +0800" channel="CCTV5PLUS">
+    <title lang="zh">2026年世界羽联世界巡回赛总决赛</title>
   </programme>
   <programme start="20261227180500 +0800" stop="20261227193500 +0800" channel="CCTV5PLUS">
     <title lang="zh">CBA第18轮:北京首钢-广东东阳光</title>
@@ -7027,10 +7153,13 @@
   <programme start="20261225193300 +0800" stop="20261225200300 +0800" channel="CCTV7">
     <title lang="zh">军事报道</title>
   </programme>
-  <programme start="20261225200300 +0800" stop="20261225200900 +0800" channel="CCTV7">
+  <programme start="20261225200300 +0800" stop="20261225201000 +0800" channel="CCTV7">
     <title lang="zh">国防微视频-军歌嘹亮</title>
   </programme>
   <programme start="20261225200900 +0800" stop="20261225204300 +0800" channel="CCTV7">
+    <title lang="zh">防务新观察</title>
+  </programme>
+  <programme start="20261225201000 +0800" stop="20261225204300 +0800" channel="CCTV7">
     <title lang="zh">防务新观察</title>
   </programme>
   <programme start="20261225204300 +0800" stop="20261225211700 +0800" channel="CCTV7">
@@ -8195,91 +8324,115 @@
     <title lang="zh">寰宇视野(314):荒野狮群(5)</title>
   </programme>
   <programme start="20261225172800 +0800" stop="20261225182700 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(359)</title>
+    <title lang="zh">全景自然(359):动物家族传奇(5)</title>
   </programme>
   <programme start="20261225182700 +0800" stop="20261225192700 +0800" channel="CCTV9">
-    <title lang="zh">魅力万象(359)</title>
+    <title lang="zh">魅力万象(359):动物家族传奇(6)</title>
   </programme>
   <programme start="20261225192700 +0800" stop="20261225200000 +0800" channel="CCTV9">
-    <title lang="zh">活力·源(359)</title>
+    <title lang="zh">活力·源:我守敦煌日月长(3)</title>
   </programme>
-  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="CCTV9">
-    <title lang="zh">特别呈现(362)</title>
+  <programme start="20261225200000 +0800" stop="20261225202600 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362):家园·纪事(1)</title>
   </programme>
-  <programme start="20261225210000 +0800" stop="20261225220400 +0800" channel="CCTV9">
-    <title lang="zh">寰宇视野(363)</title>
+  <programme start="20261225202600 +0800" stop="20261225210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362):家园·纪事(2)</title>
   </programme>
-  <programme start="20261225220400 +0800" stop="20261225230600 +0800" channel="CCTV9">
-    <title lang="zh">故事中国(315)</title>
+  <programme start="20261225210000 +0800" stop="20261225212700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(363):寻找日意格(3)</title>
+  </programme>
+  <programme start="20261225212700 +0800" stop="20261225220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:生存(6)</title>
+  </programme>
+  <programme start="20261225220400 +0800" stop="20261225222200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(315):活出滋味儿(5)</title>
+  </programme>
+  <programme start="20261225222200 +0800" stop="20261225224900 +0800" channel="CCTV9">
+    <title lang="zh">猎杀(21)</title>
+  </programme>
+  <programme start="20261225224900 +0800" stop="20261225230600 +0800" channel="CCTV9">
+    <title lang="zh">大国小鲜-石榴说</title>
   </programme>
   <programme start="20261225230600 +0800" stop="20261225232700 +0800" channel="CCTV9">
-    <title lang="zh">9视频(359)</title>
+    <title lang="zh">9视频(359):微乎大观(2)</title>
   </programme>
-  <programme start="20261225232700 +0800" stop="20261225235959 +0800" channel="CCTV9">
-    <title lang="zh">寰宇视野(363)</title>
+  <programme start="20261225232700 +0800" stop="20261225235400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(363):寻找日意格(3)</title>
+  </programme>
+  <programme start="20261225235400 +0800" stop="20261225235959 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:生存(6)</title>
   </programme>
   <programme start="20261226000000 +0800" stop="20261226003100 +0800" channel="CCTV9">
-    <title lang="zh">寰宇视野(363)</title>
+    <title lang="zh">寰宇视野:生存(6)</title>
   </programme>
   <programme start="20261226003100 +0800" stop="20261226012700 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(359)</title>
+    <title lang="zh">全景自然(359):动物家族传奇(5)</title>
   </programme>
   <programme start="20261226012700 +0800" stop="20261226022300 +0800" channel="CCTV9">
-    <title lang="zh">魅力万象(359)</title>
+    <title lang="zh">魅力万象(359):动物家族传奇(6)</title>
   </programme>
   <programme start="20261226022300 +0800" stop="20261226025300 +0800" channel="CCTV9">
-    <title lang="zh">活力·源(359)</title>
+    <title lang="zh">活力·源:我守敦煌日月长(3)</title>
   </programme>
-  <programme start="20261226025300 +0800" stop="20261226035400 +0800" channel="CCTV9">
-    <title lang="zh">特别呈现(362)</title>
+  <programme start="20261226025300 +0800" stop="20261226032000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362):家园·纪事(1)</title>
+  </programme>
+  <programme start="20261226032000 +0800" stop="20261226035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362):家园·纪事(2)</title>
   </programme>
   <programme start="20261226035400 +0800" stop="20261226041100 +0800" channel="CCTV9">
-    <title lang="zh">9视频(359)</title>
+    <title lang="zh">9视频(359):微乎大观(2)</title>
   </programme>
   <programme start="20261226041100 +0800" stop="20261226044600 +0800" channel="CCTV9">
-    <title lang="zh">活力·源(359)</title>
+    <title lang="zh">活力·源:我守敦煌日月长(3)</title>
   </programme>
-  <programme start="20261226044600 +0800" stop="20261226054200 +0800" channel="CCTV9">
-    <title lang="zh">故事中国(315)</title>
+  <programme start="20261226044600 +0800" stop="20261226050300 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(315):活出滋味儿(5)</title>
+  </programme>
+  <programme start="20261226050300 +0800" stop="20261226052900 +0800" channel="CCTV9">
+    <title lang="zh">猎杀(21)</title>
+  </programme>
+  <programme start="20261226052900 +0800" stop="20261226054200 +0800" channel="CCTV9">
+    <title lang="zh">大国小鲜-石榴说</title>
   </programme>
   <programme start="20261226054200 +0800" stop="20261226054600 +0800" channel="CCTV9">
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
   <programme start="20261226054600 +0800" stop="20261226064700 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(359)</title>
+    <title lang="zh">全景自然(359):动物家族传奇(5)</title>
   </programme>
   <programme start="20261226064700 +0800" stop="20261226074300 +0800" channel="CCTV9">
-    <title lang="zh">魅力万象(359)</title>
+    <title lang="zh">魅力万象(359):动物家族传奇(6)</title>
   </programme>
   <programme start="20261226074300 +0800" stop="20261226075900 +0800" channel="CCTV9">
-    <title lang="zh">9视频(359)</title>
+    <title lang="zh">9视频(359):微乎大观(2)</title>
   </programme>
   <programme start="20261226075900 +0800" stop="20261226093300 +0800" channel="CCTV9">
     <title lang="zh">纪录影院(50)</title>
   </programme>
   <programme start="20261226093300 +0800" stop="20261226103200 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(335)</title>
+    <title lang="zh">全景自然(335):大猫传奇(1)</title>
   </programme>
   <programme start="20261226103200 +0800" stop="20261226113000 +0800" channel="CCTV9">
-    <title lang="zh">魅力万象(335)</title>
+    <title lang="zh">魅力万象(335):大猫传奇(2)</title>
   </programme>
   <programme start="20261226113000 +0800" stop="20261226123200 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(336)</title>
+    <title lang="zh">全景自然(336):大猫传奇(3)</title>
   </programme>
   <programme start="20261226123200 +0800" stop="20261226133100 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(327)</title>
+    <title lang="zh">全景自然:不列颠群岛自然密码(1)</title>
   </programme>
   <programme start="20261226133100 +0800" stop="20261226143000 +0800" channel="CCTV9">
-    <title lang="zh">魅力万象(327)</title>
+    <title lang="zh">魅力万象:不列颠群岛自然密码(2)</title>
   </programme>
   <programme start="20261226143000 +0800" stop="20261226152800 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(328)</title>
+    <title lang="zh">全景自然:不列颠群岛自然密码(3)</title>
   </programme>
   <programme start="20261226152800 +0800" stop="20261226162700 +0800" channel="CCTV9">
-    <title lang="zh">魅力万象(328)</title>
+    <title lang="zh">魅力万象:不列颠群岛自然密码(4)</title>
   </programme>
   <programme start="20261226162700 +0800" stop="20261226172800 +0800" channel="CCTV9">
-    <title lang="zh">全景自然(329)</title>
+    <title lang="zh">全景自然:不列颠群岛自然密码(5)</title>
   </programme>
   <programme start="20261226172800 +0800" stop="20261226182700 +0800" channel="CCTV9">
     <title lang="zh">全景自然(360)</title>
@@ -9131,7 +9284,7 @@
     <title lang="zh">丁宝桢(16)</title>
   </programme>
   <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="CCTV11">
-    <title lang="zh">青春戏苑:越剧-红楼梦专辑(2)</title>
+    <title lang="zh">典藏:越剧-红楼梦专辑(2)</title>
   </programme>
   <programme start="20261225193000 +0800" stop="20261225213600 +0800" channel="CCTV11">
     <title lang="zh">青春戏苑</title>
@@ -10526,13 +10679,19 @@
     <title lang="zh">新闻袋袋裤</title>
   </programme>
   <programme start="20261225171500 +0800" stop="20261225180000 +0800" channel="CCTV14">
-    <title lang="zh">快乐大巴</title>
+    <title lang="zh">名师有名堂Ⅲ</title>
   </programme>
   <programme start="20261225180000 +0800" stop="20261225183500 +0800" channel="CCTV14">
     <title lang="zh">智慧树</title>
   </programme>
-  <programme start="20261225183500 +0800" stop="20261225215000 +0800" channel="CCTV14">
-    <title lang="zh">熊出没之神奇宝物</title>
+  <programme start="20261225183500 +0800" stop="20261225195900 +0800" channel="CCTV14">
+    <title lang="zh">赵琳的探险日记Ⅲ</title>
+  </programme>
+  <programme start="20261225195900 +0800" stop="20261225203500 +0800" channel="CCTV14">
+    <title lang="zh">猪猪侠功夫小英雄Ⅱ</title>
+  </programme>
+  <programme start="20261225203500 +0800" stop="20261225215000 +0800" channel="CCTV14">
+    <title lang="zh">海底小纵队Ⅺ</title>
   </programme>
   <programme start="20261225215000 +0800" stop="20261225223000 +0800" channel="CCTV14">
     <title lang="zh">一起「趣」观赛(72)</title>
@@ -10556,28 +10715,34 @@
     <title lang="zh">中华人民共和国国歌</title>
   </programme>
   <programme start="20261226060000 +0800" stop="20261226074500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">新时代·中国礼</title>
   </programme>
   <programme start="20261226074500 +0800" stop="20261226084500 +0800" channel="CCTV14">
     <title lang="zh">七巧板</title>
   </programme>
-  <programme start="20261226084500 +0800" stop="20261226120000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+  <programme start="20261226084500 +0800" stop="20261226102100 +0800" channel="CCTV14">
+    <title lang="zh">赵琳的探险日记Ⅲ</title>
+  </programme>
+  <programme start="20261226102100 +0800" stop="20261226113600 +0800" channel="CCTV14">
+    <title lang="zh">猪猪侠功夫小英雄Ⅱ</title>
+  </programme>
+  <programme start="20261226113600 +0800" stop="20261226120000 +0800" channel="CCTV14">
+    <title lang="zh">海底小纵队Ⅺ</title>
   </programme>
   <programme start="20261226120000 +0800" stop="20261226133000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">汪汪队立大功</title>
   </programme>
   <programme start="20261226133000 +0800" stop="20261226153000 +0800" channel="CCTV14">
     <title lang="zh">守龙者</title>
   </programme>
   <programme start="20261226153000 +0800" stop="20261226170000 +0800" channel="CCTV14">
-    <title lang="zh">动漫世界</title>
+    <title lang="zh">丛林救援队</title>
   </programme>
   <programme start="20261226170000 +0800" stop="20261226183500 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">汤姆猫超能战队</title>
   </programme>
   <programme start="20261226183500 +0800" stop="20261226215000 +0800" channel="CCTV14">
-    <title lang="zh">动画大放映</title>
+    <title lang="zh">赵琳的探险日记Ⅲ</title>
   </programme>
   <programme start="20261226215000 +0800" stop="20261226233700 +0800" channel="CCTV14">
     <title lang="zh">英雄儿女</title>
@@ -11567,7 +11732,7 @@
     <title lang="zh">乡理乡亲</title>
   </programme>
   <programme start="20261225173030 +0800" stop="20261225180000 +0800" channel="CCTV17">
-    <title lang="zh">谁知盘中餐</title>
+    <title lang="zh">谁知盘中餐-乡野寻鲜</title>
   </programme>
   <programme start="20261225180000 +0800" stop="20261225183530 +0800" channel="CCTV17">
     <title lang="zh">中国三农报道</title>
@@ -12391,13 +12556,16 @@
   <programme start="20261225145300 +0800" stop="20261225153300 +0800" channel="CCTV17">
     <title lang="zh">偶像独播剧场:璀璨人生21</title>
   </programme>
-  <programme start="20261225153300 +0800" stop="20261225161800 +0800" channel="CCTV17">
+  <programme start="20261225153300 +0800" stop="20261225162000 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影16</title>
   </programme>
   <programme start="20261225153500 +0800" stop="20261225162100 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影16</title>
   </programme>
   <programme start="20261225161800 +0800" stop="20261225170600 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:深宫谍影17</title>
+  </programme>
+  <programme start="20261225162000 +0800" stop="20261225170900 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影17</title>
   </programme>
   <programme start="20261225162100 +0800" stop="20261225170700 +0800" channel="CCTV17">
@@ -12409,8 +12577,14 @@
   <programme start="20261225170700 +0800" stop="20261225175500 +0800" channel="CCTV17">
     <title lang="zh">青春独播剧场:深宫谍影18</title>
   </programme>
-  <programme start="20261225175500 +0800" stop="20261225180000 +0800" channel="CCTV17">
+  <programme start="20261225170900 +0800" stop="20261225174900 +0800" channel="CCTV17">
+    <title lang="zh">青春独播剧场:深宫谍影18</title>
+  </programme>
+  <programme start="20261225174900 +0800" stop="20261225175500 +0800" channel="CCTV17">
     <title lang="zh">国宝时刻第二季</title>
+  </programme>
+  <programme start="20261225175500 +0800" stop="20261225183000 +0800" channel="CCTV17">
+    <title lang="zh">新闻大求真</title>
   </programme>
   <programme start="20261225175700 +0800" stop="20261225183000 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
@@ -12427,11 +12601,17 @@
   <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="CCTV17">
     <title lang="zh">转播中央台新闻联播</title>
   </programme>
-  <programme start="20261225193000 +0800" stop="20261225193300 +0800" channel="CCTV17">
+  <programme start="20261225193000 +0800" stop="20261225193800 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
   </programme>
   <programme start="20261225193300 +0800" stop="20261225200800 +0800" channel="CCTV17">
     <title lang="zh">纪录片:流动未来5</title>
+  </programme>
+  <programme start="20261225193800 +0800" stop="20261225200500 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:流动未来5</title>
+  </programme>
+  <programme start="20261225200500 +0800" stop="20261225201100 +0800" channel="CCTV17">
+    <title lang="zh">广告</title>
   </programme>
   <programme start="20261225200800 +0800" stop="20261225201000 +0800" channel="CCTV17">
     <title lang="zh">广告</title>
@@ -12470,7 +12650,7 @@
     <title lang="zh">平民英雄</title>
   </programme>
   <programme start="20261226035400 +0800" stop="20261226043900 +0800" channel="CCTV17">
-    <title lang="zh">纪录片</title>
+    <title lang="zh">纪录片:马王堆·岁月不朽3</title>
   </programme>
   <programme start="20261226043900 +0800" stop="20261226050800 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
@@ -12484,14 +12664,17 @@
   <programme start="20261226060600 +0800" stop="20261226063500 +0800" channel="CCTV17">
     <title lang="zh">新闻大求真</title>
   </programme>
-  <programme start="20261226063500 +0800" stop="20261226064300 +0800" channel="CCTV17">
-    <title lang="zh">纪录片</title>
+  <programme start="20261226063500 +0800" stop="20261226065500 +0800" channel="CCTV17">
+    <title lang="zh">纪录片:箴言书院1</title>
   </programme>
   <programme start="20261226064300 +0800" stop="20261226065100 +0800" channel="CCTV17">
     <title lang="zh">纪录片</title>
   </programme>
   <programme start="20261226065100 +0800" stop="20261226070000 +0800" channel="CCTV17">
     <title lang="zh">纪录片</title>
+  </programme>
+  <programme start="20261226065500 +0800" stop="20261226070000 +0800" channel="CCTV17">
+    <title lang="zh">国宝时刻第二季</title>
   </programme>
   <programme start="20261226070000 +0800" stop="20261226070100 +0800" channel="CCTV17">
     <title lang="zh">中华人民共和国国歌</title>
@@ -16057,7 +16240,7 @@
   <programme start="20261227225700 +0800" stop="20261227225900 +0800" channel="CCTV8K">
     <title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
   </programme>
-  <programme start="20261227225900 +0800" stop="20261228080000 +0800" channel="CCTV8K">
+  <programme start="20261227225900 +0800" stop="20261228070000 +0800" channel="CCTV8K">
     <title lang="zh">8K标识演绎-总宣（音乐改版）（8K）</title>
   </programme>
   <programme start="20261223000000 +0800" stop="20261223003000 +0800" channel="CGTN">
@@ -43740,6 +43923,382 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
   <programme start="20261227230000 +0800" stop="20261228020000 +0800" channel="愛爾達體育4台">
     <title lang="zh">日本職業桌球T.League 神奈川阿碧艾露 VS 日本塗料 12/12 例行賽</title>
   </programme>
+  <programme start="20261225000000 +0800" stop="20261225030000 +0800" channel="DAZN 1">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="DAZN 1">
+    <title lang="zh">鍵盤球探</title>
+    <desc lang="zh">鍵盤球探</desc>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225060000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中信盃黑豹旗</title>
+    <desc lang="zh">2026中信盃黑豹旗</desc>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225090000 +0800" channel="DAZN 1">
+    <title lang="zh">2026日本職棒</title>
+    <desc lang="zh">2026日本職棒</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225100000 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225120000 +0800" channel="DAZN 1">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西班牙頂級足球聯賽。目前西甲有 20 支球隊，聯賽成績最差的三隊將會降級到西班牙足球乙級聯賽，乙級聯賽的前三名則晉升到西班牙甲級聯賽。</desc>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225150000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中華職棒</title>
+    <desc lang="zh">2026中華職棒</desc>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225155800 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261225155800 +0800" stop="20261225190000 +0800" channel="DAZN 1">
+    <title lang="zh">(LIVE)澳洲職棒</title>
+    <desc lang="zh">(LIVE)澳洲職棒</desc>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225191500 +0800" channel="DAZN 1">
+    <title lang="zh">一起DA球啦!</title>
+    <desc lang="zh">一起DA球啦!</desc>
+  </programme>
+  <programme start="20261225191500 +0800" stop="20261225194500 +0800" channel="DAZN 1">
+    <title lang="zh">一起DA球啦!</title>
+    <desc lang="zh">一起DA球啦!</desc>
+  </programme>
+  <programme start="20261225194500 +0800" stop="20261225201500 +0800" channel="DAZN 1">
+    <title lang="zh">打中看點</title>
+    <desc lang="zh">打中看點</desc>
+  </programme>
+  <programme start="20261225201500 +0800" stop="20261225203000 +0800" channel="DAZN 1">
+    <title lang="zh">西甲足球小將</title>
+    <desc lang="zh">西甲足球小將</desc>
+  </programme>
+  <programme start="20261225203000 +0800" stop="20261225213000 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225223000 +0800" channel="DAZN 1">
+    <title lang="zh">(首)麻將大師</title>
+    <desc lang="zh">(首)麻將大師</desc>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="DAZN 1">
+    <title lang="zh">鍵盤球探</title>
+    <desc lang="zh">鍵盤球探</desc>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="DAZN 1">
+    <title lang="zh">2023Triton Poker 蒙地卡羅七人桌賽事</title>
+    <desc lang="zh">2023Triton Poker 蒙地卡羅七人桌賽事</desc>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226030000 +0800" channel="DAZN 1">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="DAZN 1">
+    <title lang="zh">鍵盤球探</title>
+    <desc lang="zh">鍵盤球探</desc>
+  </programme>
+  <programme start="20261226033000 +0800" stop="20261226060000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中信盃黑豹旗</title>
+    <desc lang="zh">2026中信盃黑豹旗</desc>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226090000 +0800" channel="DAZN 1">
+    <title lang="zh">2026日本職棒</title>
+    <desc lang="zh">2026日本職棒</desc>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226100000 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226120000 +0800" channel="DAZN 1">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西班牙頂級足球聯賽。目前西甲有 20 支球隊，聯賽成績最差的三隊將會降級到西班牙足球乙級聯賽，乙級聯賽的前三名則晉升到西班牙甲級聯賽。</desc>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226150000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中華職棒</title>
+    <desc lang="zh">2026中華職棒</desc>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226161500 +0800" channel="DAZN 1">
+    <title lang="zh">西甲足球小將</title>
+    <desc lang="zh">西甲足球小將</desc>
+  </programme>
+  <programme start="20261226161500 +0800" stop="20261226164500 +0800" channel="DAZN 1">
+    <title lang="zh">一起DA球啦!</title>
+    <desc lang="zh">一起DA球啦!</desc>
+  </programme>
+  <programme start="20261226164500 +0800" stop="20261226170000 +0800" channel="DAZN 1">
+    <title lang="zh">一起DA球啦!</title>
+    <desc lang="zh">一起DA球啦!</desc>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226175800 +0800" channel="DAZN 1">
+    <title lang="zh">(首)台灣囡仔在日本</title>
+    <desc lang="zh">(首)台灣囡仔在日本</desc>
+  </programme>
+  <programme start="20261226175800 +0800" stop="20261226210000 +0800" channel="DAZN 1">
+    <title lang="zh">(LIVE)澳洲職棒</title>
+    <desc lang="zh">(LIVE)澳洲職棒</desc>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="DAZN 1">
+    <title lang="zh">台灣囡仔在日本</title>
+    <desc lang="zh">台灣囡仔在日本</desc>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="DAZN 1">
+    <title lang="zh">德州撲克百萬電視大賽</title>
+    <desc lang="zh">德州撲克百萬電視大賽</desc>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="DAZN 1">
+    <title lang="zh">(首)德州撲克百萬電視大賽</title>
+    <desc lang="zh">(首)德州撲克百萬電視大賽</desc>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227025500 +0800" channel="DAZN 1">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261227025500 +0800" stop="20261227031000 +0800" channel="DAZN 1">
+    <title lang="zh">一起DA球啦!</title>
+    <desc lang="zh">一起DA球啦!</desc>
+  </programme>
+  <programme start="20261227031000 +0800" stop="20261227040000 +0800" channel="DAZN 1">
+    <title lang="zh">(直播)最後一記反手：瓦林卡告別賽</title>
+    <desc lang="zh">(直播)最後一記反手：瓦林卡告別賽</desc>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227060000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中華企業射箭聯賽</title>
+    <desc lang="zh">2026中華企業射箭聯賽 總冠軍賽 新北凱撒 vs 彰化銀行 G7 (12/5/26)</desc>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227090000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中華職棒</title>
+    <desc lang="zh">2026中華職棒 中信兄弟 vs 統一 (4/21/26)</desc>
+  </programme>
+  <programme start="20261227090000 +0800" stop="20261227100000 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師 第七季 EP49</desc>
+  </programme>
+  <programme start="20261227100000 +0800" stop="20261227120000 +0800" channel="DAZN 1">
+    <title lang="zh">2026中信盃黑豹旗</title>
+    <desc lang="zh">2026中信盃黑豹旗 普門中學 vs 平鎮高中 (11/19/26)</desc>
+  </programme>
+  <programme start="20261227120000 +0800" stop="20261227130000 +0800" channel="DAZN 1">
+    <title lang="zh">播音員 - 夢想之聲</title>
+    <desc lang="zh">播馬人- 夢僳之聲 EP7</desc>
+  </programme>
+  <programme start="20261227130000 +0800" stop="20261227140000 +0800" channel="DAZN 1">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師 第八季 EP7</desc>
+  </programme>
+  <programme start="20261227140000 +0800" stop="20261227170000 +0800" channel="DAZN 1">
+    <title lang="zh">(LIVE)台日高中棒球交流賽</title>
+    <desc lang="zh">(LIVE)台日高中棒球交流賽 (12/27/26)</desc>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227175800 +0800" channel="DAZN 1">
+    <title lang="zh">DA於勝負-古林睿煬</title>
+    <desc lang="zh">DA於勝負-古林睿煬 再相信自己一次</desc>
+  </programme>
+  <programme start="20261227175800 +0800" stop="20261227210000 +0800" channel="DAZN 1">
+    <title lang="zh">(LIVE)澳洲職棒</title>
+    <desc lang="zh">(LIVE)澳洲職棒 阿德雷德巨人 vs 伯斯熱火 (12/27/26)</desc>
+  </programme>
+  <programme start="20261227210000 +0800" stop="20261227230000 +0800" channel="DAZN 1">
+    <title lang="zh">企業排球聯賽</title>
+    <desc lang="zh">企業排球聯賽 桃園龍邁建設 vs 三福產業 (12/20/26)</desc>
+  </programme>
+  <programme start="20261227230000 +0800" stop="20261228000000 +0800" channel="DAZN 1">
+    <title lang="zh">2023Triton Poker 蒙地卡羅八人桌賽事</title>
+    <desc lang="zh">2023Triton Poker 蒙地卡羅八人桌賽事 EP2</desc>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225030000 +0800" channel="DAZN 2">
+    <title lang="zh">企業排球聯賽</title>
+    <desc lang="zh">企業排球聯賽</desc>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225060000 +0800" channel="DAZN 2">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225070000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225090000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西甲</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225120000 +0800" channel="DAZN 2">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225130000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225140000 +0800" channel="DAZN 2">
+    <title lang="zh">2026FIBA3vs3大師賽</title>
+    <desc lang="zh">2026FIBA3vs3大師賽</desc>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="DAZN 2">
+    <title lang="zh">一起DA球啦!</title>
+    <desc lang="zh">一起DA球啦!</desc>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225163000 +0800" channel="DAZN 2">
+    <title lang="zh">2026中華企業射箭聯賽</title>
+    <desc lang="zh">2026中華企業射箭聯賽</desc>
+  </programme>
+  <programme start="20261225163000 +0800" stop="20261225170000 +0800" channel="DAZN 2">
+    <title lang="zh">鍵盤球探</title>
+    <desc lang="zh">鍵盤球探</desc>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225200000 +0800" channel="DAZN 2">
+    <title lang="zh">2026中華職棒</title>
+    <desc lang="zh">2026中華職棒</desc>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225220000 +0800" channel="DAZN 2">
+    <title lang="zh">企業排球聯賽</title>
+    <desc lang="zh">企業排球聯賽</desc>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261226000000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西甲</desc>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226030000 +0800" channel="DAZN 2">
+    <title lang="zh">企業排球聯賽</title>
+    <desc lang="zh">企業排球聯賽</desc>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226060000 +0800" channel="DAZN 2">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226070000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226090000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西甲</desc>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226120000 +0800" channel="DAZN 2">
+    <title lang="zh">澳洲職棒</title>
+    <desc lang="zh">澳洲職棒</desc>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226130000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226150000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)企業排球聯賽</title>
+    <desc lang="zh">(LIVE)企業排球聯賽</desc>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226170000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)企業排球聯賽</title>
+    <desc lang="zh">(LIVE)企業排球聯賽</desc>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226190000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)企業排球聯賽</title>
+    <desc lang="zh">(LIVE)企業排球聯賽</desc>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="DAZN 2">
+    <title lang="zh">播音員 - 夢想之聲</title>
+    <desc lang="zh">播音員 - 夢想之聲</desc>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="DAZN 2">
+    <title lang="zh">(首)2026FIBA3vs3大師賽</title>
+    <desc lang="zh">(首)2026FIBA3vs3大師賽</desc>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="DAZN 2">
+    <title lang="zh">(首)2026FIBA3vs3大師賽</title>
+    <desc lang="zh">(首)2026FIBA3vs3大師賽</desc>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261227000000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西甲</desc>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師</desc>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227012500 +0800" channel="DAZN 2">
+    <title lang="zh">西甲主場漫遊</title>
+    <desc lang="zh">西甲主場漫遊</desc>
+  </programme>
+  <programme start="20261227012500 +0800" stop="20261227032500 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)西甲</title>
+    <desc lang="zh">(LIVE)西甲</desc>
+  </programme>
+  <programme start="20261227032500 +0800" stop="20261227035500 +0800" channel="DAZN 2">
+    <title lang="zh">西甲主場漫遊</title>
+    <desc lang="zh">西甲主場漫遊</desc>
+  </programme>
+  <programme start="20261227035500 +0800" stop="20261227060000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)西甲</title>
+    <desc lang="zh">(LIVE)西甲</desc>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="DAZN 2">
+    <title lang="zh">麻將大師</title>
+    <desc lang="zh">麻將大師 第八季 EP31</desc>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227090000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西甲 畢爾包競技 vs 皇家貝提斯 (12/22/26)</desc>
+  </programme>
+  <programme start="20261227090000 +0800" stop="20261227120000 +0800" channel="DAZN 2">
+    <title lang="zh">2026日本職棒</title>
+    <desc lang="zh">2026日本職棒 巨人 vs 阪神(9/12/26)</desc>
+  </programme>
+  <programme start="20261227120000 +0800" stop="20261227140000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)企業排球聯賽</title>
+    <desc lang="zh">(LIVE)企業排球聯賽 三福產業 vs 新竹可利工程師 (12/27/26)</desc>
+  </programme>
+  <programme start="20261227140000 +0800" stop="20261227160000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)企業排球聯賽</title>
+    <desc lang="zh">(LIVE)企業排球聯賽 臺北鯨華 vs 高雄台電 (12/27/26)</desc>
+  </programme>
+  <programme start="20261227160000 +0800" stop="20261227180000 +0800" channel="DAZN 2">
+    <title lang="zh">(LIVE)企業排球聯賽</title>
+    <desc lang="zh">(LIVE)企業排球聯賽 新北中纖 vs 義力營造 (12/27/26)</desc>
+  </programme>
+  <programme start="20261227180000 +0800" stop="20261227183000 +0800" channel="DAZN 2">
+    <title lang="zh">鍵盤球探</title>
+    <desc lang="zh">鍵盤球探 EP128 招牌武器的誕生 鄧愷威訪談 上</desc>
+  </programme>
+  <programme start="20261227183000 +0800" stop="20261227190000 +0800" channel="DAZN 2">
+    <title lang="zh">鍵盤球探</title>
+    <desc lang="zh">鍵盤球探 EP129 招牌武器的誕生 鄧愷威訪談 下</desc>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227194500 +0800" channel="DAZN 2">
+    <title lang="zh">播音員 - 夢想之聲</title>
+    <desc lang="zh">播馬人- 夢僳之聲 EP2</desc>
+  </programme>
+  <programme start="20261227194500 +0800" stop="20261227200000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲足球小將</title>
+    <desc lang="zh">西甲足球小將 EP3</desc>
+  </programme>
+  <programme start="20261227200000 +0800" stop="20261227210000 +0800" channel="DAZN 2">
+    <title lang="zh">2026FIBA3vs3大師賽</title>
+    <desc lang="zh">2026FIBA3vs3大師賽 里約熱內盧站 冠軍賽</desc>
+  </programme>
+  <programme start="20261227210000 +0800" stop="20261227212000 +0800" channel="DAZN 2">
+    <title lang="zh">(首)西甲主場漫遊</title>
+    <desc lang="zh">(首)西甲主場漫遊 EP4 David Larrubia</desc>
+  </programme>
+  <programme start="20261227212000 +0800" stop="20261227220000 +0800" channel="DAZN 2">
+    <title lang="zh">(首)西甲回顧</title>
+    <desc lang="zh">(首)西甲回顧 EP13</desc>
+  </programme>
+  <programme start="20261227220000 +0800" stop="20261228000000 +0800" channel="DAZN 2">
+    <title lang="zh">西甲</title>
+    <desc lang="zh">西甲 巴塞隆納 vs 馬德里競技 (12/3/26)</desc>
+  </programme>
   <programme start="20261223000000 +0800" stop="20261223020000 +0800" channel="壹新闻">
     <title lang="zh">狠狠抖內幕</title>
   </programme>
@@ -50915,6 +51474,2367 @@ ERROR成軍五週年，四子本以為今年必能大殺四方，誰知全年食
   <programme start="20261227220000 +0800" stop="20261228005500 +0800" channel="CINEMAX">
     <title lang="zh">蝙蝠俠對超人-正義曙光</title>
     <desc lang="zh">世界也究竟需要什麼樣的英雄?當蝙蝠俠與超人針鋒相對之際，新的威脅快速崛起</desc>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225083000 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín por equipos</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225083000 +0800" stop="20261225091500 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín estilo libre - Finales</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225091500 +0800" stop="20261225100000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225120000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225133000 +0800" channel="Eurosport 1">
+    <title lang="es">男子自由車賽季回顧</title>
+    <desc lang="es">以「印度大會至上賽那·米耶爾·米耶斯·米斯·馬斯庫利納為一人」。《El trabajo》特別舉辦了《印度大朗達斯·波伊塔帕斯至亞拉斯·克萊西卡斯·德爾·烏西奧世界巡迴賽》。</desc>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225144500 +0800" channel="Eurosport 1">
+    <title lang="es">女子自由車賽季回顧</title>
+    <desc lang="es">以「失戀為 1 月 1 日」。《El trabajo》特別舉辦了《hincapié a las brandes rondas pore etapas y a las clásicas del UCI 世界巡迴賽》。</desc>
+  </programme>
+  <programme start="20261225144500 +0800" stop="20261225153000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225170000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225180000 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín estilo libre - Finales</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225190000 +0800" channel="Eurosport 1">
+    <title lang="es">改變網球的那場比賽</title>
+    <desc lang="es">艾爾·杜洛·艾皮科進入德約科維奇與納達爾，以 e que demostraron su 大格倫式法式，以 su ftaleza 心態與增強的表情符號。</desc>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225203500 +0800" channel="Eurosport 1">
+    <title lang="es">X²O獎盃賽</title>
+  </programme>
+  <programme start="20261225203500 +0800" stop="20261225214500 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野超級杯</title>
+  </programme>
+  <programme start="20261225214500 +0800" stop="20261225220500 +0800" channel="Eurosport 1">
+    <title lang="es">X²O獎盃賽</title>
+  </programme>
+  <programme start="20261225220500 +0800" stop="20261225231500 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野超級杯</title>
+  </programme>
+  <programme start="20261225231500 +0800" stop="20261226001500 +0800" channel="Eurosport 1">
+    <title lang="es">G.O.A.T.剖析</title>
+    <desc lang="es">艾斯特紀錄片《阿納利扎·拉斯·普瓦迪達斯·卡西卡斯·卡西達斯·卡西達·阿·阿·阿特·塔德吉·波加卡·安·奧諾·德洛斯·希托里亞》。 蘇·塞維蒂拉·烏尼卡、卡帕茲·德·布里拉爾·坦托·索布雷·拉·拉斯卡·科姆·阿爾塔·蒙塔尼亞，勒哈斯·烏尼科。</desc>
+  </programme>
+  <programme start="20261226001500 +0800" stop="20261226011500 +0800" channel="Eurosport 1">
+    <title lang="es">金色越野世界系列賽 - 總結</title>
+    <sub-title lang="es">Resumen de la temporada</sub-title>
+    <desc lang="es">蒙特涅納德阿爾托納維爾大道，以莫納特的街道為一條由莫納爾多的洛米耶爾大道，以示多爾特。《阿爾特蘭斯·阿爾特瓦·阿爾托·尼維爾·雷恩·阿爾托·尼維爾·雷恩·拉·雷諾·雷耶·德·蒙多爾·迪·倫特·雷多的路》。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261226011500 +0800" stop="20261226020000 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín estilo libre - Finales</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226030000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226050000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226060000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野超級杯</title>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226070000 +0800" channel="Eurosport 1">
+    <title lang="es">金色越野世界系列賽 - 總結</title>
+    <sub-title lang="es">Resumen de la temporada</sub-title>
+    <desc lang="es">蒙特涅納德阿爾托納維爾大道，以莫納特的街道為一條由莫納爾多的洛米耶爾大道，以示多爾特。《阿爾特蘭斯·阿爾特瓦·阿爾托·尼維爾·雷恩·阿爾托·尼維爾·雷恩·拉·雷諾·雷耶·德·蒙多爾·迪·倫特·雷多的路》。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226080000 +0800" channel="Eurosport 1">
+    <title lang="es">跳台滑雪世界盃 男子 - 恩格爾貝格</title>
+    <sub-title lang="es">Trampolín largo - Día 1</sub-title>
+    <desc lang="es">艾爾·恩薩約綜合賽，以「托內羅·德洛斯·克亞特羅·特拉普林斯為特尼蒂科·迪·迪·洛·科特羅·特拉普林斯」。 El stagronolín naturat de Gross-Titlis-Schanze，位於當地的 suiza de Engelberg 中，仿造的 suele vuelos 長藤 bajo iluminación 人工。El fin de semana cuenta con 與個人相提而出。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226083000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226100000 +0800" channel="Eurosport 1">
+    <title lang="es">奧林匹克運動會：名人堂</title>
+    <sub-title lang="es">23/02/2026</sub-title>
+    <desc lang="es">洛斯尤利戈斯奧林匹克斯·德科爾蒂納·米蘭·德塞納斯·伊諾維達斯·拉洛斯·阿曼特斯·德·維耶諾。埃斯特·埃斯帕西奧·盧塞瓦·洛斯·梅約斯·米耶斯·米耶斯·普雷莫斯·普托·米蘭·德塞納斯·伊洛斯·德·伊塔利諾。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226120000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226153000 +0800" channel="Eurosport 1">
+    <title lang="es">利曼24小時耐力賽 - FIA世界耐力錦標賽</title>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226170000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226174500 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226174500 +0800" stop="20261226183000 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 女子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226183000 +0800" stop="20261226193000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226193000 +0800" stop="20261226203000 +0800" channel="Eurosport 1">
+    <title lang="es">挖掘者與夢想家黑暗節山地自行車賽</title>
+    <desc lang="es">《黑暗節》在MTB音樂節中，以慶祝斯特倫博斯、蘇達菲拉、薩多佛拉、薩多斯·薩爾特斯·吉格塔斯·迪耶拉·迪塞尼亞多斯或洛斯普萊多斯的試點活動。《挖掘者與夢想者》(建築商與太陽門)伊魯斯特拉·埃斯皮里圖德爾活動。</desc>
+  </programme>
+  <programme start="20261226203000 +0800" stop="20261226215000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野世界盃 女子</title>
+    <sub-title lang="es">Gavere</sub-title>
+    <desc lang="es">拉塞克塔羅達德卡多德西科洛多至加維雷區。2025年，《El cirecio elga es uno de los trazados más exigintes del calenario or su dureza física y sus largasasensiones en barro》。Lucinda Brand se impuso en la edición 2025年。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226215000 +0800" stop="20261226220000 +0800" channel="Eurosport 1">
+    <title lang="es">自由車雜誌</title>
+    <sub-title lang="es">30/06/2026</sub-title>
+    <desc lang="es">聖西西莫 es uno de los 驅逐了 más duros y exigentes de todos los que practican， algo que lo co co cô endo un spectáculo。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226233000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野世界盃 男子</title>
+    <sub-title lang="es">Gavere</sub-title>
+    <desc lang="es">拉塞克塔羅達德卡多德西科洛多 se dipsuta en Gavere。《El cirecio elga es uno de los trazados más exigentes del calenario po su dureza física y sus largas ascensiones en barro》。2025年。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226233000 +0800" stop="20261227003000 +0800" channel="Eurosport 1">
+    <title lang="es">綠衫：另一種獲勝方式</title>
+    <sub-title lang="es">El rey de la montaña</sub-title>
+    <desc lang="es">卡西·卡烏倫塔·阿尼奧斯·德普埃斯·德蘇·利蒂瑪·帕蒂奇帕西翁，以 el epuli 為卡賈鄉村-塞古羅斯皇家高爾夫俱樂部，格勒薩阿·阿爾·弗蘭西亞環法賽。 以他人為無 estructura 的 que 和 acostumbrada 為 lejos de los focos 的競爭，以及 recibe la portunidad de medirse cos mejores equeos y ciclistas del mundo 的 equitos。 Maillot Verde。 奧特拉·克勒·阿克塞奧·阿克塞索·阿克塞·阿特盧斯·阿爾內特魯納·阿爾內特烏拉斯·阿爾特烏拉斯·阿爾特奧丁里亞斯·德·西爾西斯莫·莫德莫諾。 杜蘭特特雷斯塞馬納斯，以科雷多爾為一，總監與米姆布羅斯·德爾·德爾·德爾·德爾·德爾·艾爾·德薩·卡雷拉斯市長:索布雷維維爾·阿爾·弗蘭西亞之旅，示範者至於佩奎尼奧·坦比耶·普德德·烏埃德·杜爾·阿科內，擔任重要人物。 馬薩·阿達·德洛斯·德洛斯·德洛斯·德雷夫拉·德·雷特拉塔·薩奇菲奧·菲西科與心理前排前環巡迴賽。 拉文瓦尼亞·迪亞里亞，代表一個托多至位，代表人，是拉斯卡伊達，是拉斯萊塞昂，拉格斯特丁德·德·弗魯斯特拉西翁·拉·巴斯克達至烏納波圖尼達·帕·德斯塔卡·康斯特魯延至德拉拉托·普拉杜·阿勒·埃斯皮里耶·埃齊爾蒂烏西耶。 馬克·龐斯，導演:《Maillot verde》。</desc>
+    <episode-num>S1 E1</episode-num>
+  </programme>
+  <programme start="20261227003000 +0800" stop="20261227013000 +0800" channel="Eurosport 1">
+    <title lang="es">綠衫：另一種獲勝方式</title>
+    <sub-title lang="es">Sobrevivir al Tour</sub-title>
+    <desc lang="es">卡西·卡烏倫塔·阿尼奧斯·德普埃斯·德蘇·利蒂瑪·帕蒂奇帕西翁，以 el epuli 為卡賈鄉村-塞古羅斯皇家高爾夫俱樂部，格勒薩阿·阿爾·弗蘭西亞環法賽。 以他人為無 estructura 的 que 和 acostumbrada 為 lejos de los focos 的競爭，以及 recibe la portunidad de medirse cos mejores equeos y ciclistas del mundo 的 equitos。 Maillot Verde。 奧特拉·克勒·阿克塞奧·阿克塞索·阿克塞·阿特盧斯·阿爾內特魯納·阿爾內特烏拉斯·阿爾特烏拉斯·阿爾特奧丁里亞斯·德·西爾西斯莫·莫德莫諾。 杜蘭特特雷斯塞馬納斯，以科雷多爾為一，總監與米姆布羅斯·德爾·德爾·德爾·德爾·德爾·艾爾·德薩·卡雷拉斯市長:索布雷維維爾·阿爾·弗蘭西亞之旅，示範者至於佩奎尼奧·坦比耶·普德德·烏埃德·杜爾·阿科內，擔任重要人物。 馬薩·阿達·德洛斯·德洛斯·德洛斯·德雷夫拉·德·雷特拉塔·薩奇菲奧·菲西科與心理前排前環巡迴賽。 拉文瓦尼亞·迪亞里亞，代表一個托多至位，代表人，是拉斯卡伊達，是拉斯萊塞昂，拉格斯特丁德·德·弗魯斯特拉西翁·拉·巴斯克達至烏納波圖尼達·帕·德斯塔卡·康斯特魯延至德拉拉托·普拉杜·阿勒·埃斯皮里耶·埃齊爾蒂烏西耶。 馬克·龐斯，導演:《Maillot verde》。</desc>
+    <episode-num>S1 E2</episode-num>
+  </programme>
+  <programme start="20261227013000 +0800" stop="20261227020000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 男子 - 瓦爾加代納</title>
+    <sub-title lang="es">Descenso - Día 1</sub-title>
+    <desc lang="es">拉德瓦爾加迪納 es una da las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino。La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigate。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227020000 +0800" stop="20261227023000 +0800" channel="Eurosport 1">
+    <title lang="es">世界高山滑雪盃 - 高山滑雪</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德拉斯聖塔斯瑪斯 exigentes del carnelio técnico en la Copa del mundo de esquí alpino。洛斯迪納斯 20 y 21 díciembre，拉斯拉德拉斯多利米蒂卡斯至阿爾塔巴迪亞阿可根普魯巴斯普拉倫吉甘特伊斯拉隆。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227023000 +0800" stop="20261227030000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227040000 +0800" channel="Eurosport 1">
+    <title lang="es">馬術障礙賽世界盃</title>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227050000 +0800" channel="Eurosport 1">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227060000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野世界盃 男子</title>
+    <sub-title lang="es">Gavere</sub-title>
+    <desc lang="es">拉塞克塔羅達德卡多德西科洛多 se dipsuta en Gavere。《El cirecio elga es uno de los trazados más exigentes del calenario po su dureza física y sus largas ascensiones en barro》。2025年。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="Eurosport 1">
+    <title lang="es">挖掘者與夢想家黑暗節山地自行車賽</title>
+    <desc lang="es">《黑暗節》在MTB音樂節中，以慶祝斯特倫博斯、蘇達菲拉、薩多佛拉、薩多斯·薩爾特斯·吉格塔斯·迪耶拉·迪塞尼亞多斯或洛斯普萊多斯的試點活動。《挖掘者與夢想者》(建築商與太陽門)伊魯斯特拉·埃斯皮里圖德爾活動。</desc>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227083000 +0800" channel="Eurosport 1">
+    <title lang="es">跳台滑雪世界盃 男子 - 恩格爾貝格</title>
+    <sub-title lang="es">Trampolín largo - Día 2</sub-title>
+    <desc lang="es">艾爾·恩薩約綜合賽，以「托內羅·德洛斯·克亞特羅·特拉普林斯為特尼蒂科·迪·迪·洛·科特羅·特拉普林斯」。 El stagronolín naturat de Gross-Titlis-Schanze，位於當地的 suiza de Engelberg 中，仿造的 suele vuelos 長藤 bajo iluminación 人工。El fin de semana cuenta con 與個人相提而出。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227083000 +0800" stop="20261227091500 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227091500 +0800" stop="20261227100000 +0800" channel="Eurosport 1">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín estilo libre - Finales</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227100000 +0800" stop="20261227120000 +0800" channel="Eurosport 1">
+    <title lang="es">蘇格蘭桌球公開賽</title>
+  </programme>
+  <programme start="20261227120000 +0800" stop="20261227130000 +0800" channel="Eurosport 1">
+    <title lang="es">山地自行車世界盃 - 總結</title>
+  </programme>
+  <programme start="20261227130000 +0800" stop="20261227140000 +0800" channel="Eurosport 1">
+    <title lang="es">山地自行車世界盃 - 總結</title>
+  </programme>
+  <programme start="20261227140000 +0800" stop="20261227144500 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227144500 +0800" stop="20261227153000 +0800" channel="Eurosport 1">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227153000 +0800" stop="20261227170000 +0800" channel="Eurosport 1">
+    <title lang="es">蘇格蘭桌球公開賽</title>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227180000 +0800" channel="Eurosport 1">
+    <title lang="es">奧林匹克運動會：名人堂</title>
+    <sub-title lang="es">23/02/2026</sub-title>
+    <desc lang="es">洛斯尤利戈斯奧林匹克斯·德科爾蒂納·米蘭·德塞納斯·伊諾維達斯·拉洛斯·阿曼特斯·德·維耶諾。埃斯特·埃斯帕西奧·盧塞瓦·洛斯·梅約斯·米耶斯·米耶斯·普雷莫斯·普托·米蘭·德塞納斯·伊洛斯·德·伊塔利諾。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261227180000 +0800" stop="20261227190000 +0800" channel="Eurosport 1">
+    <title lang="es">世界高山滑雪盃 - 高山滑雪</title>
+    <sub-title lang="es">Eslalon gigante - 2ª manga</sub-title>
+    <desc lang="es">烏納德拉斯聖塔斯瑪斯 exigentes del carnelio técnico en la Copa del mundo de esquí alpino。洛斯迪納斯 20 y 21 díciembre，拉斯拉德拉斯多利米蒂卡斯至阿爾塔巴迪亞阿可根普魯巴斯普拉倫吉甘特伊斯拉隆。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227200000 +0800" channel="Eurosport 1">
+    <title lang="es">蘇格蘭桌球公開賽</title>
+  </programme>
+  <programme start="20261227200000 +0800" stop="20261227203000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野世界盃 男子</title>
+    <sub-title lang="es">Gavere</sub-title>
+    <desc lang="es">拉塞克塔羅達德卡多德西科洛多 se dipsuta en Gavere。《El cirecio elga es uno de los trazados más exigentes del calenario po su dureza física y sus largas ascensiones en barro》。2025年。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227203000 +0800" stop="20261227215000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野世界盃 女子</title>
+    <sub-title lang="es">Namur</sub-title>
+    <desc lang="es">拉卡迪拉聖塔迪拉盧瓦特拉科 Õ 巡迴 2025年，盧辛達·布蘭德·普圖索·恩·納穆爾。2025年，盧辛達·布蘭德·普圖索·恩·納穆爾。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227215000 +0800" stop="20261227220000 +0800" channel="Eurosport 1">
+    <title lang="es">自由車雜誌</title>
+    <sub-title lang="es">30/06/2026</sub-title>
+    <desc lang="es">聖西西莫 es uno de los 驅逐了 más duros y exigentes de todos los que practican， algo que lo co co cô endo un spectáculo。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261227220000 +0800" stop="20261227233000 +0800" channel="Eurosport 1">
+    <title lang="es">公路越野世界盃 男子</title>
+    <sub-title lang="es">Namur</sub-title>
+    <desc lang="es">阿爾克維奇 德拉卡達德拉 烏諾 洛斯 特拉薩多斯 穆斯 伊科尼科斯 y 殘酷 德爾 曆 法 ， 共 恩皮納 茲 伊 拉 勒 拉 斯 勒 拉 克 茲 法 爾 阿 勒 烏 爾 阿爾 瓦 勒 姆 納 比爾 。 2025年 。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227233000 +0800" stop="20261228003000 +0800" channel="Eurosport 1">
+    <title lang="es">挖掘者與夢想家黑暗節山地自行車賽</title>
+    <desc lang="es">《黑暗節》在MTB音樂節中，以慶祝斯特倫博斯、蘇達菲拉、薩多佛拉、薩多斯·薩爾特斯·吉格塔斯·迪耶拉·迪塞尼亞多斯或洛斯普萊多斯的試點活動。《挖掘者與夢想者》(建築商與太陽門)伊魯斯特拉·埃斯皮里圖德爾活動。</desc>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="Eurosport 2">
+    <title lang="es">挖掘者與夢想家黑暗節山地自行車賽</title>
+    <desc lang="es">《黑暗節》在MTB音樂節中，以慶祝斯特倫博斯、蘇達菲拉、薩多佛拉、薩多斯·薩爾特斯·吉格塔斯·迪耶拉·迪塞尼亞多斯或洛斯普萊多斯的試點活動。《挖掘者與夢想者》(建築商與太陽門)伊魯斯特拉·埃斯皮里圖德爾活動。</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225100000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225110000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225120000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225140000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225161500 +0800" channel="Eurosport 2">
+    <title lang="es">利曼24小時耐力賽 - FIA世界耐力錦標賽</title>
+  </programme>
+  <programme start="20261225161500 +0800" stop="20261225170000 +0800" channel="Eurosport 2">
+    <title lang="es">跳台滑雪世界盃 男子 - 恩格爾貝格</title>
+    <sub-title lang="es">Trampolín largo - Día 2</sub-title>
+    <desc lang="es">艾爾·恩薩約綜合賽，以「托內羅·德洛斯·克亞特羅·特拉普林斯為特尼蒂科·迪·迪·洛·科特羅·特拉普林斯」。 El stagronolín naturat de Gross-Titlis-Schanze，位於當地的 suiza de Engelberg 中，仿造的 suele vuelos 長藤 bajo iluminación 人工。El fin de semana cuenta con 與個人相提而出。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225190000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="Eurosport 2">
+    <title lang="es">法網</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín estilo libre - Finales</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225213000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225220000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 女子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225230000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 1ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226020000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克國際錦標賽</title>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226030000 +0800" channel="Eurosport 2">
+    <title lang="es">改變網球的那場比賽</title>
+    <desc lang="es">艾爾·杜洛·艾皮科進入德約科維奇與納達爾，以 e que demostraron su 大格倫式法式，以 su ftaleza 心態與增強的表情符號。</desc>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226040000 +0800" channel="Eurosport 2">
+    <title lang="es">公路越野超級杯</title>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="Eurosport 2">
+    <title lang="es">公路越野超級杯</title>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226053000 +0800" channel="Eurosport 2">
+    <title lang="es">西班牙手球聯賽 (ASOBAL)</title>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226070000 +0800" channel="Eurosport 2">
+    <title lang="es">UFC精華</title>
+    <sub-title lang="es">Best of UFC</sub-title>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226080000 +0800" channel="Eurosport 2">
+    <title lang="es">FIA 世界耐力錦標賽 - 賽事精華</title>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226100000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226110000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín por equipos</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226110000 +0800" stop="20261226120000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín estilo libre - Finales</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226140000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226150000 +0800" channel="Eurosport 2">
+    <title lang="es">世界高山滑雪盃 - 高山滑雪</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德拉斯聖塔斯瑪斯 exigentes del carnelio técnico en la Copa del mundo de esquí alpino。洛斯迪納斯 20 y 21 díciembre，拉斯拉德拉斯多利米蒂卡斯至阿爾塔巴迪亞阿可根普魯巴斯普拉倫吉甘特伊斯拉隆。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226170000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226190000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226210000 +0800" channel="Eurosport 2">
+    <title lang="es">法網</title>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="Eurosport 2">
+    <title lang="es">金色越野世界系列賽 - 總結</title>
+    <sub-title lang="es">Resumen de la temporada</sub-title>
+    <desc lang="es">蒙特涅納德阿爾托納維爾大道，以莫納特的街道為一條由莫納爾多的洛米耶爾大道，以示多爾特。《阿爾特蘭斯·阿爾特瓦·阿爾托·尼維爾·雷恩·阿爾托·尼維爾·雷恩·拉·雷諾·雷耶·德·蒙多爾·迪·倫特·雷多的路》。</desc>
+    <episode-num>S2026</episode-num>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="Eurosport 2">
+    <title lang="es">世界高山滑雪盃 女子 - 聖莫里茲</title>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 瓦爾加代納</title>
+    <sub-title lang="es">Descenso - Día 1</sub-title>
+    <desc lang="es">拉德瓦爾加迪納 es una da las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino。La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigate。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="Eurosport 2">
+    <title lang="es">法網</title>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227020000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261227020000 +0800" stop="20261227030000 +0800" channel="Eurosport 2">
+    <title lang="es">挖掘者與夢想家黑暗節山地自行車賽</title>
+    <desc lang="es">《黑暗節》在MTB音樂節中，以慶祝斯特倫博斯、蘇達菲拉、薩多佛拉、薩多斯·薩爾特斯·吉格塔斯·迪耶拉·迪塞尼亞多斯或洛斯普萊多斯的試點活動。《挖掘者與夢想者》(建築商與太陽門)伊魯斯特拉·埃斯皮里圖德爾活動。</desc>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227040000 +0800" channel="Eurosport 2">
+    <title lang="es">公路越野世界盃 女子</title>
+    <sub-title lang="es">Gavere</sub-title>
+    <desc lang="es">拉塞克塔羅達德卡多德西科洛多至加維雷區。2025年，《El cirecio elga es uno de los trazados más exigintes del calenario or su dureza física y sus largasasensiones en barro》。Lucinda Brand se impuso en la edición 2025年。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227050000 +0800" channel="Eurosport 2">
+    <title lang="es">公路越野世界盃 男子</title>
+    <sub-title lang="es">Gavere</sub-title>
+    <desc lang="es">拉塞克塔羅達德卡多德西科洛多 se dipsuta en Gavere。《El cirecio elga es uno de los trazados más exigentes del calenario po su dureza física y sus largas ascensiones en barro》。2025年。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227070000 +0800" channel="Eurosport 2">
+    <title lang="es">斯諾克英國錦標賽</title>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="Eurosport 2">
+    <title lang="es">山地自行車世界盃 - 總結</title>
+  </programme>
+  <programme start="20261227080000 +0800" stop="20261227100000 +0800" channel="Eurosport 2">
+    <title lang="es">蘇格蘭桌球公開賽</title>
+  </programme>
+  <programme start="20261227100000 +0800" stop="20261227110000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227110000 +0800" stop="20261227120000 +0800" channel="Eurosport 2">
+    <title lang="es">跳台滑雪世界盃 男子 - 恩格爾貝格</title>
+    <sub-title lang="es">Trampolín largo - Día 2</sub-title>
+    <desc lang="es">艾爾·恩薩約綜合賽，以「托內羅·德洛斯·克亞特羅·特拉普林斯為特尼蒂科·迪·迪·洛·科特羅·特拉普林斯」。 El stagronolín naturat de Gross-Titlis-Schanze，位於當地的 suiza de Engelberg 中，仿造的 suele vuelos 長藤 bajo iluminación 人工。El fin de semana cuenta con 與個人相提而出。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227120000 +0800" stop="20261227140000 +0800" channel="Eurosport 2">
+    <title lang="es">蘇格蘭桌球公開賽</title>
+  </programme>
+  <programme start="20261227140000 +0800" stop="20261227170000 +0800" channel="Eurosport 2">
+    <title lang="es">利曼24小時耐力賽 - FIA世界耐力錦標賽</title>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227190000 +0800" channel="Eurosport 2">
+    <title lang="es">蘇格蘭桌球公開賽</title>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227193000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227193000 +0800" stop="20261227200000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 女子 - 達沃斯</title>
+    <sub-title lang="es">Series salida en masa</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227200000 +0800" stop="20261227210000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 女子 - 高雪維爾</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">烏納德·拉斯·特尼卡斯·馬斯(如 el canalenrio en la Copa del mundo de esquí alpino femino)。拉卡雷拉 se disputa de noche en el mítico trazado de Courchevel 1850 年 1850 年 cuenta con un un amen avi 氛圍節慶 vísperas de navideñas。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227210000 +0800" stop="20261227220000 +0800" channel="Eurosport 2">
+    <title lang="es">高山滑雪世界盃 男子 - 馬東納迪康皮利奧</title>
+    <sub-title lang="es">Eslalon - 2ª manga</sub-title>
+    <desc lang="es">瑪丹娜·迪坎皮利奧(義大利)傳奇人物3Tre、聖日爾、聖羅門科、伊科尼科、伊斯卡諾、馬斯庫利諾、普茲迪普塔恩·特拉薩多、米拉蒙蒂。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227220000 +0800" stop="20261227230000 +0800" channel="Eurosport 2">
+    <title lang="es">跳台滑雪世界盃 男子 - 恩格爾貝格</title>
+    <sub-title lang="es">Trampolín largo - Día 2</sub-title>
+    <desc lang="es">艾爾·恩薩約綜合賽，以「托內羅·德洛斯·克亞特羅·特拉普林斯為特尼蒂科·迪·迪·洛·科特羅·特拉普林斯」。 El stagronolín naturat de Gross-Titlis-Schanze，位於當地的 suiza de Engelberg 中，仿造的 suele vuelos 長藤 bajo iluminación 人工。El fin de semana cuenta con 與個人相提而出。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261227230000 +0800" stop="20261228000000 +0800" channel="Eurosport 2">
+    <title lang="es">越野滑雪世界盃 男子 - 達沃斯</title>
+    <sub-title lang="es">Esprín por equipos</sub-title>
+    <desc lang="es">達沃斯聖廣場聖地 el primer bloque de la tempada de la Copa del mundo de esquí de sondo， ntes de parón navideño y el Tour de Ski。La altitud de la estacian suiza es uno los 因特勒克。</desc>
+    <episode-num>S2627</episode-num>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。在拉吉科特的尼蘭詹沙沙球場三場系列賽中，首場T20賽事中的比賽。</desc>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224153000 +0800" channel="TNT Sports 1">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">來自比利時洛恩胡特女子X2O Badkamers Trofefe的賽事。</desc>
+  </programme>
+  <programme start="20261224153000 +0800" stop="20261224160000 +0800" channel="TNT Sports 1">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">比利時洛恩胡特男子X2O Badkamers Trofeee的賽事。</desc>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="TNT Sports 1">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪丹娜市一場斯拉隆的賽事中，由其動作所為。</desc>
+  </programme>
+  <programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="TNT Sports 1">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪娜迪坎皮利奧的兩處斯拉隆活動。</desc>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224173000 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="TNT Sports 1">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TNT Sports 1">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TNT Sports 1">
+    <title lang="en">女子一日國際板球</title>
+    <sub-title lang="en">New Zealand v Bangladesh</sub-title>
+    <desc lang="en">紐西蘭對孟加拉。在陶朗加的貝奧瓦爾系列賽中，第三場也是最後一場ODI賽事中採取行動。</desc>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224201500 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at India v Sri Lanka in the third and final ODI of the series</sub-title>
+    <desc lang="en">回顧印度對斯里蘭卡在系列賽第三場也是最後一次印度印度對決。</desc>
+  </programme>
+  <programme start="20261224201500 +0800" stop="20261224211500 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。在拉吉科特的尼蘭詹沙沙球場三場系列賽中，首場T20賽事中的比賽。</desc>
+  </programme>
+  <programme start="20261224211500 +0800" stop="20261225011500 +0800" channel="TNT Sports 1">
+    <title lang="en">現場直播國際T20板球</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中第二場T20賽事的轉播報導，由卡塔克球場轉播。</desc>
+  </programme>
+  <programme start="20261225011500 +0800" stop="20261225013000 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225020000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際帆船GP賽 - 巔峰對決</title>
+    <sub-title lang="en">Twice a runner-up, Nathan Outteridge returns to fight for SailGP's biggest prize</sub-title>
+    <desc lang="en">納森·奧特里奇兩次獲得亞軍，重返賽爾GP爭奪最大獎項。</desc>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TNT Sports 1">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225030000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超聯賽前瞻</title>
+    <sub-title lang="en">A look ahead to all the upcoming action in the top flight</sub-title>
+    <desc lang="en">展望即將在頂級飛行中展開的所有行動。</desc>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225033000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超 - 巨星面對面</title>
+    <sub-title lang="en">A conversation with Dutch twins Jurrien and Quinten Timber</sub-title>
+    <desc lang="en">與荷蘭雙胞胎Jarrien和Quinten Timber的對談。</desc>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="TNT Sports 1">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TNT Sports 1">
+    <title lang="en">歐霸盃及歐協聯雜誌</title>
+    <sub-title lang="en">A review of the action so far in the Conference League</sub-title>
+    <desc lang="en">關於聯盟聯盟迄今行動情況的檢討。</desc>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225053000 +0800" channel="TNT Sports 1">
+    <title lang="en">訓練日</title>
+    <sub-title lang="en">A look back at the best of Training Day as sporting stars train with modern day pros</sub-title>
+    <desc lang="en">回顧體育明星與現代職業選手一同訓練的最佳訓練日。</desc>
+  </programme>
+  <programme start="20261225053000 +0800" stop="20261225060000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超聯賽前瞻</title>
+    <sub-title lang="en">A look ahead to all the upcoming action in the top flight</sub-title>
+    <desc lang="en">展望即將在頂級飛行中展開的所有行動。</desc>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225070000 +0800" channel="TNT Sports 1">
+    <title lang="en">女子一日國際板球</title>
+    <sub-title lang="en">New Zealand v Bangladesh</sub-title>
+    <desc lang="en">紐西蘭對孟加拉。在陶朗加的貝奧瓦爾系列賽中，第三場也是最後一場ODI賽事中採取行動。</desc>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225083000 +0800" channel="TNT Sports 1">
+    <title lang="en">歐洲冠軍聯賽 - 決賽的故事</title>
+    <sub-title lang="en">Including Barcelona v Manchester United from 2009</sub-title>
+    <desc lang="en">回顧2009年巴塞隆納與曼徹斯特聯隊之間的決賽。此外，再次回顧皇家馬德里與瓦倫西亞之間歐洲盃歷史上首場全西班牙決賽。</desc>
+  </programme>
+  <programme start="20261225083000 +0800" stop="20261225090000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際帆船GP賽 - 巔峰對決</title>
+    <sub-title lang="en">Twice a runner-up, Nathan Outteridge returns to fight for SailGP's biggest prize</sub-title>
+    <desc lang="en">納森·奧特里奇兩次獲得亞軍，重返賽爾GP爭奪最大獎項。</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225093000 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261225093000 +0800" stop="20261225100000 +0800" channel="TNT Sports 1">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225113000 +0800" channel="TNT Sports 1">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261225113000 +0800" stop="20261225120000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超傳奇</title>
+    <sub-title lang="en">A profile of former Arsenal and France midfielder Robert Pires</sub-title>
+    <desc lang="en">本集介紹了羅伯特·皮雷斯，他是阿森納無敵隊中始終存在且具代表性的人物，並隨後為槍手隊出賽189場。</desc>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超傳奇</title>
+    <sub-title lang="en">The career of former Liverpool defender Jamie Carragher</sub-title>
+    <desc lang="en">前利物浦後衛傑米·卡拉格的職業生涯，他於1997年至2013年間，曾為家鄉球隊出場508次英超聯賽。</desc>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225130000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超傳奇</title>
+    <sub-title lang="en">A profile of Paolo Di Canio</sub-title>
+    <desc lang="en">保羅·迪卡西歐的簡介，這位神秘的前雪菲爾星期三、西漢姆聯隊和查爾頓前鋒在近200場英超聯賽出賽中攻入67球。</desc>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225133000 +0800" channel="TNT Sports 1">
+    <title lang="en">澳洲女子足球聯賽精華</title>
+    <sub-title lang="en">Action from the eighth round of fixtures</sub-title>
+    <desc lang="en">第八輪賽事的出賽。</desc>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="TNT Sports 1">
+    <title lang="en">澳職精華</title>
+    <sub-title lang="en">Action from the ninth round of fixtures</sub-title>
+    <desc lang="en">第九輪賽程中的動作。</desc>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="TNT Sports 1">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225150000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超進球秀</title>
+    <sub-title lang="en">Relive all the best goals and action from the top flight</sub-title>
+    <desc lang="en">透過快速節奏的亮點和另類角度，重溫頂級飛行中所有最佳目標與動作。</desc>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225153000 +0800" channel="TNT Sports 1">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261225153000 +0800" stop="20261225160000 +0800" channel="TNT Sports 1">
+    <title lang="en">UIM水上摩托車世界錦標賽</title>
+    <sub-title lang="en">A review of the season</sub-title>
+    <desc lang="en">本季回顧。</desc>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225170000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225183000 +0800" channel="TNT Sports 1">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261225183000 +0800" stop="20261225190000 +0800" channel="TNT Sports 1">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">來自比利時洛恩胡特女子X2O Badkamers Trofefe的賽事。</desc>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225193000 +0800" channel="TNT Sports 1">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">比利時洛恩胡特男子X2O Badkamers Trofeee的賽事。</desc>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225203000 +0800" channel="TNT Sports 1">
+    <title lang="en">尋夢與開拓</title>
+    <sub-title lang="en">Darkfest Mountain Bike Festival</sub-title>
+    <desc lang="en">黑暗節山地自行車節。</desc>
+  </programme>
+  <programme start="20261225203000 +0800" stop="20261225214500 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：公路越野賽</title>
+    <sub-title lang="en">Coverage from the women's Superprestige race</sub-title>
+    <desc lang="en">來自比利時赫斯登佐爾德女子超級普雷西迪比賽的報導。</desc>
+  </programme>
+  <programme start="20261225214500 +0800" stop="20261225220000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超重播</title>
+    <sub-title lang="en">A whirlwind catch-up from the weekend's top-flight matches</sub-title>
+    <desc lang="en">週末頂級賽事的精彩對決，全場皆包含進球與主要談話要點。</desc>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225233000 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：公路越野賽</title>
+    <sub-title lang="en">Coverage from the men's Superprestige race</sub-title>
+    <desc lang="en">男子超級普雷西迪比賽的轉播範圍，該賽事在比利時的赫斯登·佐爾德舉行。</desc>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261225234500 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261225234500 +0800" stop="20261226000000 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at India v Sri Lanka in the first T20 of the series</sub-title>
+    <desc lang="en">回顧本系列賽首場T20賽事中的印度對斯里蘭卡。</desc>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226020000 +0800" channel="TNT Sports 1">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="TNT Sports 1">
+    <title lang="en">UIM水上摩托車世界錦標賽</title>
+    <sub-title lang="en">A review of the season</sub-title>
+    <desc lang="en">本季回顧。</desc>
+  </programme>
+  <programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="TNT Sports 1">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261226024500 +0800" stop="20261226031500 +0800" channel="TNT Sports 1">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226031500 +0800" channel="TNT Sports 1">
+    <title lang="en">英超重播</title>
+    <sub-title lang="en">A whirlwind catch-up from the weekend's top-flight matches</sub-title>
+    <desc lang="en">週末頂級賽事的精彩對決，全場皆包含進球與主要談話要點。</desc>
+  </programme>
+  <programme start="20261226031500 +0800" stop="20261226034500 +0800" channel="TNT Sports 1">
+    <title lang="en">英超故事</title>
+    <sub-title lang="en">A Premier League Hall of Fame inductee Sol Campbell</sub-title>
+    <desc lang="en">英格蘭超級足球名人堂入選者索爾·坎貝爾。</desc>
+  </programme>
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超故事</title>
+    <sub-title lang="en">A Premier League Hall of Fame inductee Sol Campbell</sub-title>
+    <desc lang="en">英格蘭超級足球名人堂入選者索爾·坎貝爾。</desc>
+  </programme>
+  <programme start="20261226034500 +0800" stop="20261226041500 +0800" channel="TNT Sports 1">
+    <title lang="en">英超 - 巨星面對面</title>
+    <sub-title lang="en">A conversation with Dutch twins Jurrien and Quinten Timber</sub-title>
+    <desc lang="en">與荷蘭雙胞胎Jarrien和Quinten Timber的對談。</desc>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超 - 巨星面對面</title>
+    <sub-title lang="en">A conversation with Dutch twins Jurrien and Quinten Timber</sub-title>
+    <desc lang="en">與荷蘭雙胞胎Jarrien和Quinten Timber的對談。</desc>
+  </programme>
+  <programme start="20261226041500 +0800" stop="20261226051500 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226053000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261226051500 +0800" stop="20261226071500 +0800" channel="TNT Sports 1">
+    <title lang="en">Test Cricket Highlights</title>
+    <sub-title lang="en">A review of Australia v New Zealand in the Second Test of the series</sub-title>
+    <desc lang="en">該系列第二測試賽中對澳洲對紐西蘭的評價。</desc>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226073000 +0800" channel="TNT Sports 1">
+    <title lang="en">Test Cricket Highlights</title>
+    <sub-title lang="en">A review of Australia v New Zealand in the Second Test of the series</sub-title>
+    <desc lang="en">該系列第二測試賽中對澳洲對紐西蘭的評價。</desc>
+  </programme>
+  <programme start="20261226071500 +0800" stop="20261226153000 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：測試板球賽</title>
+    <sub-title lang="en">Australia v New Zealand</sub-title>
+    <desc lang="en">澳大利亞對紐西蘭。墨爾本板球場在四場比賽系列賽中第三次測試的第一天報導。</desc>
+  </programme>
+  <programme start="20261226073000 +0800" stop="20261226153000 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：測試板球賽</title>
+    <sub-title lang="en">Australia v New Zealand</sub-title>
+    <desc lang="en">澳大利亞對紐西蘭。墨爾本板球場在四場比賽系列賽中第三次測試的第一天報導。</desc>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226163000 +0800" channel="TNT Sports 1">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261226163000 +0800" stop="20261226184500 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：澳洲職業足球聯賽</title>
+    <sub-title lang="en">Western Sydney Wanderers v Newcastle Jets (Kick-off 8.40am)</sub-title>
+    <desc lang="en">西雪梨流浪者隊對陣紐卡索噴射機隊(8點40分起球)。來自雪梨康姆班克體育場的澳洲頂級賽事轉播。</desc>
+  </programme>
+  <programme start="20261226184500 +0800" stop="20261226190000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超重播</title>
+    <sub-title lang="en">A whirlwind catch-up from the weekend's top-flight matches</sub-title>
+    <desc lang="en">週末頂級賽事的精彩對決，全場皆包含進球與主要談話要點。</desc>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226230000 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：英超聯賽</title>
+    <sub-title lang="en">Aston Villa v Leeds United (Kick-off 12.30pm)</sub-title>
+    <desc lang="en">阿士東維拉對利茲聯隊(12點30分禁賽)。維拉公園隊對頂級賽事的轉播報導。</desc>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227011500 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：英格蘭橄欖球超級聯賽</title>
+    <sub-title lang="en">Bristol Bears v Newcastle Red Bulls (Kick-off 3.05pm)</sub-title>
+    <desc lang="en">布里斯托熊隊對陣紐卡索紅牛隊(下午3點05分禁賽)。阿什頓門對比賽的轉播。</desc>
+  </programme>
+  <programme start="20261227011500 +0800" stop="20261227034500 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：英格蘭橄欖球超級聯賽</title>
+    <sub-title lang="en">Sale Sharks v Gloucester Rugby (Kick-off 5.30pm)</sub-title>
+    <desc lang="en">薩爾·鯊魚隊對陣格洛斯特橄欖球隊(下午5點30分禁賽)，比賽轉播範圍從科普阿克球場轉播。</desc>
+  </programme>
+  <programme start="20261227034500 +0800" stop="20261227041500 +0800" channel="TNT Sports 1">
+    <title lang="en">賽後分析</title>
+    <sub-title lang="en">TNT Sports pundits break down the latest ongoing in the world of sports</sub-title>
+    <desc lang="en">TNT體育專家分析了體育界最新動態。</desc>
+  </programme>
+  <programme start="20261227041500 +0800" stop="20261227043000 +0800" channel="TNT Sports 1">
+    <title lang="en">經典賽事</title>
+    <sub-title lang="en">A series exploring legendary winter sport venues</sub-title>
+    <desc lang="en">一系列探索傳奇冬季運動場館，以及這些經典舞台文化意義的探索。</desc>
+  </programme>
+  <programme start="20261227043000 +0800" stop="20261227050000 +0800" channel="TNT Sports 1">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's World Cup event in Gavere, Belgium</sub-title>
+    <desc lang="en">比利時加維爾男子世界盃賽事的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227053000 +0800" channel="TNT Sports 1">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's World Cup event in Gavere, Belgium</sub-title>
+    <desc lang="en">比利時加維爾女子世界盃賽事的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227053000 +0800" stop="20261227063000 +0800" channel="TNT Sports 1">
+    <title lang="en">尋夢與開拓</title>
+    <sub-title lang="en">Darkfest Mountain Bike Festival</sub-title>
+    <desc lang="en">黑暗節山地自行車節。</desc>
+  </programme>
+  <programme start="20261227063000 +0800" stop="20261227073000 +0800" channel="TNT Sports 1">
+    <title lang="en">Test Cricket Highlights</title>
+    <sub-title lang="en">Australia v New Zealand</sub-title>
+    <desc lang="en">澳大利亞對紐西蘭。從墨爾本板球場舉行的四場系列賽第三場測試賽第一天起採取行動。</desc>
+  </programme>
+  <programme start="20261227073000 +0800" stop="20261227153000 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：測試板球賽</title>
+    <sub-title lang="en">Australia v New Zealand</sub-title>
+    <desc lang="en">澳大利亞對紐西蘭。墨爾本板球場在四場比賽系列賽中第三次測試的第二天報導。</desc>
+  </programme>
+  <programme start="20261227153000 +0800" stop="20261227170000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超</title>
+    <sub-title lang="en">Aston Villa v Leeds United</sub-title>
+    <desc lang="en">阿斯頓維拉 v 利茲聯</desc>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227190000 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：澳洲職業足球聯賽</title>
+    <sub-title lang="en">Adelaide United v Central Coast Mariners (Kick-off 9.00am)</sub-title>
+    <desc lang="en">阿德萊德聯隊對中海岸水手隊(上午9點起球)。來自阿德萊德庫柏體育場的澳洲頂級賽事轉播。</desc>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227193000 +0800" channel="TNT Sports 1">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261227193000 +0800" stop="20261227200000 +0800" channel="TNT Sports 1">
+    <title lang="en">英超 - 巨星面對面</title>
+    <sub-title lang="en">A conversation with Dutch twins Jurrien and Quinten Timber</sub-title>
+    <desc lang="en">與荷蘭雙胞胎Jarrien和Quinten Timber的對談。</desc>
+  </programme>
+  <programme start="20261227200000 +0800" stop="20261227210000 +0800" channel="TNT Sports 1">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Bristol Bears v Newcastle Red Bulls</sub-title>
+    <desc lang="en">布里斯托熊隊對陣紐卡索紅牛隊。</desc>
+  </programme>
+  <programme start="20261227210000 +0800" stop="20261227213000 +0800" channel="TNT Sports 1">
+    <title lang="en">賽後分析</title>
+    <sub-title lang="en">TNT Sports pundits break down the latest ongoing in the world of sports</sub-title>
+    <desc lang="en">TNT體育專家分析了體育界最新動態。</desc>
+  </programme>
+  <programme start="20261227213000 +0800" stop="20261227223000 +0800" channel="TNT Sports 1">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Sale Sharks v Gloucester Rugby</sub-title>
+    <desc lang="en">出售鯊魚隊對陣格洛斯特橄欖球隊。</desc>
+  </programme>
+  <programme start="20261227223000 +0800" stop="20261228011500 +0800" channel="TNT Sports 1">
+    <title lang="en">直播：英格蘭橄欖球超級聯賽</title>
+    <sub-title lang="en">Exeter Chiefs v Saracens (Kick-off 3.05pm)</sub-title>
+    <desc lang="en">艾克塞特酋長隊對陣薩拉森隊(下午3點05分禁賽)。桑迪公園球場轉播比賽內容。</desc>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2005/06 season</sub-title>
+    <desc lang="en">回顧2005/06賽季的最佳進球。蒂埃里·亨利成為聯盟歷史上首位四次贏得金靴獎的球員，攻入27球，攻入最佳球。</desc>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2006/07 season</sub-title>
+    <desc lang="en">回顧2006/07賽季的最佳進球。切爾西的迪迪埃·德羅巴攻入20顆進球，領先班尼·麥卡錫(18球)和克里斯蒂亞諾·羅納度。</desc>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the best goals from the 2007/08 season</sub-title>
+    <desc lang="en">回顧2007/08賽季的最佳進球。克里斯蒂亞諾·羅納度在進球數方面以31顆進球位居首，領先費爾南多·托雷斯和艾曼紐·阿德巴約，攻入24球。</desc>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2008/09 season</sub-title>
+    <desc lang="en">回顧2008/09賽季的最佳進球。切爾西前鋒尼古拉斯·阿內爾卡攻入金靴獎19球，擊敗克里斯蒂亞諾·羅納度奪得該獎項。</desc>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2009/10 season</sub-title>
+    <desc lang="en">我們重新回顧了2009/2010賽季的最佳進球。在他為切爾西隊表現最出色的賽季中，迪迪埃·德羅巴攻入29球，領先韋恩·魯尼3球，奪得金靴獎。</desc>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2010/11 season</sub-title>
+    <desc lang="en">回顧2010/2011賽季的最佳進球。迪米塔·貝爾巴托夫與卡洛斯·特維斯共同攻入20球，領先於羅賓·范佩西，他最終攻入18球。</desc>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2011/12 season</sub-title>
+    <desc lang="en">回顧2011/12賽季的最佳進球。羅賓·范佩西在阿森納的最後一個賽季中攻入30顆進球，最終以3顆進球領先韋恩·魯尼。</desc>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the top strikes from the 2012/13 season</sub-title>
+    <desc lang="en">回顧2012/13賽季的頂級射門表現。羅賓·范佩西攻入26顆進球，比路易斯·蘇亞雷斯領先3顆，在加雷斯·貝爾前有5次領先，位居榜首。</desc>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the top goals from the 2013/14 season</sub-title>
+    <desc lang="en">回顧2013/14賽季的頂級進球。路易斯·蘇亞雷斯在安菲爾德隊的最後一個賽季，攻入31球，比隊友丹尼爾·斯圖里奇領先10球，攻入全球。</desc>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the most memorable goals from the 2014/15 season</sub-title>
+    <desc lang="en">回顧2014/15賽季最令人難忘的進球。塞爾吉奧·阿奎羅攻入金靴獎，攻入26球，領先哈里·凱恩5球，在迪亞戈·科斯塔前攻入6球。</desc>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the top goals from the 2015/16 season</sub-title>
+    <desc lang="en">回顧2015/16賽季的頂級進球。哈利·凱恩擊敗了塞爾吉奧·阿奎羅和傑米·瓦迪，擊敗了金靴獎，而沃特福德的奧迪恩·伊加洛和特洛伊·迪尼也表現出色。</desc>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the best goals from the 2016/17 season</sub-title>
+    <desc lang="en">回顧2016/17賽季的最佳進球。哈里·凱恩連續第二個賽季以29顆進球贏得金靴獎，在熱刺最近兩場比賽中攻入7球。</desc>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225030000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the best goals from the 2017/18 season</sub-title>
+    <desc lang="en">回顧2017/18賽季的最佳進球。利物浦的穆罕默德·薩拉赫在兩名球員攻入30球後，成功攻入哈里·凱恩，成功攻入金靴獎。</desc>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">Revisit the best goals from the 2018/19 season</sub-title>
+    <desc lang="en">重新審視2018/19賽季的最佳進球。繼皮埃爾·埃梅里克-奧巴美揚與利物浦二重組合莫·薩拉赫和薩迪奧·馬內同為最佳射手後，三位球員共同獲得金靴獎。</desc>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals from the 2019/20 Premier League season</sub-title>
+    <desc lang="en">2019/20 年英超賽季最佳進球。</desc>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the best goals from the 2020/21 season</sub-title>
+    <desc lang="en">回顧2020/21賽季的最佳進球。</desc>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225070000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the best goals from the 2021/22 season</sub-title>
+    <desc lang="en">回顧2021/22賽季的最佳進球。穆罕默德·薩拉赫與孫興慜本季共同攻入金靴獎，各攻入23球。</desc>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225080000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the best goals of the 2022/23 season</sub-title>
+    <desc lang="en">回顧2022/23賽季的最佳進球。</desc>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">The best goals of the 2023/24 season</sub-title>
+    <desc lang="en">2023/24 賽季最佳進球。</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225100000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look at the best goals from the 2024/25 season</sub-title>
+    <desc lang="en">看看2024/25賽季的最佳進球，包括奧馬爾·馬穆什、穆罕默德·薩拉赫、科爾·帕爾默等人的精彩表現。</desc>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225110000 +0800" channel="TNT Sports 2">
+    <title lang="en">歐霸盃及歐協聯雜誌</title>
+    <sub-title lang="en">A review of the action so far in the Conference League</sub-title>
+    <desc lang="en">關於聯盟聯盟迄今行動情況的檢討。</desc>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225120000 +0800" channel="TNT Sports 2">
+    <title lang="en">女子一日國際板球</title>
+    <sub-title lang="en">New Zealand v Bangladesh</sub-title>
+    <desc lang="en">紐西蘭對孟加拉。威靈頓大提羅盆地保護區在三場比賽系列賽中首度出戰ODI。</desc>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225130000 +0800" channel="TNT Sports 2">
+    <title lang="en">女子一日國際板球</title>
+    <sub-title lang="en">New Zealand v Bangladesh</sub-title>
+    <desc lang="en">紐西蘭對孟加拉。在陶朗加的貝奧瓦爾三場系列賽中，第二場ODI賽事中採取的行動。</desc>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225140000 +0800" channel="TNT Sports 2">
+    <title lang="en">女子一日國際板球</title>
+    <sub-title lang="en">New Zealand v Bangladesh</sub-title>
+    <desc lang="en">紐西蘭對孟加拉。在陶朗加的貝奧瓦爾系列賽中，第三場也是最後一場ODI賽事中採取行動。</desc>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225150000 +0800" channel="TNT Sports 2">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225160000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2005/06 season</sub-title>
+    <desc lang="en">回顧2005/06賽季，切爾西以衛冕冠軍身分參賽。</desc>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225170000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2006/07 season</sub-title>
+    <desc lang="en">2006/07賽季回顧。艾希莉·柯爾在切爾西展開人生，阿森納·溫格慶祝他執教的第十年，西漢姆則搶購了卡洛斯·特維斯和哈維爾·馬斯切拉諾。</desc>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225180000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2007/08 season</sub-title>
+    <desc lang="en">2007/08賽季回顧。穆里尼奧首次擔任切爾西主帥，最終落幕，克里斯蒂亞諾·羅納度位居進球榜首位，富勒姆大幅逃過了降級。</desc>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225190000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2008/09 season</sub-title>
+    <desc lang="en">2008/09賽季回顧。曼徹斯特城在新主場接連開啟新時代，曼聯連續第三年奪冠，紐卡索則大幅降級。</desc>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2010/11 season</sub-title>
+    <desc lang="en">2010/11賽季回顧。曼聯超越利物浦18個頂級聯賽冠軍紀錄，曼城成功簽下亞亞·圖雷，而狼隊則大幅避免了降級。</desc>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2012/13 season</sub-title>
+    <desc lang="en">2012/13賽季回顧。亞歷克斯·弗格森爵士結束了他的教練生涯，曼徹斯特聯隊奪得了第13座英超冠軍，而足總盃冠軍維根則被降級。</desc>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225220000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2014/15 season</sub-title>
+    <desc lang="en">2014/15 賽季回顧。艾登·夏薩德出色的表現，幫助切爾西奪得第五個冠軍，而新近推廣的伯恩利和QPR立即重返冠軍賽。</desc>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225230000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A review of the 2015/16 season</sub-title>
+    <desc lang="en">2015/16賽季回顧。萊斯特城震驚了足球界，穆里尼奧在切爾西的第二次執教生涯結束，紐卡索也進入第二級聯賽。</desc>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2016/17 Premier League season</sub-title>
+    <desc lang="en">回顧2016/17年英超賽季，切爾西奪得第五次英超冠軍，而衛冕冠軍萊斯特城也創下了史上最差的冠軍防守紀錄。</desc>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2019/20 season</sub-title>
+    <desc lang="en">回顧2019/20賽季。</desc>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="TNT Sports 2">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超聯賽前瞻</title>
+    <sub-title lang="en">A look ahead to all the upcoming action in the top flight</sub-title>
+    <desc lang="en">展望即將在頂級飛行中展開的所有行動。</desc>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226030000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2020/21 Premier League season</sub-title>
+    <desc lang="en">回顧2020/21年英超賽季。</desc>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226040000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2021/22 season</sub-title>
+    <desc lang="en">回顧2021/22賽季。</desc>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226050000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2022/23 season</sub-title>
+    <desc lang="en">回顧2022/23賽季。</desc>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226060000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2023/24 season</sub-title>
+    <desc lang="en">回顧2023/24賽季。</desc>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226070000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超經典賽事</title>
+    <sub-title lang="en">A look back at the 2024/25 season</sub-title>
+    <desc lang="en">回顧2024/25賽季。</desc>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226073000 +0800" channel="TNT Sports 2">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261226073000 +0800" stop="20261226080000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超聯賽前瞻</title>
+    <sub-title lang="en">A look ahead to all the upcoming action in the top flight</sub-title>
+    <desc lang="en">展望即將在頂級飛行中展開的所有行動。</desc>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226083000 +0800" channel="TNT Sports 2">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="TNT Sports 2">
+    <title lang="en">歐洲冠軍聯賽 - 決賽的故事</title>
+    <sub-title lang="en">Barcelona v Manchester United and FC Porto v Monaco</sub-title>
+    <desc lang="en">回顧2011年巴塞隆納對陣曼徹斯特聯隊的難忘勝利。此外，還有2004年波爾圖與摩納哥之間決賽的精彩片段。</desc>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226093000 +0800" channel="TNT Sports 2">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261226093000 +0800" stop="20261226100000 +0800" channel="TNT Sports 2">
+    <title lang="en">國際帆船GP賽 - 巔峰對決</title>
+    <sub-title lang="en">Twice a runner-up, Nathan Outteridge returns to fight for SailGP's biggest prize</sub-title>
+    <desc lang="en">納森·奧特里奇兩次獲得亞軍，重返賽爾GP爭奪最大獎項。</desc>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226110000 +0800" channel="TNT Sports 2">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="TNT Sports 2">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261226113000 +0800" stop="20261226130000 +0800" channel="TNT Sports 2">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226140000 +0800" channel="TNT Sports 2">
+    <title lang="en">釣魚：岸邊</title>
+    <sub-title lang="en">Rob Hughes and Andy Ford head for a session at Viaduct Fishery</sub-title>
+    <desc lang="en">捕撈鯉魚進入冬季，休希與福迪將前往海道漁業公司進行一場訓練。</desc>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超聯賽前瞻</title>
+    <sub-title lang="en">A look ahead to all the upcoming action in the top flight</sub-title>
+    <desc lang="en">展望即將在頂級飛行中展開的所有行動。</desc>
+  </programme>
+  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="TNT Sports 2">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="TNT Sports 2">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="TNT Sports 2">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超故事</title>
+    <sub-title lang="en">A Premier League Hall of Fame inductee Sol Campbell</sub-title>
+    <desc lang="en">英格蘭超級足球名人堂入選者索爾·坎貝爾。</desc>
+  </programme>
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超 - 巨星面對面</title>
+    <sub-title lang="en">A conversation with Dutch twins Jurrien and Quinten Timber</sub-title>
+    <desc lang="en">與荷蘭雙胞胎Jarrien和Quinten Timber的對談。</desc>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="TNT Sports 2">
+    <title lang="en">英超聯賽前瞻</title>
+    <sub-title lang="en">A look ahead to all the upcoming action in the top flight</sub-title>
+    <desc lang="en">展望即將在頂級飛行中展開的所有行動。</desc>
+  </programme>
+  <programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="TNT Sports 2">
+    <title lang="en">夢幻足球秀</title>
+    <sub-title lang="en">The Fantasy Premier League experts look ahead to gameweek 17</sub-title>
+    <desc lang="en">夢幻英超聯賽專家期待第17週的比賽。</desc>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="TNT Sports 2">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261226183000 +0800" stop="20261226193000 +0800" channel="TNT Sports 2">
+    <title lang="en">釣魚：岸邊</title>
+    <sub-title lang="en">Rob Hughes and Andy Ford head for a session at Viaduct Fishery</sub-title>
+    <desc lang="en">捕撈鯉魚進入冬季，休希與福迪將前往海道漁業公司進行一場訓練。</desc>
+  </programme>
+  <programme start="20261226193000 +0800" stop="20261226203000 +0800" channel="TNT Sports 2">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261226203000 +0800" stop="20261226220000 +0800" channel="TNT Sports 2">
+    <title lang="en">直播：公路越野賽</title>
+    <sub-title lang="en">Coverage of the latest women's World Cup event</sub-title>
+    <desc lang="en">最新女子世界盃賽事在比利時加維爾舉行的報導。</desc>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226233000 +0800" channel="TNT Sports 2">
+    <title lang="en">直播：公路越野賽</title>
+    <sub-title lang="en">Coverage of the latest men's World Cup event</sub-title>
+    <desc lang="en">最新男子世界盃賽事在比利時加維爾舉行的報導。</desc>
+  </programme>
+  <programme start="20261226233000 +0800" stop="20261227003000 +0800" channel="TNT Sports 2">
+    <title lang="en">尋夢與開拓</title>
+    <sub-title lang="en">Darkfest Mountain Bike Festival</sub-title>
+    <desc lang="en">黑暗節山地自行車節。</desc>
+  </programme>
+  <programme start="20261227003000 +0800" stop="20261227004500 +0800" channel="TNT Sports 2">
+    <title lang="en">經典賽事</title>
+    <sub-title lang="en">A series exploring legendary winter sport venues</sub-title>
+    <desc lang="en">一系列探索傳奇冬季運動場館，以及這些經典舞台文化意義的探索。</desc>
+  </programme>
+  <programme start="20261227004500 +0800" stop="20261227010000 +0800" channel="TNT Sports 2">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at India v Sri Lanka in the first T20 of the series</sub-title>
+    <desc lang="en">回顧本系列賽首場T20賽事中的印度對斯里蘭卡。</desc>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227020000 +0800" channel="TNT Sports 2">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261227020000 +0800" stop="20261227030000 +0800" channel="TNT Sports 2">
+    <title lang="en">Test Cricket Highlights</title>
+    <sub-title lang="en">Australia v New Zealand</sub-title>
+    <desc lang="en">澳大利亞對紐西蘭。從墨爾本板球場舉行的四場系列賽第三場測試賽第一天起採取行動。</desc>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227043000 +0800" channel="TNT Sports 2">
+    <title lang="en">澳洲網球公開賽</title>
+    <sub-title lang="en">Action from Aryna Sabalenka v Elena Rybakina in the women's singles final</sub-title>
+    <desc lang="en">由艾琳娜·薩巴倫卡對艾蓮娜·萊巴金娜在女子單決賽中的動作。</desc>
+  </programme>
+  <programme start="20261227043000 +0800" stop="20261227060000 +0800" channel="TNT Sports 2">
+    <title lang="en">澳洲網球公開賽</title>
+    <sub-title lang="en">Action from Novak Djokovic v Carlos Alcaraz in the men's singles final</sub-title>
+    <desc lang="en">諾瓦克·喬科維奇對卡洛斯·阿爾卡拉斯在男子單決賽中的比賽。</desc>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="TNT Sports 2">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Bristol Bears v Newcastle Red Bulls</sub-title>
+    <desc lang="en">布里斯托熊隊對陣紐卡索紅牛隊。</desc>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="TNT Sports 2">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Sale Sharks v Gloucester Rugby</sub-title>
+    <desc lang="en">出售鯊魚隊對陣格洛斯特橄欖球隊。</desc>
+  </programme>
+  <programme start="20261227080000 +0800" stop="20261227083000 +0800" channel="TNT Sports 2">
+    <title lang="en">賽後分析</title>
+    <sub-title lang="en">TNT Sports pundits break down the latest ongoing in the world of sports</sub-title>
+    <desc lang="en">TNT體育專家分析了體育界最新動態。</desc>
+  </programme>
+  <programme start="20261227083000 +0800" stop="20261227090000 +0800" channel="TNT Sports 2">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's World Cup event in Gavere, Belgium</sub-title>
+    <desc lang="en">比利時加維爾男子世界盃賽事的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227090000 +0800" stop="20261227093000 +0800" channel="TNT Sports 2">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's World Cup event in Gavere, Belgium</sub-title>
+    <desc lang="en">比利時加維爾女子世界盃賽事的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227093000 +0800" stop="20261227110000 +0800" channel="TNT Sports 2">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227110000 +0800" stop="20261227120000 +0800" channel="TNT Sports 2">
+    <title lang="en">歐洲冠軍聯賽 榮耀之路</title>
+    <sub-title lang="en">A look back at Manchester United's 1998/99 Champions League success</sub-title>
+    <desc lang="en">我們重溫曼聯1998/99年歐洲冠軍聯賽的成功。從小組賽中與巴塞隆納以3比3戰平兩場，到他們對陣拜仁慕尼黑的著名決賽勝利。</desc>
+  </programme>
+  <programme start="20261227120000 +0800" stop="20261227121500 +0800" channel="TNT Sports 2">
+    <title lang="en">經典賽事</title>
+    <sub-title lang="en">A series exploring legendary winter sport venues</sub-title>
+    <desc lang="en">一系列探索傳奇冬季運動場館，以及這些經典舞台文化意義的探索。</desc>
+  </programme>
+  <programme start="20261227121500 +0800" stop="20261227141500 +0800" channel="TNT Sports 2">
+    <title lang="en">直播：澳洲女子足球聯賽</title>
+    <sub-title lang="en">Melbourne City Women v Sydney FC Women (Kick-off 4.15am)</sub-title>
+    <desc lang="en">墨爾本城女足對陣雪梨FC女子隊(比賽於凌晨4點15分起跑)。比賽轉播範圍來自墨爾本的AAMID公園球場。</desc>
+  </programme>
+  <programme start="20261227141500 +0800" stop="20261227144500 +0800" channel="TNT Sports 2">
+    <title lang="en">英超 - 巨星面對面</title>
+    <sub-title lang="en">A conversation with Dutch twins Jurrien and Quinten Timber</sub-title>
+    <desc lang="en">與荷蘭雙胞胎Jarrien和Quinten Timber的對談。</desc>
+  </programme>
+  <programme start="20261227144500 +0800" stop="20261227150000 +0800" channel="TNT Sports 2">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="TNT Sports 2">
+    <title lang="en">直播：澳洲職業足球聯賽</title>
+    <sub-title lang="en">Melbourne City v Auckland FC (Kick-off 7.00am)</sub-title>
+    <desc lang="en">墨爾本城對奧克蘭足球俱樂部(比賽於上午7點起)。來自墨爾本AAMI公園的澳洲頂級賽事轉播。</desc>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227173000 +0800" channel="TNT Sports 2">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261227173000 +0800" stop="20261227183000 +0800" channel="TNT Sports 2">
+    <title lang="en">浪琴表國際馬聯場地障礙世界盃</title>
+    <sub-title lang="en">Action from the seventh event of the season in London</sub-title>
+    <desc lang="en">從本季第七次在倫敦舉行的賽事中進行。</desc>
+  </programme>
+  <programme start="20261227183000 +0800" stop="20261227190000 +0800" channel="TNT Sports 2">
+    <title lang="en">國際帆船GP賽 - 巔峰對決</title>
+    <sub-title lang="en">Twice a runner-up, Nathan Outteridge returns to fight for SailGP's biggest prize</sub-title>
+    <desc lang="en">納森·奧特里奇兩次獲得亞軍，重返賽爾GP爭奪最大獎項。</desc>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227191500 +0800" channel="TNT Sports 2">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at the best batting action from the First Test between Sri Lanka and India</sub-title>
+    <desc lang="en">回顧斯里蘭卡與印度首次測試賽中最佳的擊球動作。</desc>
+  </programme>
+  <programme start="20261227191500 +0800" stop="20261227201500 +0800" channel="TNT Sports 2">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。在拉吉科特的尼蘭詹沙沙球場三場系列賽中，首場T20賽事中的比賽。</desc>
+  </programme>
+  <programme start="20261227201500 +0800" stop="20261227211500 +0800" channel="TNT Sports 2">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261227211500 +0800" stop="20261228011500 +0800" channel="TNT Sports 2">
+    <title lang="en">現場直播國際T20板球</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。馬哈拉施特拉邦板球協會體育場在浦那對系列賽中第三場也是最後一場T20賽事的轉播。</desc>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐足總歐洲聯賽與歐洲協會聯賽精華節目</title>
+    <sub-title lang="en">All the best action from the latest round of fixtures</sub-title>
+    <desc lang="en">最新一輪賽程中最棒的一場動作。</desc>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐足總歐洲聯賽與歐洲協會聯賽精華節目</title>
+    <sub-title lang="en">All the best action from the latest round of fixtures</sub-title>
+    <desc lang="en">最新一輪賽程中最棒的一場動作。</desc>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐足總歐洲聯賽與歐洲協會聯賽精華節目</title>
+    <sub-title lang="en">All the best action from the latest round of fixtures</sub-title>
+    <desc lang="en">最新一輪賽程中最棒的一場動作。</desc>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐足總歐洲聯賽與歐洲協會聯賽精華節目</title>
+    <sub-title lang="en">All the best action from the latest round of fixtures</sub-title>
+    <desc lang="en">最新一輪賽事中，包括水晶宮對陣霍芬海姆的TSG，以及桑德蘭對薩格勒布的比賽，所有精彩賽事皆是精彩。</desc>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐足總歐洲聯賽與歐洲協會聯賽精華節目</title>
+    <sub-title lang="en">All the best action from the latest round of fixtures</sub-title>
+    <desc lang="en">最新一輪賽事中，包括塞爾塔維戈對伯恩茅斯、桑德蘭對賈吉利尼亞，以及水晶宮對皇家蘇西達等賽事，均是最佳出賽。</desc>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐足總歐洲聯賽與歐洲協會聯賽精華節目</title>
+    <sub-title lang="en">All the best action from the latest round of fixtures</sub-title>
+    <desc lang="en">最新一輪賽程中最棒的一場動作。</desc>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="TNT Sports 3">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's trophy in Hofstade, Belgium</sub-title>
+    <desc lang="en">比利時霍夫斯塔德女子獎盃的精彩賽事。</desc>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224213000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's trophy in Hofstade, Belgium</sub-title>
+    <desc lang="en">比利時霍夫斯塔德男子獎盃的賽事。</desc>
+  </programme>
+  <programme start="20261224213000 +0800" stop="20261224220000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">來自比利時洛恩胡特女子X2O Badkamers Trofefe的賽事。</desc>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">比利時洛恩胡特男子X2O Badkamers Trofeee的賽事。</desc>
+  </programme>
+  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="TNT Sports 3">
+    <title lang="en">女子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Courchevel, France</sub-title>
+    <desc lang="en">在法國庫爾切韋爾舉辦一場大滿群活動。</desc>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="TNT Sports 3">
+    <title lang="en">女子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Courchevel, France</sub-title>
+    <desc lang="en">在法國庫爾切韋爾舉辦兩起滑行賽事，採取行動。</desc>
+  </programme>
+  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="TNT Sports 3">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪丹娜市一場斯拉隆的賽事中，由其動作所為。</desc>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="TNT Sports 3">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪娜迪坎皮利奧的兩處斯拉隆活動。</desc>
+  </programme>
+  <programme start="20261225003000 +0800" stop="20261225013000 +0800" channel="TNT Sports 3">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225020000 +0800" channel="TNT Sports 3">
+    <title lang="en">澳職精華</title>
+    <sub-title lang="en">Action from the ninth round of fixtures</sub-title>
+    <desc lang="en">第九輪賽程中的動作。</desc>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225023000 +0800" channel="TNT Sports 3">
+    <title lang="en">澳洲女子足球聯賽精華</title>
+    <sub-title lang="en">Action from the eighth round of fixtures</sub-title>
+    <desc lang="en">第八輪賽事的出賽。</desc>
+  </programme>
+  <programme start="20261225023000 +0800" stop="20261225033000 +0800" channel="TNT Sports 3">
+    <title lang="en">釣魚：岸邊</title>
+    <sub-title lang="en">Rob Hughes and Andy Ford head for a session at Viaduct Fishery</sub-title>
+    <desc lang="en">捕撈鯉魚進入冬季，休希與福迪將前往海道漁業公司進行一場訓練。</desc>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="TNT Sports 3">
+    <title lang="en">自行車</title>
+    <sub-title lang="en">Action from the 2026 UCI Cycling Esports World Championships final in Copenhagen, Denmark</sub-title>
+    <desc lang="en">2026年在丹麥哥本哈根舉行的UCI自行車運動世界錦標賽決賽中的精彩賽事。</desc>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225043000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's trophy in Hofstade, Belgium</sub-title>
+    <desc lang="en">比利時霍夫斯塔德女子獎盃的精彩賽事。</desc>
+  </programme>
+  <programme start="20261225043000 +0800" stop="20261225050000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's trophy in Hofstade, Belgium</sub-title>
+    <desc lang="en">比利時霍夫斯塔德男子獎盃的賽事。</desc>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225053000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">來自比利時洛恩胡特女子X2O Badkamers Trofefe的賽事。</desc>
+  </programme>
+  <programme start="20261225053000 +0800" stop="20261225060000 +0800" channel="TNT Sports 3">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's X2O Badkamers Trofee in Loenhout, Belgium</sub-title>
+    <desc lang="en">比利時洛恩胡特男子X2O Badkamers Trofeee的賽事。</desc>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225063000 +0800" channel="TNT Sports 3">
+    <title lang="en">女子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Courchevel, France</sub-title>
+    <desc lang="en">在法國庫爾切韋爾舉辦一場大滿群活動。</desc>
+  </programme>
+  <programme start="20261225063000 +0800" stop="20261225070000 +0800" channel="TNT Sports 3">
+    <title lang="en">女子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Courchevel, France</sub-title>
+    <desc lang="en">在法國庫爾切韋爾舉辦兩起滑行賽事，採取行動。</desc>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225073000 +0800" channel="TNT Sports 3">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪丹娜市一場斯拉隆的賽事中，由其動作所為。</desc>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225080000 +0800" channel="TNT Sports 3">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪娜迪坎皮利奧的兩處斯拉隆活動。</desc>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225090000 +0800" channel="TNT Sports 3">
+    <title lang="en">IBSF 世界盃</title>
+    <sub-title lang="en">A review of the opening meeting in Innsbruck, Austria</sub-title>
+    <desc lang="en">奧地利因斯布魯克開幕會議的回顧。</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225100000 +0800" channel="TNT Sports 3">
+    <title lang="en">IBSF 世界盃</title>
+    <sub-title lang="en">A look back at the second meeting from Innsbruck, Austria</sub-title>
+    <desc lang="en">回顧奧地利因斯布魯克的第二次會面。</desc>
+  </programme>
+  <programme start="20261225100000 +0800" stop="20261225110000 +0800" channel="TNT Sports 3">
+    <title lang="en">IBSF 世界盃</title>
+    <sub-title lang="en">A look back at the latest event in Cortina, Italy</sub-title>
+    <desc lang="en">回顧義大利科爾蒂納的最新活動。</desc>
+  </programme>
+  <programme start="20261225110000 +0800" stop="20261225113000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">How CC Sabathia helped lead the Milwaukee Brewers to the 2008 postseason</sub-title>
+    <desc lang="en">CC·薩巴西亞如何幫助密爾瓦基釀酒人隊率領隊，帶領隊攻下2008年季後賽。</desc>
+  </programme>
+  <programme start="20261225113000 +0800" stop="20261225120000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A look at when Pedro Martinez defied injury to pitch in Game 5 of the 1999 ALDS</sub-title>
+    <desc lang="en">看看佩德羅·馬丁尼茲在1999年ALDS第五場比賽中因傷退場，帶領波士頓紅襪隊擊敗克里夫蘭印地安人隊，取得一場激勵人心的勝利。</desc>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A look at game one of the 2012 World Series</sub-title>
+    <desc lang="en">看看2012年舊金山巨人隊與底特律老虎隊之間世界大賽的一場比賽。</desc>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225130000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A look at how the 1995 Seattle Mariners kept baseball in the Pacific Northwest</sub-title>
+    <desc lang="en">看看1995年西雅圖水手隊如何在太平洋西北地區維持棒球。</desc>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225133000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A look at how the Colorado Rockies won 14 of their final 15 matches in 2007</sub-title>
+    <desc lang="en">看看科羅拉多洛磯隊在2007年最後15場比賽中，如何贏得14場，以安排對陣聖地牙哥教士隊的比賽。</desc>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">Game one of the 2010 NLDS between the Philadelphia Phillies and Cincinnati Reds</sub-title>
+    <desc lang="en">回顧2010年費城人隊與辛辛那提紅人隊之間國家籃球聯賽(NLDS)的比賽，羅伊·哈勒戴的無安打隊為費城人隊贏得了勝利。</desc>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225141500 +0800" channel="TNT Sports 3">
+    <title lang="en">燈光之下</title>
+    <sub-title lang="en">A look at memorable European Nights at Celtic Park</sub-title>
+    <desc lang="en">看看在凱爾特人公園舉行的令人難忘的歐洲之夜。</desc>
+  </programme>
+  <programme start="20261225141500 +0800" stop="20261225143000 +0800" channel="TNT Sports 3">
+    <title lang="en">燈光之下</title>
+    <sub-title lang="en">A look at memorable European football nights at Ibrox</sub-title>
+    <desc lang="en">在伊布羅克斯球場觀看令人難忘的歐洲足球之夜。</desc>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225144500 +0800" channel="TNT Sports 3">
+    <title lang="en">燈光之下</title>
+    <sub-title lang="en">Relive the memorable European footballing nights for Manchester United at Old Trafford</sub-title>
+    <desc lang="en">重溫曼徹斯特聯隊在老特拉福德球場令人難忘的歐洲足球之夜，包括與巴塞隆納、皇家馬德里和AC米蘭的衝突。</desc>
+  </programme>
+  <programme start="20261225144500 +0800" stop="20261225151500 +0800" channel="TNT Sports 3">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261225151500 +0800" stop="20261225161500 +0800" channel="TNT Sports 3">
+    <title lang="en">改變網球的那場比賽</title>
+    <sub-title lang="en">The historic 2012 Australian Open Men's Singles final</sub-title>
+    <desc lang="en">回顧2012年澳洲網球公開賽男子單中決賽歷史性紀錄，拉斐爾·納達爾與諾瓦克·喬科維奇在長達五小時53分鐘的激烈對決中對決。</desc>
+  </programme>
+  <programme start="20261225161500 +0800" stop="20261225180000 +0800" channel="TNT Sports 3">
+    <title lang="en">湯姆·戴利：1.6秒</title>
+    <sub-title lang="en">Tom Daley's journey from Olympic prodigy to national treasure</sub-title>
+    <desc lang="en">湯姆·戴利從奧運神童到國寶的旅程，透過體育勝利、失去父親、出賽以及強烈的公眾壓力。</desc>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225193000 +0800" channel="TNT Sports 3">
+    <title lang="en">為我們的未來而戰</title>
+    <sub-title lang="en">Asking what the future holds for sport in the battle against global warming</sub-title>
+    <desc lang="en">探討在對抗全球暖化的運動中，運動的未來將如何發展。雷什敏·喬杜里會見各級民眾，討論體育運動如何成為推動變革的正面力量。</desc>
+  </programme>
+  <programme start="20261225193000 +0800" stop="20261225211500 +0800" channel="TNT Sports 3">
+    <title lang="en">足球屬於每個人：麥可·歐文主持</title>
+    <sub-title lang="en">Michael Owen and his son James explore the world of partially sighted football</sub-title>
+    <desc lang="en">麥可·歐文與他的兒子詹姆斯，在2023年IBSA世界運動會前，與英格蘭國家隊一同探索部分視力足球的世界。</desc>
+  </programme>
+  <programme start="20261225211500 +0800" stop="20261225221500 +0800" channel="TNT Sports 3">
+    <title lang="en">伊斯坦堡奇蹟</title>
+    <sub-title lang="en">A look back at Liverpool's famous comeback in the 2005 Champions League final</sub-title>
+    <desc lang="en">回顧利物浦在2005年歐冠決賽中著名的復出。</desc>
+  </programme>
+  <programme start="20261225221500 +0800" stop="20261225231500 +0800" channel="TNT Sports 3">
+    <title lang="en">雷蘭：同性戀恐懼症、足球與我</title>
+    <sub-title lang="en">TV personality Rylan examines homosexuality within football</sub-title>
+    <desc lang="en">電視名人萊倫探討足球界的同性戀特質。他親自探討自己的個人經歷，並訪談了眾多來自足球界的人物。</desc>
+  </programme>
+  <programme start="20261225231500 +0800" stop="20261226003000 +0800" channel="TNT Sports 3">
+    <title lang="en">喬治建造的俱樂部</title>
+    <sub-title lang="en">A look at George Dowell's ambitions for Worthing FC</sub-title>
+    <desc lang="en">看看喬治·道威爾在拯救這支球隊免於財務危機後，決心將他的童年俱樂部沃辛足球俱樂部轉變為國家聯賽球隊。</desc>
+  </programme>
+  <programme start="20261226003000 +0800" stop="20261226020000 +0800" channel="TNT Sports 3">
+    <title lang="en">足總盃：全民的故事</title>
+    <sub-title lang="en">Uncovering the untold stories of the FA Cup</sub-title>
+    <desc lang="en">揭開足總盃不為人知的故事，揭示它如何成為體育與社會交界的舞台，透過這場美麗的比賽，捕捉到一個民族的精神。</desc>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226031500 +0800" channel="TNT Sports 3">
+    <title lang="en">路易斯·穆迪對抗運動神經元疾病</title>
+    <sub-title lang="en">Former England rugby union captain Lewis Moody opens up about his battle with MND</sub-title>
+    <desc lang="en">前英格蘭橄欖球聯盟隊長暨世界盃冠軍路易斯·穆迪談及他與肌肉浪費症的神經元疾病抗爭。</desc>
+  </programme>
+  <programme start="20261226031500 +0800" stop="20261226043000 +0800" channel="TNT Sports 3">
+    <title lang="en">洛姆：失落的錄影帶</title>
+    <sub-title lang="en">Jonah Lomu reveals how he became one of the planet's most iconic rugby players</sub-title>
+    <desc lang="en">以前從未見過的畫面，喬納·洛姆分享了他的故事，以及他如何逃脫幫派暴力，成為地球上最具代表性的橄欖球運動員之一。</desc>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226060000 +0800" channel="TNT Sports 3">
+    <title lang="en">堅不可摧：2003年英格蘭隊</title>
+    <sub-title lang="en">A celebratory look back at England's Rugby World Cup-winning team of 2003</sub-title>
+    <desc lang="en">回顧2003年英格蘭橄欖球世界盃冠軍隊伍，以及球員們所經歷的一些困難，令人歡慶。</desc>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226074500 +0800" channel="TNT Sports 3">
+    <title lang="en">雄獅未剪輯版：澳洲 2025</title>
+    <sub-title lang="en">A behind-the-scenes documentary of the British and Irish Lions' 2025 rugby tour to Australia</sub-title>
+    <desc lang="en">一部幕後紀錄片，記錄了英國與愛爾蘭獅隊2025年澳洲橄欖球巡迴賽的每一刻勝利、心碎與無保留時刻。</desc>
+  </programme>
+  <programme start="20261226074500 +0800" stop="20261226081500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">MLB Ultimate Lineup takes a look at 'The Most Entertainin..</sub-title>
+    <desc lang="en">MLB Ultimate Lineup 探討了「我們見過最有娛樂的球員」。這些球員一直緊盯著我們的座位，包括佩德羅·馬丁內斯、瑞奇·亨德森和托里·亨特。</desc>
+  </programme>
+  <programme start="20261226081500 +0800" stop="20261226084500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A look some of the most unbreakable records in Major League Baseball</sub-title>
+    <desc lang="en">看看美國職棒大聯盟中一些最難以打破的紀錄。</desc>
+  </programme>
+  <programme start="20261226084500 +0800" stop="20261226091500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A countdown of baseball's greatest plays at home plate</sub-title>
+    <desc lang="en">棒球隊在主場表現最精彩的倒數計時。</desc>
+  </programme>
+  <programme start="20261226091500 +0800" stop="20261226094500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">MLB Legend Ozzie Smith recounts his most memorable game</sub-title>
+    <desc lang="en">美國職棒大聯盟傳奇人物奧齊·史密斯回憶起他最難忘的一場比賽，當時他的客場本壘打讓聖路易紅雀隊在1985年NLCS第五場比賽中擊敗洛杉磯道奇隊。</desc>
+  </programme>
+  <programme start="20261226094500 +0800" stop="20261226101500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">Former St. Louis Cardinals pitcher Bob Gibson recaps the best game in his career</sub-title>
+    <desc lang="en">前聖路易紅雀隊投手鮑勃·吉布森回顧了他職業生涯中最精彩的一場比賽。</desc>
+  </programme>
+  <programme start="20261226101500 +0800" stop="20261226104500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">Former catcher Johnny Bench recaps his most memorable game</sub-title>
+    <desc lang="en">前辛辛那提紅人隊捕手強尼·班奇回顧了他職業生涯中最令人難忘的一場比賽。</desc>
+  </programme>
+  <programme start="20261226104500 +0800" stop="20261226114500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">Analysing what Babe Ruth would be like if he played today</sub-title>
+    <desc lang="en">分析貝比·魯斯今天打球時會是什麼樣子。</desc>
+  </programme>
+  <programme start="20261226114500 +0800" stop="20261226124500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">Unedited and uncensored letters written by Jackie Robinson</sub-title>
+    <desc lang="en">未經編輯且未經審查的信件由傑基·羅賓森撰寫，致馬丁·路德·金恩二世和艾森豪總統等人物。</desc>
+  </programme>
+  <programme start="20261226124500 +0800" stop="20261226140000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">MLB 25 take a look at the greatest postseason Home Runs</sub-title>
+    <desc lang="en">MLB 25 來看看季後賽最精彩的一場主場跑壘。</desc>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2011/12 UEFA Champions League season</sub-title>
+    <desc lang="en">看看2011/12年歐洲冠軍聯賽賽季。</desc>
+  </programme>
+  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2012/13 UEFA Champions League season</sub-title>
+    <desc lang="en">2012/13年歐冠聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2013/14 UEFA Champions League season</sub-title>
+    <desc lang="en">2013/14 年歐洲冠軍聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2014/15 UEFA Champions League season</sub-title>
+    <desc lang="en">2014/15 年歐洲冠軍聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2015/16 UEFA Champions League season</sub-title>
+    <desc lang="en">2015/16年歐冠聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2016/17 UEFA Champions League season</sub-title>
+    <desc lang="en">2016/17年歐洲冠軍聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2017/18 UEFA Champions League season</sub-title>
+    <desc lang="en">看看2017/18年歐洲冠軍聯賽賽季。</desc>
+  </programme>
+  <programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="TNT Sports 3">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2018/19 UEFA Champions League season</sub-title>
+    <desc lang="en">2018/19年歐冠聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226181500 +0800" channel="TNT Sports 3">
+    <title lang="en">燈光之下</title>
+    <sub-title lang="en">Relive the memorable European footballing nights for Manchester United at Old Trafford</sub-title>
+    <desc lang="en">重溫曼徹斯特聯隊在老特拉福德球場令人難忘的歐洲足球之夜，包括與巴塞隆納、皇家馬德里和AC米蘭的衝突。</desc>
+  </programme>
+  <programme start="20261226181500 +0800" stop="20261226184500 +0800" channel="TNT Sports 3">
+    <title lang="en">自行車</title>
+    <sub-title lang="en">Action from the 2026 UCI Cycling Esports World Championships final in Copenhagen, Denmark</sub-title>
+    <desc lang="en">2026年在丹麥哥本哈根舉行的UCI自行車運動世界錦標賽決賽中的精彩賽事。</desc>
+  </programme>
+  <programme start="20261226184500 +0800" stop="20261226191500 +0800" channel="TNT Sports 3">
+    <title lang="en">國際帆船GP賽 - 巔峰對決</title>
+    <sub-title lang="en">Twice a runner-up, Nathan Outteridge returns to fight for SailGP's biggest prize</sub-title>
+    <desc lang="en">納森·奧特里奇兩次獲得亞軍，重返賽爾GP爭奪最大獎項。</desc>
+  </programme>
+  <programme start="20261226191500 +0800" stop="20261226204500 +0800" channel="TNT Sports 3">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261226204500 +0800" stop="20261226224500 +0800" channel="TNT Sports 3">
+    <title lang="en">斯諾克英國錦標賽</title>
+    <sub-title lang="en">Action from the 2026 final</sub-title>
+    <desc lang="en">2026年決賽的行動。</desc>
+  </programme>
+  <programme start="20261226224500 +0800" stop="20261226231500 +0800" channel="TNT Sports 3">
+    <title lang="en">加時時間</title>
+    <sub-title lang="en">Post-match reaction and analysis from Aston Villa v Leeds United</sub-title>
+    <desc lang="en">賽後反應與分析，由阿士東維拉對利茲聯隊進行。</desc>
+  </programme>
+  <programme start="20261226231500 +0800" stop="20261227011500 +0800" channel="TNT Sports 3">
+    <title lang="en">斯諾克單局限時賽</title>
+    <sub-title lang="en">Highlights from the 2026 final</sub-title>
+    <desc lang="en">2026年決賽的亮點。</desc>
+  </programme>
+  <programme start="20261227011500 +0800" stop="20261227031500 +0800" channel="TNT Sports 3">
+    <title lang="en">斯諾克本土系列賽：蘇格蘭公開賽</title>
+    <sub-title lang="en">Action from the 2026 final</sub-title>
+    <desc lang="en">2026年決賽的行動。</desc>
+  </programme>
+  <programme start="20261227031500 +0800" stop="20261227044500 +0800" channel="TNT Sports 3">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227044500 +0800" stop="20261227054500 +0800" channel="TNT Sports 3">
+    <title lang="en">浪琴表國際馬聯場地障礙世界盃</title>
+    <sub-title lang="en">Action from the seventh event of the season in London</sub-title>
+    <desc lang="en">從本季第七次在倫敦舉行的賽事中進行。</desc>
+  </programme>
+  <programme start="20261227054500 +0800" stop="20261227064500 +0800" channel="TNT Sports 3">
+    <title lang="en">環法自行車賽女子組</title>
+    <sub-title lang="en">A look back at the 2026 race</sub-title>
+    <desc lang="en">回顧2026年的比賽。</desc>
+  </programme>
+  <programme start="20261227064500 +0800" stop="20261227074500 +0800" channel="TNT Sports 3">
+    <title lang="en">環法自行車賽男子組精華</title>
+    <sub-title lang="en">A look back at the best of the action from the 2026 race</sub-title>
+    <desc lang="en">回顧2026年賽事中最精彩的賽事。</desc>
+  </programme>
+  <programme start="20261227074500 +0800" stop="20261227080000 +0800" channel="TNT Sports 3">
+    <title lang="en">冬季奧林匹克運動會</title>
+    <sub-title lang="en">Action from the Olympic Winter Games Milano Cortina 2026</sub-title>
+    <desc lang="en">2026年米蘭科蒂納冬季奧運會活動。</desc>
+  </programme>
+  <programme start="20261227080000 +0800" stop="20261227093000 +0800" channel="TNT Sports 3">
+    <title lang="en">英超</title>
+    <sub-title lang="en">Aston Villa v Leeds United</sub-title>
+    <desc lang="en">阿斯頓維拉 v 利茲聯</desc>
+  </programme>
+  <programme start="20261227093000 +0800" stop="20261227100000 +0800" channel="TNT Sports 3">
+    <title lang="en">義甲足球精華</title>
+    <sub-title lang="en">All the best moments from the latest action in the Italian top flight</sub-title>
+    <desc lang="en">義大利頂級聯賽最新賽事的精彩精彩時刻。</desc>
+  </programme>
+  <programme start="20261227100000 +0800" stop="20261227103000 +0800" channel="TNT Sports 3">
+    <title lang="en">國際帆船GP賽 - 巔峰對決</title>
+    <sub-title lang="en">Twice a runner-up, Nathan Outteridge returns to fight for SailGP's biggest prize</sub-title>
+    <desc lang="en">納森·奧特里奇兩次獲得亞軍，重返賽爾GP爭奪最大獎項。</desc>
+  </programme>
+  <programme start="20261227103000 +0800" stop="20261227123000 +0800" channel="TNT Sports 3">
+    <title lang="en">超級跑車錦標賽精華</title>
+    <sub-title lang="en">A look back at the 2026 season</sub-title>
+    <desc lang="en">回顧2026年賽季。</desc>
+  </programme>
+  <programme start="20261227123000 +0800" stop="20261227133000 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">Former Atlanta Braves pitcher John Smoltz recaps the most memorable game in his MLB career</sub-title>
+    <desc lang="en">前亞特蘭大勇士隊投手約翰·斯莫茨回顧了他大聯盟生涯中最令人難忘的一場比賽。</desc>
+  </programme>
+  <programme start="20261227133000 +0800" stop="20261227134500 +0800" channel="TNT Sports 3">
+    <title lang="en">MLB 經典賽事</title>
+    <sub-title lang="en">A look back at the 1973 All-Star game from the Royals Stadium in Kansas City</sub-title>
+    <desc lang="en">回顧1973年在堪薩斯城皇家體育場舉行的全明星賽。</desc>
+  </programme>
+  <programme start="20261227134500 +0800" stop="20261227154500 +0800" channel="TNT Sports 3">
+    <title lang="en">直播：澳洲女子足球聯賽</title>
+    <sub-title lang="en">Adelaide United Women v Central Coast Mariners Women (Kick-off 5.50am)</sub-title>
+    <desc lang="en">阿德萊德聯隊女子隊對中海岸水手隊女子隊(比賽於上午5點50分起賽)。比賽轉播範圍來自阿德萊德的庫柏斯體育場。</desc>
+  </programme>
+  <programme start="20261227154500 +0800" stop="20261227160000 +0800" channel="TNT Sports 3">
+    <title lang="en">TNT 體育重播</title>
+    <sub-title lang="en">The best bits from TNT Sports over the last week</sub-title>
+    <desc lang="en">上週TNT Sports的精彩片段，包括獨家專訪、頂級動作等。</desc>
+  </programme>
+  <programme start="20261227160000 +0800" stop="20261227163000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐洲冠軍聯賽 - 決賽的故事</title>
+    <sub-title lang="en">Real Madrid v Liverpool from 2018 and AC Milan v Barcelona from 1994</sub-title>
+    <desc lang="en">回顧2018年歐洲冠軍聯賽時期一些著名的決賽，包括皇家馬德里對利物浦，以及1994年AC米蘭對巴塞隆納。</desc>
+  </programme>
+  <programme start="20261227163000 +0800" stop="20261227170000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐洲冠軍聯賽 - 決賽的故事</title>
+    <sub-title lang="en">Bayern Munich v Borussia Dortmund from 2013 and AC Milan v Juventus from 2003</sub-title>
+    <desc lang="en">回顧2013年的決賽，阿金·羅本為拜仁隊攻下戲劇性的晚場勝利，擊敗了尤爾根·克洛普的多特蒙德球隊。此外，從2003年起，AC米蘭對尤文圖斯再度回歸。</desc>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227173000 +0800" channel="TNT Sports 3">
+    <title lang="en">歐洲冠軍聯賽 - 經典回顧</title>
+    <sub-title lang="en">Manchester United v Rangers from the 2003/04 season</sub-title>
+    <desc lang="en">我們再次回顧2003/04年在老特拉福德舉行的曼聯與流浪者隊在2003/04年度「英國之戰」歐洲冠軍聯賽小組賽的平局。曼聯的勝利幾乎將成為淘汰賽的冠軍。</desc>
+  </programme>
+  <programme start="20261227173000 +0800" stop="20261227190000 +0800" channel="TNT Sports 3">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261228010000 +0800" channel="TNT Sports 3">
+    <title lang="en">直播：終極撞球 Taom 職業盃</title>
+    <sub-title lang="en">Coverage from the first session on day one of the event</sub-title>
+    <desc lang="en">活動第一天的轉播範圍，地點位於紐卡索安德萊梅的球員泳池與斯諾克休息室。</desc>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="TNT Sports 4">
+    <title lang="en">澳職</title>
+    <sub-title lang="en">Wellington Phoenix v Auckland FC</sub-title>
+    <desc lang="en">威靈頓鳳凰城 v 奧克蘭足球俱樂部</desc>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224151500 +0800" channel="TNT Sports 4">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at New Zealand Women v Bangladesh Women in the third T20 of the series</sub-title>
+    <desc lang="en">回顧該系列第三屆T20賽事中，紐西蘭女性對孟加拉女子的對決。</desc>
+  </programme>
+  <programme start="20261224151500 +0800" stop="20261224153000 +0800" channel="TNT Sports 4">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at New Zealand Women v Bangladesh Women in the first ODI of the series</sub-title>
+    <desc lang="en">回顧系列賽首場ODI賽事中的紐西蘭女性對孟加拉女子對決。</desc>
+  </programme>
+  <programme start="20261224153000 +0800" stop="20261224154500 +0800" channel="TNT Sports 4">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at New Zealand Women v Bangladesh Women in the second ODI of the series</sub-title>
+    <desc lang="en">回顧系列賽第二場ODI賽事中，紐西蘭女性對孟加拉女子對決。</desc>
+  </programme>
+  <programme start="20261224154500 +0800" stop="20261224160000 +0800" channel="TNT Sports 4">
+    <title lang="en">TNT體育板球重溫</title>
+    <sub-title lang="en">A look back at New Zealand Women v Bangladesh Women in the third ODI of the series</sub-title>
+    <desc lang="en">回顧該系列第三場ODI賽事中，紐西蘭女性對孟加拉女子的對決。</desc>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="TNT Sports 4">
+    <title lang="en">賽後分析</title>
+    <sub-title lang="en">TNT Sports pundits break down the latest ongoing in the world of sports</sub-title>
+    <desc lang="en">TNT體育專家分析了體育界最新動態。</desc>
+  </programme>
+  <programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="TNT Sports 4">
+    <title lang="en">橄欖球深度解析</title>
+    <sub-title lang="en">Access all areas at a Harlequins training day</sub-title>
+    <desc lang="en">在哈勒昆斯訓練日的各個區域，丹尼·凱爾和克里斯·阿什頓向俱樂部的知名人士致詞。</desc>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Newcastle Red Bulls v Bath Rugby</sub-title>
+    <desc lang="en">紐卡索紅牛隊 vs 巴斯橄欖球賽。</desc>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Gloucester Rugby v Saracens</sub-title>
+    <desc lang="en">格洛斯特橄欖球隊 vs 薩拉森斯。</desc>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Leicester Tigers v Sale Sharks</sub-title>
+    <desc lang="en">萊斯特城老虎隊 vs 出售鯊魚隊。</desc>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Northampton Saints v Exeter Chiefs</sub-title>
+    <desc lang="en">北安普頓聖徒隊對陣艾克塞特酋長隊。</desc>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Bristol Bears v Harlequins</sub-title>
+    <desc lang="en">布里斯托熊隊對陣哈勒昆斯。</desc>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="TNT Sports 4">
+    <title lang="en">IBSF 世界盃</title>
+    <sub-title lang="en">A review of the opening meeting in Innsbruck, Austria</sub-title>
+    <desc lang="en">奧地利因斯布魯克開幕會議的回顧。</desc>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="TNT Sports 4">
+    <title lang="en">IBSF 世界盃</title>
+    <sub-title lang="en">A look back at the second meeting from Innsbruck, Austria</sub-title>
+    <desc lang="en">回顧奧地利因斯布魯克的第二次會面。</desc>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="TNT Sports 4">
+    <title lang="en">IBSF 世界盃</title>
+    <sub-title lang="en">A look back at the latest event in Cortina, Italy</sub-title>
+    <desc lang="en">回顧義大利科爾蒂納的最新活動。</desc>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225013000 +0800" channel="TNT Sports 4">
+    <title lang="en">UIM水上摩托車世界錦標賽</title>
+    <sub-title lang="en">A review of the season</sub-title>
+    <desc lang="en">本季回顧。</desc>
+  </programme>
+  <programme start="20261225013000 +0800" stop="20261225030000 +0800" channel="TNT Sports 4">
+    <title lang="en">英國超級摩托車錦標賽</title>
+    <sub-title lang="en">A look back at the biggest stories and best action from the 2026 season</sub-title>
+    <desc lang="en">回顧2026年賽季最精彩的經歷與最佳表現，凱爾·萊德連續第三年贏得騎士隊冠軍。</desc>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽</title>
+    <sub-title lang="en">A review of the 2026 season</sub-title>
+    <desc lang="en">2026年賽季回顧。</desc>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 賽事分析秀</title>
+    <sub-title lang="en">A look back at the 2026 season</sub-title>
+    <desc lang="en">回顧2026年賽季。</desc>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="TNT Sports 4">
+    <title lang="en">蓋恩托利：超越極限</title>
+    <sub-title lang="en">A special look at Sylvain Guintoli and his efforts to raise money for charity</sub-title>
+    <desc lang="en">特別回顧席爾萬·金托利，他克服了衝刺與耐力賽，為兒子的童年癌症慈善機構籌集資金，將自己的毅力置於考驗之中。</desc>
+  </programme>
+  <programme start="20261225060000 +0800" stop="20261225090000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC</title>
+    <sub-title lang="en">Islam Makhachev v Ian Machado Garry</sub-title>
+    <desc lang="en">伊斯蘭·馬哈切夫對陣伊恩·馬查多·加里。在賓夕法尼亞州費城的Xfinity Mobile體育館舉行的中量級冠軍賽中，再加上領銜的賽事。</desc>
+  </programme>
+  <programme start="20261225090000 +0800" stop="20261225120000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC</title>
+    <sub-title lang="en">Joshua Van v Alexandre Pantoja</sub-title>
+    <desc lang="en">喬舒亞·范 v 亞歷山大·潘托亞。</desc>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="TNT Sports 4">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2007/08 UEFA Champions League season</sub-title>
+    <desc lang="en">看看2007/08年歐洲冠軍聯賽賽季。</desc>
+  </programme>
+  <programme start="20261225123000 +0800" stop="20261225130000 +0800" channel="TNT Sports 4">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2008/09 UEFA Champions League season</sub-title>
+    <desc lang="en">2008/09年歐洲冠軍聯賽賽季的回顧。</desc>
+  </programme>
+  <programme start="20261225130000 +0800" stop="20261225133000 +0800" channel="TNT Sports 4">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2009/10 UEFA Champions League season</sub-title>
+    <desc lang="en">看看2009/10年歐冠聯賽賽季。</desc>
+  </programme>
+  <programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="TNT Sports 4">
+    <title lang="en">足球檔案：歐洲冠軍聯賽</title>
+    <sub-title lang="en">A look at the 2010/11 UEFA Champions League season</sub-title>
+    <desc lang="en">看看2010/11年歐洲冠軍聯賽賽季。</desc>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225150000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the MotoGP Grand Prix of Thailand</sub-title>
+    <desc lang="en">泰國MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225150000 +0800" stop="20261225160000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Brazil</sub-title>
+    <desc lang="en">2026年巴西MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225160000 +0800" stop="20261225170000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Red Bull Grand Prix of USA</sub-title>
+    <desc lang="en">2026年美國MotoGP紅牛大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225180000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">The Grand Prix of Spain</sub-title>
+    <desc lang="en">西班牙大獎賽。本季第四回合賽事在赫雷斯-安赫爾·涅托賽道舉行，比賽至赫雷斯德拉弗特雷拉舉行。</desc>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225190000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">The Grand Prix of France</sub-title>
+    <desc lang="en">法國大獎賽。從本季第五輪起，於勒芒布加迪賽道舉行。</desc>
+  </programme>
+  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Catalunya</sub-title>
+    <desc lang="en">2026年加泰洛尼亞MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Italy</sub-title>
+    <desc lang="en">2026年義大利MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225210000 +0800" stop="20261225220000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Hungary</sub-title>
+    <desc lang="en">2026年匈牙利MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225230000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Czechia</sub-title>
+    <desc lang="en">2026年捷克MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261225230000 +0800" stop="20261226000000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Netherlands</sub-title>
+    <desc lang="en">2026年荷蘭MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226010000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Germany</sub-title>
+    <desc lang="en">2026年德國MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226020000 +0800" channel="TNT Sports 4">
+    <title lang="en">釣魚：岸邊</title>
+    <sub-title lang="en">Rob Hughes and Andy Ford head for a session at Viaduct Fishery</sub-title>
+    <desc lang="en">捕撈鯉魚進入冬季，休希與福迪將前往海道漁業公司進行一場訓練。</desc>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226033000 +0800" channel="TNT Sports 4">
+    <title lang="en">終極撞球</title>
+    <sub-title lang="en">Action from the 36Vegas Mixed Pairs Finals Night</sub-title>
+    <desc lang="en">36Vegas 混搭決賽之夜的精彩賽事。</desc>
+  </programme>
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="TNT Sports 4">
+    <title lang="en">女子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Courchevel, France</sub-title>
+    <desc lang="en">在法國庫爾切韋爾舉辦一場大滿群活動。</desc>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="TNT Sports 4">
+    <title lang="en">女子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Courchevel, France</sub-title>
+    <desc lang="en">在法國庫爾切韋爾舉辦兩起滑行賽事，採取行動。</desc>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226050000 +0800" channel="TNT Sports 4">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run one of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪丹娜市一場斯拉隆的賽事中，由其動作所為。</desc>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226053000 +0800" channel="TNT Sports 4">
+    <title lang="en">男子高山滑雪世界盃</title>
+    <sub-title lang="en">Action from run two of the slalom in Madonna di Campiglio, Italy</sub-title>
+    <desc lang="en">義大利坎皮利奧瑪娜迪坎皮利奧的兩處斯拉隆活動。</desc>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226083000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC</title>
+    <sub-title lang="en">Natalia Silva v Wang Cong</sub-title>
+    <desc lang="en">娜塔莉亞·席爾瓦 v. 王·朗。</desc>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226113000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC</title>
+    <sub-title lang="en">Alexander Volkanovski v Movsar Evloev</sub-title>
+    <desc lang="en">亞歷山大·沃爾卡諾夫斯基 vs 莫夫薩爾·埃夫洛耶夫。在阿布達比的阿提哈德競技場舉行UFC羽量級冠軍賽中，加上UFC 333的領銜賽。</desc>
+  </programme>
+  <programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC 賽事回顧</title>
+    <sub-title lang="en">Max Holloway v Brian Ortega from UFC 231</sub-title>
+    <desc lang="en">重溫UFC 231的所有賽事，麥克斯·霍洛威與布萊恩·奧爾特加在加拿大多倫多的八角形比賽中相遇。</desc>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226123000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC 賽事回顧</title>
+    <sub-title lang="en">Kamaru Usman v Colby Covington from December 2019</sub-title>
+    <desc lang="en">回顧UFC 245，溫和的卡瑪魯·烏斯曼與柯比·科文頓於2019年12月在拉斯維加斯的八角形賽中相遇。</desc>
+  </programme>
+  <programme start="20261226123000 +0800" stop="20261226130000 +0800" channel="TNT Sports 4">
+    <title lang="en">歐洲冠軍聯賽 - 決賽的故事</title>
+    <sub-title lang="en">Ajax v AC Milan in 1995 and Bayern Munich v Valencia in 2001</sub-title>
+    <desc lang="en">我們回顧了阿賈克斯在1995年對陣AC米蘭著名球隊的歐洲冠軍聯賽決賽，以及拜仁慕尼黑在2001年決賽中對瓦倫西亞的戲劇性勝利。</desc>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226140000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界越野拉力錦標賽</title>
+    <sub-title lang="en">Action from the United Arab Emirates</sub-title>
+    <desc lang="en">阿拉伯聯合大公國的行動。</desc>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226150000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Germany</sub-title>
+    <desc lang="en">2026年德國MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 Grand Prix of Great Britain</sub-title>
+    <desc lang="en">2026年英國大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226170000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 13th round of the 2026 season at MotorLand Aragon</sub-title>
+    <desc lang="en">2026年賽季第13輪在阿拉貢摩托車場展開比賽。</desc>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from 2026 MotoGP Grand Prix of San Marino</sub-title>
+    <desc lang="en">2026年聖馬利諾MotoGP大獎賽賽事。</desc>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Austria</sub-title>
+    <desc lang="en">2026年奧地利MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Japan</sub-title>
+    <desc lang="en">2026年日本MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Indonesia</sub-title>
+    <desc lang="en">2026年印尼MotoGP大獎賽賽事。</desc>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Malaysia</sub-title>
+    <desc lang="en">2026年馬來西亞MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Qatar</sub-title>
+    <desc lang="en">2026年卡達MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261227000000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Portugal</sub-title>
+    <desc lang="en">2026年葡萄牙MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 精華</title>
+    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Valencia</sub-title>
+    <desc lang="en">2026年瓦倫西亞MotoGP大獎賽的賽事。</desc>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227013000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 紀錄片</title>
+    <sub-title lang="en">A look at Jorge Martin's nightmare year in 2025</sub-title>
+    <desc lang="en">回顧2025年豪爾赫·馬丁的噩夢，當時他與阿普里亞的首場比賽因傷而脫軌。</desc>
+  </programme>
+  <programme start="20261227013000 +0800" stop="20261227021500 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 紀錄片</title>
+    <sub-title lang="en">A behind-the-scenes look at Marc Marquez's journey back to the top of MotoGP</sub-title>
+    <desc lang="en">幕後花絮，看看馬克·馬奎茲重返MotoGP巔峰的旅程。</desc>
+  </programme>
+  <programme start="20261227021500 +0800" stop="20261227023000 +0800" channel="TNT Sports 4">
+    <title lang="en">MotoGP 紀錄片</title>
+    <sub-title lang="en">A look at the moments that led Ducati and Francesco Bagnaia to MotoGP glory</sub-title>
+    <desc lang="en">看看杜卡迪與弗朗切斯科·巴尼亞亞奪得MotoGP榮耀的精彩時刻。</desc>
+  </programme>
+  <programme start="20261227023000 +0800" stop="20261227024500 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">A look back at the most exciting moments from the opening round of the season</sub-title>
+    <desc lang="en">回顧本季首輪最精彩的時刻。</desc>
+  </programme>
+  <programme start="20261227024500 +0800" stop="20261227030000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">A look back at the most exciting moments from the second round of the season in Portugal</sub-title>
+    <desc lang="en">回顧一下本季第二輪在葡萄牙舉行的最精彩時刻。</desc>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227031500 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">A look back at the most exciting moments from the third round of the season in the Netherlands</sub-title>
+    <desc lang="en">回顧荷蘭本季第三輪以來最精彩的時刻。</desc>
+  </programme>
+  <programme start="20261227031500 +0800" stop="20261227033000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">Action from the latest round of the season in Hungary</sub-title>
+    <desc lang="en">匈牙利本季最新一輪賽事的精彩表現。</desc>
+  </programme>
+  <programme start="20261227033000 +0800" stop="20261227034500 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">Action from the latest round of the season in the Czech Republic</sub-title>
+    <desc lang="en">捷克最近一輪賽季的比賽。</desc>
+  </programme>
+  <programme start="20261227034500 +0800" stop="20261227040000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">Action from the latest round of the season in Aragon, Spain</sub-title>
+    <desc lang="en">本季最新一輪在西班牙阿拉貢舉行的賽事中展開。</desc>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227041500 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">The most exciting moments from the seventh round of the season</sub-title>
+    <desc lang="en">本季第七輪比賽最激動人心的時刻，在義大利艾米利亞-羅馬涅的米薩諾世界賽道舉行。</desc>
+  </programme>
+  <programme start="20261227041500 +0800" stop="20261227043000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">The most exciting moments from the eighth round of the season</sub-title>
+    <desc lang="en">本季第八輪在英國多寧頓公園賽道舉行的最精彩時刻。</desc>
+  </programme>
+  <programme start="20261227043000 +0800" stop="20261227044500 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">The most exciting moments from the ninth round of the season</sub-title>
+    <desc lang="en">本季第九輪賽事中，法國賽事中，最精彩時刻將於賽場舉行，該賽事於賽事中展開。</desc>
+  </programme>
+  <programme start="20261227044500 +0800" stop="20261227050000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">The most exciting moments from the 10th round of the season</sub-title>
+    <desc lang="en">本季第10回合最精彩的時刻，最精彩的時刻是義大利克雷莫納賽道。</desc>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227051500 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">The most exciting moments from the 11th round of the season</sub-title>
+    <desc lang="en">本季第11回合最精彩的時刻，在葡萄牙的埃斯托里爾賽道舉行。</desc>
+  </programme>
+  <programme start="20261227051500 +0800" stop="20261227053000 +0800" channel="TNT Sports 4">
+    <title lang="en">世界超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">The most exciting moments from the 12th round of the season</sub-title>
+    <desc lang="en">本季第12回合最精彩時刻，由西班牙的塞哥德赫雷斯-安赫爾·涅托舉行。</desc>
+  </programme>
+  <programme start="20261227053000 +0800" stop="20261227060000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC 戰局剖析</title>
+    <sub-title lang="en">A look back at the best action of 2026</sub-title>
+    <desc lang="en">回顧2026年最佳行動。</desc>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227090000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC</title>
+    <sub-title lang="en">Ciryl Gane v Josh Hokit</sub-title>
+    <desc lang="en">奇里爾·甘恩對喬什·霍基特。紐約麥迪遜廣場花園UFC重量級冠軍賽中，以及UFC 334的領銜球。</desc>
+  </programme>
+  <programme start="20261227090000 +0800" stop="20261227120000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC</title>
+    <sub-title lang="en">Charles Oliveira v Diego Lopes</sub-title>
+    <desc lang="en">查爾斯·奧利維拉對上迪亞哥·洛佩斯。來自拉斯維加斯T-Mobile體育館輕量級冠軍賽的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227120000 +0800" stop="20261227123000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC 賽事回顧</title>
+    <sub-title lang="en">Jon Jones v Dominick Reyes from February 2020</sub-title>
+    <desc lang="en">回顧2020年2月在德克薩斯州舉行的經典UFC 247賽事，由喬恩·瓊斯與多米尼克·雷耶斯共同舉行。</desc>
+  </programme>
+  <programme start="20261227123000 +0800" stop="20261227130000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC 賽事回顧</title>
+    <sub-title lang="en">Welli Zhang v Joanna Jedrzejczyk from UFC 248</sub-title>
+    <desc lang="en">威莉·張 v 來自UFC 248的喬安娜·傑德澤奇克。</desc>
+  </programme>
+  <programme start="20261227130000 +0800" stop="20261227133000 +0800" channel="TNT Sports 4">
+    <title lang="en">UFC 賽事回顧</title>
+    <sub-title lang="en">Deiveson Figueiredo v Brandon Moredo at UFC 256</sub-title>
+    <desc lang="en">回顧UFC 256，迪維森·菲蓋雷多與布蘭登·莫雷多在八角形賽車中相遇。</desc>
+  </programme>
+  <programme start="20261227133000 +0800" stop="20261227140000 +0800" channel="TNT Sports 4">
+    <title lang="en">英超傳奇</title>
+    <sub-title lang="en">A profile of former Chelsea forward Gianfranco Zola</sub-title>
+    <desc lang="en">在《英超傳奇》最新一集中，請看看1996年至2003年間點亮史丹福橋的義大利前鋒詹弗蘭科·佐拉。</desc>
+  </programme>
+  <programme start="20261227140000 +0800" stop="20261227150000 +0800" channel="TNT Sports 4">
+    <title lang="en">國際T20板球精華</title>
+    <sub-title lang="en">India v Sri Lanka</sub-title>
+    <desc lang="en">印度對斯里蘭卡。巴拉巴提體育場三場系列賽中，第二場T20賽事中，由卡塔克隊出戰。</desc>
+  </programme>
+  <programme start="20261227150000 +0800" stop="20261227160000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Bristol Bears v Newcastle Red Bulls</sub-title>
+    <desc lang="en">布里斯托熊隊對陣紐卡索紅牛隊。</desc>
+  </programme>
+  <programme start="20261227160000 +0800" stop="20261227170000 +0800" channel="TNT Sports 4">
+    <title lang="en">Gallagher 英格蘭欖球超級聯賽</title>
+    <sub-title lang="en">Sale Sharks v Gloucester Rugby</sub-title>
+    <desc lang="en">出售鯊魚隊對陣格洛斯特橄欖球隊。</desc>
+  </programme>
+  <programme start="20261227170000 +0800" stop="20261227180000 +0800" channel="TNT Sports 4">
+    <title lang="en">男子自行車世界巡迴賽</title>
+    <sub-title lang="en">Action from the 2026 Milan San Remo</sub-title>
+    <desc lang="en">2026年米蘭聖雷莫的賽事。</desc>
+  </programme>
+  <programme start="20261227180000 +0800" stop="20261227183000 +0800" channel="TNT Sports 4">
+    <title lang="en">自行車</title>
+    <sub-title lang="en">Action from the 2026 UCI Cycling Esports World Championships final in Copenhagen, Denmark</sub-title>
+    <desc lang="en">2026年在丹麥哥本哈根舉行的UCI自行車運動世界錦標賽決賽中的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227183000 +0800" stop="20261227190000 +0800" channel="TNT Sports 4">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the men's World Cup event in Gavere, Belgium</sub-title>
+    <desc lang="en">比利時加維爾男子世界盃賽事的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227190000 +0800" stop="20261227193000 +0800" channel="TNT Sports 4">
+    <title lang="en">越野單車賽</title>
+    <sub-title lang="en">Action from the women's World Cup event in Gavere, Belgium</sub-title>
+    <desc lang="en">比利時加維爾女子世界盃賽事的精彩賽事。</desc>
+  </programme>
+  <programme start="20261227193000 +0800" stop="20261227203000 +0800" channel="TNT Sports 4">
+    <title lang="en">尋夢與開拓</title>
+    <sub-title lang="en">Darkfest Mountain Bike Festival</sub-title>
+    <desc lang="en">黑暗節山地自行車節。</desc>
+  </programme>
+  <programme start="20261227203000 +0800" stop="20261227220000 +0800" channel="TNT Sports 4">
+    <title lang="en">直播：公路越野賽</title>
+    <sub-title lang="en">Coverage of the latest Women's World Cup race</sub-title>
+    <desc lang="en">最新女子世界盃賽事的轉播範圍，來自比利時納穆爾。</desc>
+  </programme>
+  <programme start="20261227220000 +0800" stop="20261227233000 +0800" channel="TNT Sports 4">
+    <title lang="en">直播：公路越野賽</title>
+    <sub-title lang="en">Coverage of the latest Men's World Cup race</sub-title>
+    <desc lang="en">最新男子世界盃賽事的轉播範圍，來自比利時納穆爾。</desc>
+  </programme>
+  <programme start="20261227233000 +0800" stop="20261227234500 +0800" channel="TNT Sports 4">
+    <title lang="en">英國超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">A look back at the best action from the first round of the season at Oulton Park</sub-title>
+    <desc lang="en">回顧本季首輪在奧爾頓公園球場的最佳表現。</desc>
+  </programme>
+  <programme start="20261227234500 +0800" stop="20261228000000 +0800" channel="TNT Sports 4">
+    <title lang="en">英國超級摩托車錦標賽回顧</title>
+    <sub-title lang="en">A look back at the best action from the second round of the season at Donington Park</sub-title>
+    <desc lang="en">回顧本季第二輪在唐寧頓公園球場的最佳表現。</desc>
   </programme>
   <programme start="20261222233000 +0800" stop="20261223003000 +0800" channel="TSN 1">
     <title lang="en">體育中心</title>
